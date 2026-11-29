@@ -287,13 +287,13 @@ Dokumentárny cyklus o neľahkých životných situáciách a ľuďoch, o ktorý
     <display-name>Dvojka</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/2d1d0586c663d0e25b2588c304c010fe.svg" />
   </channel>
-  <programme start="20261129061000 +0100" stop="20261129064000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129061000 +0100" stop="20261129063500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Vínne cesty Slovenska</title>
     <desc lang="sk">Tokajská vínna cesta I.
 Cestopis o vínnej turistike, v ktorom si turista, milovník vína aj spotrebiteľ nájde to svoje. Slovenská republika (2014)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129064000 +0100" stop="20261129070500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129063500 +0100" stop="20261129070500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Vínne cesty Slovenska</title>
     <desc lang="sk">Tokajská vínna cesta (Malá Tŕňa, Viničky, Borša)
 Cestopis o vínnej turistike, v ktorom si turista, milovník vína aj spotrebiteľ nájde to svoje. Slovenská republika (2014)., (dokument), stereo</desc>
@@ -321,58 +321,53 @@ Vlastiveda o zabudnutých, no dôležitých svetových lokalitách na Slovensku.
     <desc lang="sk">Aktuálne zábery a informácie zo slovenských hôr a stredísk cestovného ruchu. Slovenská republika (2026)., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129083000 +0100" stop="20261129083500 +0100" channel="DVOJKA.cz">
-    <title lang="sk">Slovenčina na slovíčko</title>
-    <desc lang="sk">Jazykové dobrodružstvo. Slovenská republika (2025)., (dokument), stereo</desc>
-    <category lang="sk">dokument</category>
-  </programme>
-  <programme start="20261129083500 +0100" stop="20261129092500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129083000 +0100" stop="20261129092000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Kapura</title>
     <desc lang="sk">Folklórna hitparáda. Slovenská republika (2026)., (hudba), stereo</desc>
     <category lang="sk">hudba</category>
   </programme>
-  <programme start="20261129092500 +0100" stop="20261129095000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129092000 +0100" stop="20261129094500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Farmárska revue</title>
     <desc lang="sk">Magazín pre malých záhradkárov aj veľkých farmárov, pestovateľov a chovateľov. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129095000 +0100" stop="20261129100500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129094500 +0100" stop="20261129100000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Herbárium</title>
     <desc lang="sk">Cyklus o bylinkách a ich využití pre zdravie, krásu, ako súčasť gastronómie, ale aj praktického použitia v domácnosti. Moderuje vyštudovaná farmaceutka a bylinkárka Klára Lapinová. Slovenská republika (2026)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129100500 +0100" stop="20261129103000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129100000 +0100" stop="20261129102500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Halali</title>
     <desc lang="sk">Halali - magazín pre priateľov prírody. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129103000 +0100" stop="20261129104500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129102500 +0100" stop="20261129104000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Komu sa nelení, tomu sa zelení</title>
     <desc lang="sk">Peknú záhradku môžu mať aj tí, ktorí na ňu nemajú až tak veľa času. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129104500 +0100" stop="20261129111500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129104000 +0100" stop="20261129111000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Kvarteto</title>
     <desc lang="sk">Magazín krajín Vyšehradskej štvorky. Slovenská republika (2026)., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129111500 +0100" stop="20261129114000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129111000 +0100" stop="20261129113500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Cesta</title>
     <desc lang="sk">Magazín o živote so zdravotným znevýhodnením. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129114000 +0100" stop="20261129124500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129113500 +0100" stop="20261129124000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Klinko a Kompit kráľ</title>
     <desc lang="sk">Pôvodná televízna hra na motívy rozprávky Pavla Dobšinského. Československo (1971). Účinkujú: Milan Kňažko, Táňa Hrivnáková, Viliam Polónyi, Jozef Hanúsek, Alojz Kramár, Michal Dočolomanský, Oldo Hlaváček, Miroslav Igaz, František Desset. Réžia: Zora Bachnárová., (detský, rozprávka), Československo, 1971</desc>
     <category lang="sk">detský</category>
     <category lang="sk">rozprávka</category>
   </programme>
-  <programme start="20261129124500 +0100" stop="20261129131500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129124000 +0100" stop="20261129132000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Putovanie storočím Branislava Tvarožka</title>
     <desc lang="sk">Branislav Tvarožek je posledným žijúcim vojakom, ktorý sprevádzal v SNP priamo generálov Goliana a Viesta. Je zároveň jedným z posledných žijúcich politických väzňov z 50. rokov. Slovenská republika (2025)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129131500 +0100" stop="20261129135000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129132000 +0100" stop="20261129135000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Veľké činy malých hrdinov</title>
     <desc lang="sk">Veľké činy malých hrdinov - Pomoc ľuďom
 Čo dokážu deti, keď vidia, že niekto potrebuje pomoc? V prvej časti dokumentárneho cyklu spoznáme tri autentické príbehy o solidarite, priateľstve a radosti z dobra, ktoré sa šíri ďalej. Slovenská republika (2025)., (dokument)</desc>
@@ -383,12 +378,12 @@ Vlastiveda o zabudnutých, no dôležitých svetových lokalitách na Slovensku.
     <desc lang="sk">Duchovný príhovor. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129135500 +0100" stop="20261129142500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129135500 +0100" stop="20261129142000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Orientácie</title>
     <desc lang="sk">Náboženský magazín. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129142500 +0100" stop="20261129153000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129142000 +0100" stop="20261129153000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Folklórny festival - Detva</title>
     <desc lang="sk">Ľúbosť, ľúbosť
 Hudobno-spevácky program, ktorý spojí krásu ľúbostných piesní s krásou ľudového odevu Podpoľania. Slovenská republika (2025)., (dokument), stereo</desc>
@@ -405,19 +400,19 @@ Hudobno-spevácky program, ktorý spojí krásu ľúbostných piesní s krásou 
 Medialón. Slovenská republika (2025)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129160500 +0100" stop="20261129164000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129160500 +0100" stop="20261129163500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Kafedrála</title>
     <desc lang="sk">Kafedrála
 Talkshow Štefana Chrappu. Slovenská republika (2026)., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129164000 +0100" stop="20261129174500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129163500 +0100" stop="20261129174000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Medzi nami s Katou Martinkovou</title>
     <desc lang="sk">Turistickí sprievodcovia
 Jedna téma, traja hostia a moderátorka Kata Martinková. Slovenská republika (2026)., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129174500 +0100" stop="20261129180000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129174000 +0100" stop="20261129180000 +0100" channel="DVOJKA.cz">
     <title lang="sk">GEN.sk</title>
     <desc lang="sk">Hana Beranová
 Portrét slovenskej osobnosti. Slovenská republika (2025)., (dokument), stereo</desc>
@@ -500,7 +495,7 @@ Seriál o nežijúcich osobnostiach slovenského kultúrneho a spoločenského �
     <desc lang="sk">Predstavenie Bonviván nie je životopisnou hrou kopírujúcou jednotlivé etapy života Františka Krištofa Veselého. Je akýmsi univerzálnym príbehom umelca v spleti profesionálnych a osobných vzťahov, v súkolí valiacich sa dejín. Slovenská republika (2023). Účinkujú: DÁRIUS KOČI, Greššo Ján, Karin Olasová, Marcel Ochránek, Čálik Karol, Lucia Vráblicová. Réžia: Martin Kákoš., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129232500 +0100" stop="20261130005000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129232500 +0100" stop="20261130005100 +0100" channel="DVOJKA.cz">
     <title lang="sk">Božie deti</title>
     <desc lang="sk">Príbeh o láske a priateľstve súrodencov, ktorí spoločne čelia ťažkej sociálnej situácii. (Irán 1997) Účinkujú: Mohammad Amir Naji, Amir Farookh Hashemian, Bahare Seddiqi. Réžia: Madžíd Madžídi, (film, komédia, dráma, dobrodružstvo, rodinný), stereo, Irán, 1997</desc>
     <category lang="sk">film</category>
@@ -509,12 +504,12 @@ Seriál o nežijúcich osobnostiach slovenského kultúrneho a spoločenského �
     <category lang="sk">dobrodružstvo</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261130005000 +0100" stop="20261130005200 +0100" channel="DVOJKA.cz">
+  <programme start="20261130005100 +0100" stop="20261130005300 +0100" channel="DVOJKA.cz">
     <title lang="sk">Hymna SR</title>
     <desc lang="sk">Slovenská republika, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261130005200 +0100" stop="20261130030000 +0100" channel="DVOJKA.cz">
+  <programme start="20261130005300 +0100" stop="20261130030000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Správy</title>
     <desc lang="sk">Slovenská republika (2026)., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
@@ -2304,7 +2299,7 @@ Vyšetrovanie zdanlivej samovraždy armádneho veterána na farme v Missouri sa 
   </programme>
   <channel id="TA3.cz">
     <display-name>TA3</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/5433973ecdcccae223dc7c23663b2b6b.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/a92a0127acea617b5931733cd6f39107.svg" />
   </channel>
   <programme start="20261129010000 +0100" stop="20261129013000 +0100" channel="TA3.cz">
     <title lang="sk">Štúdio TA3</title>

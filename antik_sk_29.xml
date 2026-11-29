@@ -287,13 +287,13 @@ Dokumentárny cyklus o neľahkých životných situáciách a ľuďoch, o ktorý
     <display-name>Dvojka</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/2d1d0586c663d0e25b2588c304c010fe.svg" />
   </channel>
-  <programme start="20261129061000 +0100" stop="20261129064000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129061000 +0100" stop="20261129063500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Vínne cesty Slovenska</title>
     <desc lang="sk">Tokajská vínna cesta I.
 Cestopis o vínnej turistike, v ktorom si turista, milovník vína aj spotrebiteľ nájde to svoje. Slovenská republika (2014)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129064000 +0100" stop="20261129070500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129063500 +0100" stop="20261129070500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Vínne cesty Slovenska</title>
     <desc lang="sk">Tokajská vínna cesta (Malá Tŕňa, Viničky, Borša)
 Cestopis o vínnej turistike, v ktorom si turista, milovník vína aj spotrebiteľ nájde to svoje. Slovenská republika (2014)., (dokument), stereo</desc>
@@ -321,58 +321,53 @@ Vlastiveda o zabudnutých, no dôležitých svetových lokalitách na Slovensku.
     <desc lang="sk">Aktuálne zábery a informácie zo slovenských hôr a stredísk cestovného ruchu. Slovenská republika (2026)., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129083000 +0100" stop="20261129083500 +0100" channel="DVOJKA.cz">
-    <title lang="sk">Slovenčina na slovíčko</title>
-    <desc lang="sk">Jazykové dobrodružstvo. Slovenská republika (2025)., (dokument), stereo</desc>
-    <category lang="sk">dokument</category>
-  </programme>
-  <programme start="20261129083500 +0100" stop="20261129092500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129083000 +0100" stop="20261129092000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Kapura</title>
     <desc lang="sk">Folklórna hitparáda. Slovenská republika (2026)., (hudba), stereo</desc>
     <category lang="sk">hudba</category>
   </programme>
-  <programme start="20261129092500 +0100" stop="20261129095000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129092000 +0100" stop="20261129094500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Farmárska revue</title>
     <desc lang="sk">Magazín pre malých záhradkárov aj veľkých farmárov, pestovateľov a chovateľov. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129095000 +0100" stop="20261129100500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129094500 +0100" stop="20261129100000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Herbárium</title>
     <desc lang="sk">Cyklus o bylinkách a ich využití pre zdravie, krásu, ako súčasť gastronómie, ale aj praktického použitia v domácnosti. Moderuje vyštudovaná farmaceutka a bylinkárka Klára Lapinová. Slovenská republika (2026)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129100500 +0100" stop="20261129103000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129100000 +0100" stop="20261129102500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Halali</title>
     <desc lang="sk">Halali - magazín pre priateľov prírody. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129103000 +0100" stop="20261129104500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129102500 +0100" stop="20261129104000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Komu sa nelení, tomu sa zelení</title>
     <desc lang="sk">Peknú záhradku môžu mať aj tí, ktorí na ňu nemajú až tak veľa času. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129104500 +0100" stop="20261129111500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129104000 +0100" stop="20261129111000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Kvarteto</title>
     <desc lang="sk">Magazín krajín Vyšehradskej štvorky. Slovenská republika (2026)., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129111500 +0100" stop="20261129114000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129111000 +0100" stop="20261129113500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Cesta</title>
     <desc lang="sk">Magazín o živote so zdravotným znevýhodnením. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129114000 +0100" stop="20261129124500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129113500 +0100" stop="20261129124000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Klinko a Kompit kráľ</title>
     <desc lang="sk">Pôvodná televízna hra na motívy rozprávky Pavla Dobšinského. Československo (1971). Účinkujú: Milan Kňažko, Táňa Hrivnáková, Viliam Polónyi, Jozef Hanúsek, Alojz Kramár, Michal Dočolomanský, Oldo Hlaváček, Miroslav Igaz, František Desset. Réžia: Zora Bachnárová., (detský, rozprávka), Československo, 1971</desc>
     <category lang="sk">detský</category>
     <category lang="sk">rozprávka</category>
   </programme>
-  <programme start="20261129124500 +0100" stop="20261129131500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129124000 +0100" stop="20261129132000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Putovanie storočím Branislava Tvarožka</title>
     <desc lang="sk">Branislav Tvarožek je posledným žijúcim vojakom, ktorý sprevádzal v SNP priamo generálov Goliana a Viesta. Je zároveň jedným z posledných žijúcich politických väzňov z 50. rokov. Slovenská republika (2025)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129131500 +0100" stop="20261129135000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129132000 +0100" stop="20261129135000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Veľké činy malých hrdinov</title>
     <desc lang="sk">Veľké činy malých hrdinov - Pomoc ľuďom
 Čo dokážu deti, keď vidia, že niekto potrebuje pomoc? V prvej časti dokumentárneho cyklu spoznáme tri autentické príbehy o solidarite, priateľstve a radosti z dobra, ktoré sa šíri ďalej. Slovenská republika (2025)., (dokument)</desc>
@@ -383,12 +378,12 @@ Vlastiveda o zabudnutých, no dôležitých svetových lokalitách na Slovensku.
     <desc lang="sk">Duchovný príhovor. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129135500 +0100" stop="20261129142500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129135500 +0100" stop="20261129142000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Orientácie</title>
     <desc lang="sk">Náboženský magazín. Slovenská republika (2026)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129142500 +0100" stop="20261129153000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129142000 +0100" stop="20261129153000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Folklórny festival - Detva</title>
     <desc lang="sk">Ľúbosť, ľúbosť
 Hudobno-spevácky program, ktorý spojí krásu ľúbostných piesní s krásou ľudového odevu Podpoľania. Slovenská republika (2025)., (dokument), stereo</desc>
@@ -405,19 +400,19 @@ Hudobno-spevácky program, ktorý spojí krásu ľúbostných piesní s krásou 
 Medialón. Slovenská republika (2025)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129160500 +0100" stop="20261129164000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129160500 +0100" stop="20261129163500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Kafedrála</title>
     <desc lang="sk">Kafedrála
 Talkshow Štefana Chrappu. Slovenská republika (2026)., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129164000 +0100" stop="20261129174500 +0100" channel="DVOJKA.cz">
+  <programme start="20261129163500 +0100" stop="20261129174000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Medzi nami s Katou Martinkovou</title>
     <desc lang="sk">Turistickí sprievodcovia
 Jedna téma, traja hostia a moderátorka Kata Martinková. Slovenská republika (2026)., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129174500 +0100" stop="20261129180000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129174000 +0100" stop="20261129180000 +0100" channel="DVOJKA.cz">
     <title lang="sk">GEN.sk</title>
     <desc lang="sk">Hana Beranová
 Portrét slovenskej osobnosti. Slovenská republika (2025)., (dokument), stereo</desc>
@@ -500,7 +495,7 @@ Seriál o nežijúcich osobnostiach slovenského kultúrneho a spoločenského �
     <desc lang="sk">Predstavenie Bonviván nie je životopisnou hrou kopírujúcou jednotlivé etapy života Františka Krištofa Veselého. Je akýmsi univerzálnym príbehom umelca v spleti profesionálnych a osobných vzťahov, v súkolí valiacich sa dejín. Slovenská republika (2023). Účinkujú: DÁRIUS KOČI, Greššo Ján, Karin Olasová, Marcel Ochránek, Čálik Karol, Lucia Vráblicová. Réžia: Martin Kákoš., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129232500 +0100" stop="20261130005000 +0100" channel="DVOJKA.cz">
+  <programme start="20261129232500 +0100" stop="20261130005100 +0100" channel="DVOJKA.cz">
     <title lang="sk">Božie deti</title>
     <desc lang="sk">Príbeh o láske a priateľstve súrodencov, ktorí spoločne čelia ťažkej sociálnej situácii. (Irán 1997) Účinkujú: Mohammad Amir Naji, Amir Farookh Hashemian, Bahare Seddiqi. Réžia: Madžíd Madžídi, (film, komédia, dráma, dobrodružstvo, rodinný), stereo, Irán, 1997</desc>
     <category lang="sk">film</category>
@@ -509,12 +504,12 @@ Seriál o nežijúcich osobnostiach slovenského kultúrneho a spoločenského �
     <category lang="sk">dobrodružstvo</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261130005000 +0100" stop="20261130005200 +0100" channel="DVOJKA.cz">
+  <programme start="20261130005100 +0100" stop="20261130005300 +0100" channel="DVOJKA.cz">
     <title lang="sk">Hymna SR</title>
     <desc lang="sk">Slovenská republika, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261130005200 +0100" stop="20261130030000 +0100" channel="DVOJKA.cz">
+  <programme start="20261130005300 +0100" stop="20261130030000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Správy</title>
     <desc lang="sk">Slovenská republika (2026)., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
@@ -2304,7 +2299,7 @@ Vyšetrovanie zdanlivej samovraždy armádneho veterána na farme v Missouri sa 
   </programme>
   <channel id="TA3.cz">
     <display-name>TA3</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/5433973ecdcccae223dc7c23663b2b6b.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/a92a0127acea617b5931733cd6f39107.svg" />
   </channel>
   <programme start="20261129010000 +0100" stop="20261129013000 +0100" channel="TA3.cz">
     <title lang="sk">Štúdio TA3</title>
@@ -3096,7 +3091,7 @@ Britský dokumentárny seriál (2015)., (dokument, história, vojnový), 2015</d
   </programme>
   <channel id="JOJCINEMA.cz">
     <display-name>JOJ Cinema</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/a495df5c73045da66c3f87fa0c8ed9d5.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/800244a29155204f4df7cf9e15f604ab.svg" />
   </channel>
   <programme start="20261129015000 +0100" stop="20261129032000 +0100" channel="JOJCINEMA.cz">
     <title lang="sk">Roboti</title>
@@ -3223,17 +3218,17 @@ Portréty inspirativních osobností. Během léčby leukémie jedenáctiletý O
     <desc lang="sk">Bazalka je koření k vaření i vonění (2006). Co všechno nevíme a víme o tom, co pijeme a jíme, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129041500 +0100" stop="20261129043700 +0100" channel="CZ - ČT1">
+  <programme start="20261129041500 +0100" stop="20261129043600 +0100" channel="CZ - ČT1">
     <title lang="sk">Bydlení je hra</title>
     <desc lang="sk">Můj byt je můj celý svět (2006). Magazín o kultuře bydlení, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261129043700 +0100" stop="20261129050100 +0100" channel="CZ - ČT1">
+  <programme start="20261129043600 +0100" stop="20261129050200 +0100" channel="CZ - ČT1">
     <title lang="sk">Chalupa je hra</title>
     <desc lang="sk">Staré roubence polystyren a sádrokarton nesluší (2007). Magazín nejen pro chataře a chalupáře, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129050100 +0100" stop="20261129053000 +0100" channel="CZ - ČT1">
+  <programme start="20261129050200 +0100" stop="20261129053000 +0100" channel="CZ - ČT1">
     <title lang="sk">Z metropole</title>
     <desc lang="sk">Souhrn toho nejdůležitějšího, co se událo v Praze v uplynulých sedmi dnech, (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
@@ -3375,7 +3370,7 @@ Portréty inspirativních osobností. Během léčby leukémie jedenáctiletý O
   <programme start="20261129220400 +0100" stop="20261129220600 +0100" channel="CZ - ČT1">
     <title lang="sk">Výsledky losování Šťastných 10</title>
   </programme>
-  <programme start="20261129220600 +0100" stop="20261129225800 +0100" channel="CZ - ČT1">
+  <programme start="20261129220600 +0100" stop="20261129225900 +0100" channel="CZ - ČT1">
     <title lang="sk">Doktor Martin II (16/16)</title>
     <sub-title lang="sk">Doktorka Diana</sub-title>
     <desc lang="sk">(Doktorka Diana), Miroslav Donutil coby špičkový chirurg opět bravurně řeší zdravotní případy jako obvodní lékař v podhorském městečku v Beskydech. Se svou svéráznou povahou ale přesto stále naráží na další nečekané a často i úsměvné situace. Dále hrají: J. Čvančarová, N. Lichý, G. Marcinková, R. Mikluš, T. Měcháček, J. Štěpánková, M. Steinmasslová, L. Vlasáková, A. Hajdu... Scénář T. Končinský a Š. Titka. Kamera: M. Holman. Režie: P. Zahrádka, (seriál, komédia, dráma), stereo</desc>
@@ -3383,7 +3378,7 @@ Portréty inspirativních osobností. Během léčby leukémie jedenáctiletý O
     <category lang="sk">dráma</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261129225800 +0100" stop="20261129234500 +0100" channel="CZ - ČT1">
+  <programme start="20261129225900 +0100" stop="20261129234500 +0100" channel="CZ - ČT1">
     <title lang="sk">Na kus řeči</title>
     <desc lang="sk">Hosty Miroslava Donutila jsou pěvecké hvězdy světového formátu – Peter Dvorský a Karel Gott – 1. díl (2001). Režie: I. Paukert, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -3540,12 +3535,12 @@ Přímý přenos závodu žen (Tábor), (šport), stereo</desc>
 Přímý přenos finálového utkání (Itálie, Bologna), (šport), stereo</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261129220000 +0100" stop="20261129221200 +0100" channel="CZ - ČT2">
+  <programme start="20261129220000 +0100" stop="20261129221100 +0100" channel="CZ - ČT2">
     <title lang="sk">Zprávy v českém znakovém jazyce</title>
     <desc lang="sk">(spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129221200 +0100" stop="20261130000000 +0100" channel="CZ - ČT2">
+  <programme start="20261129221100 +0100" stop="20261130000000 +0100" channel="CZ - ČT2">
     <title lang="sk">Černák</title>
     <desc lang="sk">Na Slovensku 90. let vrcholí válka mafiánů o vládu nad podsvětím. Kdo se odváží postavit obávanému Mikuláši "Mikimu" Černákovi? Pokračování filmu MIKI natočené ve slovensko-české koprodukci (2025). Hrají: M. Ondrík, D. Cinkota, G. Hološka, R. Poláková, M. Hádek, M. Hanuš, A. Javorková... Režie: Jakub Kroner, (film, dráma, krimi), bilingual, Slovensko, Česká republika, 2025</desc>
     <category lang="sk">film</category>
@@ -3967,30 +3962,30 @@ Přímý přenos finálového utkání (Itálie, Bologna), (šport), stereo</des
   </programme>
   <channel id="CZ - CNN PRIMA NEWS">
     <display-name>CNN Prima News</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/beac74e18415c0d9f56926529f4001d5.svg" />
   </channel>
-  <programme start="20261129012000 +0100" stop="20261129015000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129012500 +0100" stop="20261129015000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Hlasy zločinu</title>
     <desc lang="sk">Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129015000 +0100" stop="20261129024500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129015000 +0100" stop="20261129023500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Co na to vaše zdraví</title>
     <desc lang="sk">Kůže seniorů, ortodoncie
 Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129024500 +0100" stop="20261129034500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129023500 +0100" stop="20261129033000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">HLAVNÍ ZPRÁVY</title>
     <desc lang="sk">Ty nejdůležitější aktuální zprávy z domova i ze světa v hlavní zpravodajské relaci. Atraktivně a srozumitelně., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129034500 +0100" stop="20261129040500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129033000 +0100" stop="20261129042000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">SHOWTIME</title>
     <desc lang="sk">Exkluzivní zákulisí života celebrit – luxusní večírky, žhavé drby, slavnostní premiéry a módní trendy!, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129040500 +0100" stop="20261129055500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129042000 +0100" stop="20261129055500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Zpravodajské centrum</title>
     <desc lang="sk">Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
@@ -4020,24 +4015,34 @@ Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <desc lang="sk">Cestujte s námi po Česku a poznejte nejzajímavější místa naší země., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129110000 +0100" stop="20261129115500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129110000 +0100" stop="20261129121000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">PARTIE Terezie Tománkové</title>
     <desc lang="sk">Tah dámou!, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129115500 +0100" stop="20261129130000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129121000 +0100" stop="20261129130000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">PARTIE Terezie Tománkové</title>
     <desc lang="sk">Politická debata Terezie Tománkové na témata, která hýbou společností., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129130000 +0100" stop="20261129140000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129130000 +0100" stop="20261129134500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">PARTIE Terezie Tománkové</title>
     <desc lang="sk">Silné výroky, argumenty i názorové střety. Komentáře expertů k tomu nejzásadnějšímu z nedělní Partie., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129140000 +0100" stop="20261129160000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129134500 +0100" stop="20261129140000 +0100" channel="CZ - CNN PRIMA NEWS">
+    <title lang="sk">PARTIE Terezie Tománkové</title>
+    <desc lang="sk">Tah dámou!, (spravodajstvo), stereo</desc>
+    <category lang="sk">spravodajstvo</category>
+  </programme>
+  <programme start="20261129140000 +0100" stop="20261129145500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">České zájmy v Evropě</title>
     <desc lang="sk">Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
+    <category lang="sk">spravodajstvo</category>
+  </programme>
+  <programme start="20261129145500 +0100" stop="20261129160000 +0100" channel="CZ - CNN PRIMA NEWS">
+    <title lang="sk">PARTIE Terezie Tománkové</title>
+    <desc lang="sk">Politická debata Terezie Tománkové na témata, která hýbou společností., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
   <programme start="20261129160000 +0100" stop="20261129163000 +0100" channel="CZ - CNN PRIMA NEWS">
@@ -4080,12 +4085,12 @@ Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <desc lang="sk">Pořad je opatřen skrytými titulky (ST), (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261129194500 +0100" stop="20261129213000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129194500 +0100" stop="20261129212500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Zpravodajské centrum</title>
     <desc lang="sk">Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129213000 +0100" stop="20261129220000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129212500 +0100" stop="20261129220000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Spáleniště... Příběhy hasičů</title>
     <desc lang="sk">Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
@@ -4095,12 +4100,12 @@ Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
     <desc lang="sk">Ty nejnovější ověřené zprávy z domova i ze světa. Rychle, stručně a srozumitelně., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261129225000 +0100" stop="20261130000000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261129225000 +0100" stop="20261130001500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">PARTIE Terezie Tománkové</title>
     <desc lang="sk">Tah dámou!, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261130000000 +0100" stop="20261130012500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261130001500 +0100" stop="20261130012000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">PARTIE Terezie Tománkové</title>
     <desc lang="sk">Politická debata Terezie Tománkové na témata, která hýbou společností., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
@@ -4629,7 +4634,7 @@ Pořad je opatřen skrytými titulky (ST), (spravodajstvo), stereo</desc>
   </programme>
   <channel id="215-barrandov">
     <display-name>Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/eb17bab82adf3c2056f3ec895cc2c0f4.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/0df71aced13ad5a0767b3a29fd15b285.svg" />
   </channel>
   <programme start="20261129024500 +0100" stop="20261129030500 +0100" channel="215-barrandov">
     <title lang="sk">Na plac!</title>
@@ -4696,8 +4701,8 @@ Když dva dělají jedno, není to vždycky totéž. Stejná sada základních s
   </programme>
   <programme start="20261129131000 +0100" stop="20261129145000 +0100" channel="215-barrandov">
     <title lang="sk">Inga Lindström: Mia a její sestry VII (1)</title>
-    <sub-title lang="sk">Mia a její sestry</sub-title>
-    <desc lang="sk">(Mia a její sestry), Rodinný pobyt na venkově naruší osobní problémy a matčino sdělení, že se bude znovu vdávat... Německý romantický film (2009). Hrají G. Dohm, P. Sattmann, A. Leiberg, K. Weitzenböck, B. Maes a další. Režie H. J. Tögel, (seriál, dráma, romantika), stereo, Nemecko, 2009</desc>
+    <sub-title lang="sk">Mia und ihre Schwestern</sub-title>
+    <desc lang="sk">(Mia und ihre Schwestern), Rodinný pobyt na venkově naruší osobní problémy a matčino sdělení, že se bude znovu vdávat... Německý romantický film (2009). Hrají G. Dohm, P. Sattmann, A. Leiberg, K. Weitzenböck, B. Maes a další. Režie H. J. Tögel, (seriál, dráma, romantika), stereo, Nemecko, 2009</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
@@ -4770,7 +4775,7 @@ Jiří Babica představuje jednoduché a chutné recepty s tím, co máte doma, 
   </programme>
   <channel id="Barrandov Kino ">
     <display-name>Kino Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/b80d688ded8ff36547d06cf81d01e3d7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/9ac7f83baba5cdfb2b35ad1eb0ba4379.svg" />
   </channel>
   <programme start="20261129021000 +0100" stop="20261129041500 +0100" channel="Barrandov Kino ">
     <title lang="sk">Na plac!</title>
@@ -4885,7 +4890,7 @@ Jiří Babica představuje jednoduché a chutné recepty s tím, co máte doma, 
   </programme>
   <channel id="Barrandov.Krimi.HD.sk">
     <display-name>Barrandov Krimi</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/9ec7fff6c8093d35c3b210b3980cb74e.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/8d7ff3a199dde02b11e916a5e5bd7642.svg" />
   </channel>
   <programme start="20261129023500 +0100" stop="20261129033500 +0100" channel="Barrandov.Krimi.HD.sk">
     <title lang="sk">Exkluziv!</title>
