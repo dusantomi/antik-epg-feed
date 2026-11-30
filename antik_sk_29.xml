@@ -778,26 +778,26 @@ Každý z nás má svoj svet, ktorý si stráži a chráni. Pre niekoho je to ib
     <desc lang="sk">Budíček, na ktorý sa každé ráno tešíte., (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261130082500 +0100" stop="20261130094000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261130082500 +0100" stop="20261130100000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Zámena manželiek (13)</title>
     <desc lang="sk">Zdeňka a Dáša
 Nové mamy, nové pravidlá., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130094000 +0100" stop="20261130104000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261130100000 +0100" stop="20261130110500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Sľub IV (60)</title>
     <desc lang="sk">Rodinný seriál, SR (2026). Hrajú: A. Brnčalová, K. Baran, J. Švec, Z. Tlučková, G. Dzuríková, V. Kobielsky, M. Čobejová., (seriál, komédia, rodinný)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261130104000 +0100" stop="20261130113000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261130110500 +0100" stop="20261130120500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Rodinné prípady (34)</title>
     <desc lang="sk">Púčik
 Skutočné príbehy ľudí, ktorým sa život vymkol z rúk., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261130113000 +0100" stop="20261130133000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261130120500 +0100" stop="20261130133000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Farma XVIII (59)</title>
     <desc lang="sk">Reality šou, SR (2026). Moderuje Marek Fašiang., (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -864,18 +864,18 @@ Skutočné príbehy ľudí, ktorým sa život vymkol z rúk., (dokument)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">dráma</category>
   </programme>
-  <programme start="20261130215000 +0100" stop="20261130230500 +0100" channel="MARKÍZA.cz">
+  <programme start="20261130215000 +0100" stop="20261130231000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Farma XVIII (61)</title>
     <desc lang="sk">Reality šou, SR (2026). Moderuje Marek Fašiang., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130230500 +0100" stop="20261201002500 +0100" channel="MARKÍZA.cz">
+  <programme start="20261130231000 +0100" stop="20261201003500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Utajený šéf I (4)</title>
     <desc lang="sk">Fresh
 Reality šou., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261201002500 +0100" stop="20261201012500 +0100" channel="MARKÍZA.cz">
+  <programme start="20261201003500 +0100" stop="20261201013000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Kobra 11 XXVI (1)</title>
     <sub-title lang="sk">Nemilosrdný</sub-title>
     <desc lang="sk">(Nemilosrdný), Akčný seriál, Nemecko (2020-2021). Hrajú: E. Atalay, P. Stutzensteinová., (seriál, thriller, dráma, akcia, dobrodružstvo, krimi), 2021</desc>
@@ -934,7 +934,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130080500 +0100" stop="20261130085500 +0100" channel="DOMA.cz">
+  <programme start="20261130080500 +0100" stop="20261130085000 +0100" channel="DOMA.cz">
     <title lang="sk">Frasier VII (24)</title>
     <sub-title lang="sk">Něco modrého, něco půjčeného 2/2</sub-title>
     <desc lang="sk">(Něco modrého, něco půjčeného 2/2), Sitkom, USA (1999-2000). V hlavnej úlohe K. Grammer., (seriál, komédia, romantika), USA, 2000</desc>
@@ -942,7 +942,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130085500 +0100" stop="20261130093000 +0100" channel="DOMA.cz">
+  <programme start="20261130085000 +0100" stop="20261130093000 +0100" channel="DOMA.cz">
     <title lang="sk">Frasier VIII (1)</title>
     <sub-title lang="sk">A jídlo uteklo i se lžící 1/2</sub-title>
     <desc lang="sk">(A jídlo uteklo i se lžící 1/2), Sitkom, USA (2000-2001). V hlavnej úlohe K. Grammer., (seriál, komédia, romantika), USA, 2000</desc>
@@ -973,7 +973,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130115000 +0100" stop="20261130125500 +0100" channel="DOMA.cz">
+  <programme start="20261130115000 +0100" stop="20261130125000 +0100" channel="DOMA.cz">
     <title lang="sk">Zakázané ovocie IV (41)</title>
     <sub-title lang="sk">Episode #5.5</sub-title>
     <desc lang="sk">(Episode #5.5), Romantický seriál, Turecko (2020-2021). Hrajú: E. Eceová, Ş. Samová, T. Bulut, N. Cavadzadeová, B. K?l?ç, S. Pekdemirová., (seriál, dráma, romantika), 2021</desc>
@@ -981,19 +981,19 @@ Reality šou., (zábava)</desc>
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130125500 +0100" stop="20261130140500 +0100" channel="DOMA.cz">
+  <programme start="20261130125000 +0100" stop="20261130140000 +0100" channel="DOMA.cz">
     <title lang="sk">Oteckovia IV (177)</title>
     <desc lang="sk">Rodinný seriál, SR (2021). Hrajú: V. Kobielsky, B. Deák, F. Tůma, M. Fašiang, Z. Mauréry, M. Hilmerová., (seriál, rodinný)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261130140500 +0100" stop="20261130151500 +0100" channel="DOMA.cz">
+  <programme start="20261130140000 +0100" stop="20261130151000 +0100" channel="DOMA.cz">
     <title lang="sk">Dcéry pani Fazilet (145)</title>
     <desc lang="sk">Romantický seriál, Turecko (2017-2018). Hrajú: N. Kesalová, Ç. Ertugrul, D. Baysalová, A. Saraçogluová, A. Navruz, M. Günşiray., (seriál, dráma)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">dráma</category>
   </programme>
-  <programme start="20261130151500 +0100" stop="20261130160500 +0100" channel="DOMA.cz">
+  <programme start="20261130151000 +0100" stop="20261130160500 +0100" channel="DOMA.cz">
     <title lang="sk">Dcéry pani Fazilet (146)</title>
     <desc lang="sk">Romantický seriál, Turecko (2017-2018). Hrajú: N. Kesalová, Ç. Ertugrul, D. Baysalová, A. Saraçogluová, A. Navruz, M. Günşiray., (seriál, dráma)</desc>
     <category lang="sk">seriál</category>
@@ -1007,7 +1007,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130171000 +0100" stop="20261130180000 +0100" channel="DOMA.cz">
+  <programme start="20261130171000 +0100" stop="20261130180500 +0100" channel="DOMA.cz">
     <title lang="sk">Láska na prvý omyl (120)</title>
     <sub-title lang="sk">Zůstanu v Istanbulu</sub-title>
     <desc lang="sk">(Zůstanu v Istanbulu), Romantický seriál, Turecko (2016-2017). Hrajú: D. Özdemirová, F. Palal?, S. Yavrucuková, G. Özyol, Ö. Tokaslanová, C. Ercan., (seriál, komédia, romantika)</desc>
@@ -1015,7 +1015,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130180000 +0100" stop="20261130190000 +0100" channel="DOMA.cz">
+  <programme start="20261130180500 +0100" stop="20261130190000 +0100" channel="DOMA.cz">
     <title lang="sk">Chicago Fire VIII (13)</title>
     <desc lang="sk">Seriál, USA (2019-2020). Hrajú: J. Spencer, T. Kinney, K. Killmerová, D. Eigenberg., (seriál, dráma, akcia), 2020</desc>
     <category lang="sk">seriál</category>
@@ -1057,7 +1057,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130234000 +0100" stop="20261201001000 +0100" channel="DOMA.cz">
+  <programme start="20261130234000 +0100" stop="20261201000500 +0100" channel="DOMA.cz">
     <title lang="sk">Priatelia IV (17)</title>
     <sub-title lang="sk">Bezplatné porno</sub-title>
     <desc lang="sk">(Bezplatné porno), Sitkom, USA (1997-1998). Hrajú: J. Anistonová, C. Coxová, L. Kudrowová., (seriál, komédia, romantika), USA, 1998</desc>
@@ -1065,20 +1065,12 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261201001000 +0100" stop="20261201005000 +0100" channel="DOMA.cz">
+  <programme start="20261201000500 +0100" stop="20261201010000 +0100" channel="DOMA.cz">
     <title lang="sk">Pohotovosť VI (18)</title>
     <sub-title lang="sk">Dokonalý súlad</sub-title>
     <desc lang="sk">(Dokonalý súlad), Seriál z lekárskeho prostredia, USA (1999-2000). Hrajú: A. Edwards, N. Wyle, J. Marguliesová, A. Kingstonová, L. Innesová., (seriál, dráma, romantika), 2000</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">dráma</category>
-    <category lang="sk">romantika</category>
-  </programme>
-  <programme start="20261201005000 +0100" stop="20261201014500 +0100" channel="DOMA.cz">
-    <title lang="sk">Láska na prvý omyl (119)</title>
-    <sub-title lang="sk">Květinářství neprodám</sub-title>
-    <desc lang="sk">(Květinářství neprodám), Romantický seriál, Turecko (2016-2017). Hrajú: D. Özdemirová, F. Palal?, S. Yavrucuková, G. Özyol, Ö. Tokaslanová, C. Ercan., (seriál, komédia, romantika)</desc>
-    <category lang="sk">seriál</category>
-    <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
   <channel id="DAJTO.cz">
@@ -1102,12 +1094,12 @@ Reality šou., (zábava)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261130035000 +0100" stop="20261130051500 +0100" channel="DAJTO.cz">
+  <programme start="20261130035000 +0100" stop="20261130051000 +0100" channel="DAJTO.cz">
     <title lang="sk">Smiechoty (25)</title>
     <desc lang="sk">Čo sa nemalo stať a stalo sa - zachytené domácim videom., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130051500 +0100" stop="20261130060000 +0100" channel="DAJTO.cz">
+  <programme start="20261130051000 +0100" stop="20261130060000 +0100" channel="DAJTO.cz">
     <title lang="sk">Zig a Sharko</title>
     <desc lang="sk">Animovaný seriál, Francúzsko (2023)., (seriál, komédia, akcia, animovaný), Francúzsko, 2010</desc>
     <category lang="sk">seriál</category>
@@ -1144,14 +1136,14 @@ Reality šou., (zábava)</desc>
     <desc lang="sk">Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130094500 +0100" stop="20261130105500 +0100" channel="DAJTO.cz">
+  <programme start="20261130094500 +0100" stop="20261130105000 +0100" channel="DAJTO.cz">
     <title lang="sk">Horná Dolná IX (8)</title>
     <sub-title lang="sk">Veni Vidi Vici</sub-title>
     <desc lang="sk">(Veni Vidi Vici), Komediálny seriál, SR (2019). Hrajú: P. Polnišová, Z. Kubovčíková Šebová, D. Heriban, P. Brajerčík, M. Majeský, M. Sládečková, M. Kubovčík, P. Sklár., (seriál, komédia)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261130105500 +0100" stop="20261130113000 +0100" channel="DAJTO.cz">
+  <programme start="20261130105000 +0100" stop="20261130112500 +0100" channel="DAJTO.cz">
     <title lang="sk">Dva a pol chlapa IX (13)</title>
     <sub-title lang="sk">Pomalu a hezky kroužit</sub-title>
     <desc lang="sk">(Pomalu a hezky kroužit), Sitkom, USA (2011-2012). Hrajú: A. Kutcher, J. Cryer, A. T. Jones., (seriál, komédia, romantika), 2012</desc>
@@ -1159,7 +1151,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130113000 +0100" stop="20261130114500 +0100" channel="DAJTO.cz">
+  <programme start="20261130112500 +0100" stop="20261130114500 +0100" channel="DAJTO.cz">
     <title lang="sk">Dva a pol chlapa IX (14)</title>
     <sub-title lang="sk">Vousy</sub-title>
     <desc lang="sk">(Vousy), Sitkom, USA (2011-2012). Hrajú: A. Kutcher, J. Cryer, A. T. Jones., (seriál, komédia, romantika), 2012</desc>
@@ -1175,7 +1167,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130120500 +0100" stop="20261130125000 +0100" channel="DAJTO.cz">
+  <programme start="20261130120500 +0100" stop="20261130124500 +0100" channel="DAJTO.cz">
     <title lang="sk">Dva a pol chlapa IX (16)</title>
     <sub-title lang="sk">Srky, sonety a sodomie</sub-title>
     <desc lang="sk">(Srky, sonety a sodomie), Sitkom, USA (2011-2012). Hrajú: A. Kutcher, J. Cryer, A. T. Jones., (seriál, komédia, romantika), 2012</desc>
@@ -1183,7 +1175,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130125000 +0100" stop="20261130131500 +0100" channel="DAJTO.cz">
+  <programme start="20261130124500 +0100" stop="20261130131000 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku IX (24)</title>
     <sub-title lang="sk">Scestný záchvat paranoje</sub-title>
     <desc lang="sk">(Scestný záchvat paranoje), Sitkom, USA (2015-2016). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2016</desc>
@@ -1191,7 +1183,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130131500 +0100" stop="20261130140000 +0100" channel="DAJTO.cz">
+  <programme start="20261130131000 +0100" stop="20261130135500 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku X (1)</title>
     <sub-title lang="sk">Sonda do rodinných vazeb</sub-title>
     <desc lang="sk">(Sonda do rodinných vazeb), Sitkom, USA (2016-2017). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2016</desc>
@@ -1199,7 +1191,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130140000 +0100" stop="20261130142500 +0100" channel="DAJTO.cz">
+  <programme start="20261130135500 +0100" stop="20261130142000 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku X (2)</title>
     <sub-title lang="sk">The Military Miniaturization</sub-title>
     <desc lang="sk">(The Military Miniaturization), Sitkom, USA (2016-2017). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2016</desc>
@@ -1207,7 +1199,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130142500 +0100" stop="20261130145000 +0100" channel="DAJTO.cz">
+  <programme start="20261130142000 +0100" stop="20261130144500 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku X (3)</title>
     <sub-title lang="sk">The Dependence Transcendence</sub-title>
     <desc lang="sk">(The Dependence Transcendence), Sitkom, USA (2016-2017). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2016</desc>
@@ -1215,7 +1207,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130145000 +0100" stop="20261130151000 +0100" channel="DAJTO.cz">
+  <programme start="20261130144500 +0100" stop="20261130150500 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku X (4)</title>
     <sub-title lang="sk">Experimentování se soužitím</sub-title>
     <desc lang="sk">(Experimentování se soužitím), Sitkom, USA (2016-2017). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2016</desc>
@@ -1223,7 +1215,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130151000 +0100" stop="20261130154000 +0100" channel="DAJTO.cz">
+  <programme start="20261130150500 +0100" stop="20261130153500 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku X (5)</title>
     <sub-title lang="sk">Kontaminace vířivky</sub-title>
     <desc lang="sk">(Kontaminace vířivky), Sitkom, USA (2016-2017). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2016</desc>
@@ -1231,7 +1223,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130154000 +0100" stop="20261130161000 +0100" channel="DAJTO.cz">
+  <programme start="20261130153500 +0100" stop="20261130160000 +0100" channel="DAJTO.cz">
     <title lang="sk">Priatelia IV (14)</title>
     <sub-title lang="sk">Joey není ve své kůži</sub-title>
     <desc lang="sk">(Joey není ve své kůži), Sitkom, USA (1997-1998). Hrajú: J. Anistonová, C. Coxová, L. Kudrowová., (seriál, komédia, romantika), USA, 1998</desc>
@@ -1239,7 +1231,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130161000 +0100" stop="20261130164000 +0100" channel="DAJTO.cz">
+  <programme start="20261130160000 +0100" stop="20261130163000 +0100" channel="DAJTO.cz">
     <title lang="sk">Priatelia IV (15)</title>
     <sub-title lang="sk">Jak Ross hrál ragby</sub-title>
     <desc lang="sk">(Jak Ross hrál ragby), Sitkom, USA (1997-1998). Hrajú: J. Anistonová, C. Coxová, L. Kudrowová., (seriál, komédia, romantika), USA, 1998</desc>
@@ -1247,7 +1239,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130164000 +0100" stop="20261130170500 +0100" channel="DAJTO.cz">
+  <programme start="20261130163000 +0100" stop="20261130170000 +0100" channel="DAJTO.cz">
     <title lang="sk">Dva a pol chlapa IX (17)</title>
     <sub-title lang="sk">Do pusy ne</sub-title>
     <desc lang="sk">(Do pusy ne), Sitkom, USA (2011-2012). Hrajú: A. Kutcher, J. Cryer, A. T. Jones., (seriál, komédia, romantika), 2012</desc>
@@ -1255,7 +1247,7 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130170500 +0100" stop="20261130173500 +0100" channel="DAJTO.cz">
+  <programme start="20261130170000 +0100" stop="20261130173000 +0100" channel="DAJTO.cz">
     <title lang="sk">Dva a pol chlapa IX (18)</title>
     <sub-title lang="sk">Válka se zánětem dásní</sub-title>
     <desc lang="sk">(Válka se zánětem dásní), Sitkom, USA (2011-2012). Hrajú: A. Kutcher, J. Cryer, A. T. Jones., (seriál, komédia, romantika), 2012</desc>
@@ -1263,13 +1255,13 @@ Reality šou., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261130173500 +0100" stop="20261130181000 +0100" channel="DAJTO.cz">
+  <programme start="20261130173000 +0100" stop="20261130180500 +0100" channel="DAJTO.cz">
     <title lang="sk">2 baby na mizine V (1)</title>
     <desc lang="sk">Sitkom, USA (2015-2016). Hrajú: K. Denningsová, B. Behrsová., (seriál, komédia), 2015</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261130181000 +0100" stop="20261130183500 +0100" channel="DAJTO.cz">
+  <programme start="20261130180500 +0100" stop="20261130183500 +0100" channel="DAJTO.cz">
     <title lang="sk">2 baby na mizine V (2)</title>
     <desc lang="sk">Sitkom, USA (2015-2016). Hrajú: K. Denningsová, B. Behrsová., (seriál, komédia), 2015</desc>
     <category lang="sk">seriál</category>
@@ -1287,20 +1279,20 @@ Priamy prenos., (šport)</desc>
     <category lang="sk">film</category>
     <category lang="sk">akcia</category>
   </programme>
-  <programme start="20261201001000 +0100" stop="20261201003000 +0100" channel="DAJTO.cz">
+  <programme start="20261201001000 +0100" stop="20261201003500 +0100" channel="DAJTO.cz">
     <title lang="sk">Dajto v pokri z Card Casina (96)</title>
     <desc lang="sk">(šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261201003000 +0100" stop="20261201004000 +0100" channel="DAJTO.cz">
+  <programme start="20261201003500 +0100" stop="20261201004500 +0100" channel="DAJTO.cz">
     <title lang="sk">Športové noviny</title>
     <desc lang="sk">To najlepšie a najzaujímavejšie z domáceho a svetového športu., (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261201004000 +0100" stop="20261201011500 +0100" channel="DAJTO.cz">
+  <programme start="20261201004500 +0100" stop="20261201012000 +0100" channel="DAJTO.cz">
     <title lang="sk">Susedia (20)</title>
-    <sub-title lang="sk">Potetovaní Susedia!</sub-title>
-    <desc lang="sk">(Potetovaní Susedia!), Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. Ráková, M. Sládečková., (seriál, komédia)</desc>
+    <sub-title lang="sk">Tetovanie</sub-title>
+    <desc lang="sk">(Tetovanie), Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. Ráková, M. Sládečková., (seriál, komédia)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
@@ -1540,7 +1532,7 @@ Reálni strážcovia zákona, skutočné príbehy, autentické zásahy., (zábav
     <desc lang="sk">Zábavná relácia s Elenou Vacvalovou a Oliverom Andrásym., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130073000 +0100" stop="20261130075000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130073000 +0100" stop="20261130075500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Rodina Addamsovcov (2)</title>
     <sub-title lang="sk">Morticia and the Psychiatrist</sub-title>
     <desc lang="sk">(Morticia and the Psychiatrist), Sitkom, USA (1964-1966). Hrajú: C. Jonesová, J. Astin, T. Cassidy., (seriál, komédia, horor, rodinný), USA, 1964</desc>
@@ -1549,7 +1541,7 @@ Reálni strážcovia zákona, skutočné príbehy, autentické zásahy., (zábav
     <category lang="sk">rodinný</category>
     <category lang="sk">horor</category>
   </programme>
-  <programme start="20261130075000 +0100" stop="20261130085000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130075500 +0100" stop="20261130085000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka IX (14)</title>
     <sub-title lang="sk">Páni kluci</sub-title>
     <desc lang="sk">(Páni kluci), Seriál, USA (1998-1999). Hrajú: D. Hasselhoff, M. Kaptureová, D. Chokachi, K. Packardová, M. Bergin., (seriál, dráma, akcia, dobrodružstvo), USA, 1999</desc>
@@ -1578,7 +1570,7 @@ Reálni strážcovia zákona, skutočné príbehy, autentické zásahy., (zábav
     <category lang="sk">komédia</category>
     <category lang="sk">western</category>
   </programme>
-  <programme start="20261130104500 +0100" stop="20261130114000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130104500 +0100" stop="20261130114500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Walker, texaský ranger I (20)</title>
     <sub-title lang="sk">Márnotratný syn</sub-title>
     <desc lang="sk">(Márnotratný syn), Kriminálny seriál, USA (1993-1994). V hlavnej úlohe Ch. Norris., (seriál, western, komédia, dráma, akcia, krimi), USA, 1994</desc>
@@ -1589,21 +1581,21 @@ Reálni strážcovia zákona, skutočné príbehy, autentické zásahy., (zábav
     <category lang="sk">komédia</category>
     <category lang="sk">western</category>
   </programme>
-  <programme start="20261130114000 +0100" stop="20261130124000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130114500 +0100" stop="20261130124000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Malý pitaval z veľkého mesta (3)</title>
     <sub-title lang="sk">Benjamínovia</sub-title>
     <desc lang="sk">(Benjamínovia), Kriminálny seriál, Československo (1982-1986). Hrajú: J. Krampol, L. Frej st., M. Pešek, P. Zedníček, J. Abrhám., (seriál, krimi), 1982</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261130124000 +0100" stop="20261130135000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130124000 +0100" stop="20261130135500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Malý pitaval z veľkého mesta (4)</title>
     <sub-title lang="sk">Včelár</sub-title>
     <desc lang="sk">(Včelár), Kriminálny seriál, Československo (1982-1986). Hrajú: J. Krampol, L. Frej st., M. Pešek, P. Zedníček, J. Abrhám., (seriál, krimi), 1982</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261130135000 +0100" stop="20261130144500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130135500 +0100" stop="20261130144500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka IX (15)</title>
     <sub-title lang="sk">Velká cena</sub-title>
     <desc lang="sk">(Velká cena), Seriál, USA (1998-1999). Hrajú: D. Hasselhoff, M. Kaptureová, D. Chokachi, K. Packardová, M. Bergin., (seriál, dráma, akcia, dobrodružstvo), USA, 1999</desc>
@@ -1621,7 +1613,7 @@ Reálni strážcovia zákona, skutočné príbehy, autentické zásahy., (zábav
     <category lang="sk">akcia</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261130154000 +0100" stop="20261130163000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130154000 +0100" stop="20261130163500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka IX (17)</title>
     <sub-title lang="sk">Pobřežní hlídka u protinožců 2/2</sub-title>
     <desc lang="sk">(Pobřežní hlídka u protinožců 2/2), Seriál, USA (1998-1999). Hrajú: D. Hasselhoff, M. Kaptureová, D. Chokachi, K. Packardová, M. Bergin., (seriál, dráma, akcia, dobrodružstvo), USA, 1999</desc>
@@ -1630,7 +1622,7 @@ Reálni strážcovia zákona, skutočné príbehy, autentické zásahy., (zábav
     <category lang="sk">akcia</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261130163000 +0100" stop="20261130172500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261130163500 +0100" stop="20261130172500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Kobra 11 XV (3)</title>
     <sub-title lang="sk">Bratská láska</sub-title>
     <desc lang="sk">(Bratská láska), Kriminálny seriál, Nemecko (2009-2010). Hrajú: E. Atalay, T. Beck., (seriál, thriller, dráma, akcia, dobrodružstvo, krimi), Nemecko, 2009</desc>
@@ -1710,7 +1702,7 @@ Reálni strážcovia zákona, skutočné príbehy, autentické zásahy., (zábav
     <category lang="sk">komédia</category>
     <category lang="sk">western</category>
   </programme>
-  <programme start="20261201003000 +0100" stop="20261201011500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261201003000 +0100" stop="20261201011000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Walker, texaský ranger I (22)</title>
     <sub-title lang="sk">Smrteľná vízia</sub-title>
     <desc lang="sk">(Smrteľná vízia), Kriminálny seriál, USA (1993-1994). V hlavnej úlohe Ch. Norris., (seriál, western, komédia, dráma, akcia, krimi), USA, 1994</desc>
@@ -2375,7 +2367,7 @@ Bývalý policajt Jake Rosser s belgickým ovčiakom Argosom pátrajú v podsvet
   </programme>
   <channel id="TA3.cz">
     <display-name>TA3</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/5433973ecdcccae223dc7c23663b2b6b.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/a92a0127acea617b5931733cd6f39107.svg" />
   </channel>
   <programme start="20261130010000 +0100" stop="20261130013000 +0100" channel="TA3.cz">
     <title lang="sk">Štúdio TA3</title>
@@ -2763,30 +2755,30 @@ Slovenská republika (2026)., (spravodajstvo)</desc>
     <display-name>JOJ Šport</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/54fbaca022052183413574a6c79b70b1.svg" />
   </channel>
-  <programme start="20261130021000 +0100" stop="20261130083000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261130021000 +0100" stop="20261130083500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Automobilové preteky</title>
     <desc lang="sk">6 hodín v Monze - MS vo vytrvalostných pretekoch 2026
 Záznam Majstrovstiev sveta vo vytrvalostných pretekoch 2026., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130083000 +0100" stop="20261130092000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">Krasokorčuľovanie ISU Grand Prix (25)</title>
+  <programme start="20261130083500 +0100" stop="20261130092000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">Krasokorčuľovanie ISU Grand Prix</title>
     <desc lang="sk">Everett, USA - krátky program: muži
 Záznam krasokorčuliarskeho podujatia z ISU Grand Prix., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130092000 +0100" stop="20261130120500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261130092000 +0100" stop="20261130115000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Basketbal Euro Cup</title>
     <desc lang="sk">Ženy: Basket Namur Capitale - MBK Ružomberok
 Záznam basketbalového zápasu Európskeho pohára.</desc>
   </programme>
-  <programme start="20261130120500 +0100" stop="20261130133000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261130115000 +0100" stop="20261130132000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">FIS Svetový pohár obrovský slalom ženy</title>
     <desc lang="sk">Killington, USA - 1. kolo
 Záznam podujatia prestížnej lyžiarskej súťaže v obrovskom slalome žien., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130133000 +0100" stop="20261130145000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261130132000 +0100" stop="20261130145000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">FIS Svetový pohár obrovský slalom ženy</title>
     <desc lang="sk">Killington, USA - 2. kolo
 Záznam podujatia prestížnej lyžiarskej súťaže v obrovskom slalome žien., (šport)</desc>
@@ -2805,7 +2797,7 @@ Premiérový záznam highlightov hokejovej Tipsport ligy., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <programme start="20261130171500 +0100" stop="20261130175000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">V pozadí úspechu (122)</title>
+    <title lang="sk">V pozadí úspechu</title>
     <desc lang="sk">Hádzaná Anastasija Bjalončíková
 Záznam podcastového rozhovoru s úspešnými slovenskými športovcami, trénermi, komentátormi a inými., (šport)</desc>
     <category lang="sk">šport</category>
@@ -2838,60 +2830,60 @@ Záznam hokejového zápasu Tipsport ligy., (šport)</desc>
     <display-name>JOJ Šport 2</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/fbf8b20a1336c41d3c30a3c8b82c9edc.svg" />
   </channel>
-  <programme start="20261130013500 +0100" stop="20261130043000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130014000 +0100" stop="20261130044000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Volejbal - ME 2026 ženy</title>
     <desc lang="sk">Česko - Srbsko
 Záznam volejbalového zápasu Majstrovstiev Európy žien., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130043000 +0100" stop="20261130064500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130044000 +0100" stop="20261130065000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Volejbal - ME 2026 muži</title>
     <desc lang="sk">Grécko - Taliansko
 Záznam volejbalového zápasu Majstrovstiev Európy mužov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130064500 +0100" stop="20261130082500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130065000 +0100" stop="20261130082000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Svetový pohár vo vodnom slalome</title>
     <desc lang="sk">La Seu D'Urgell, Španielsko - kajak cross
 Záznam pretekov Svetového pohára vo vodnom slalome., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130082500 +0100" stop="20261130105000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130082000 +0100" stop="20261130103000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Atletika - Diamantová liga</title>
     <desc lang="sk">Brusel, Belgicko - 2. deň
 Záznam atletických podujatí sedemnásteho ročníka prestížnej Diamantovej ligy., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130105000 +0100" stop="20261130130000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130103000 +0100" stop="20261130125500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Basketbal Reprezentácia muži</title>
     <desc lang="sk">Predkvalifikácia na ME 2029: Slovensko - Švajčiarsko
 Záznam predkvalifikačného basketbalového zápasu mužskej reprezentácie na Majstrovstvá Európy 2029., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130130000 +0100" stop="20261130153500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130125500 +0100" stop="20261130154500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Hokej - Tipos SHL</title>
     <desc lang="sk">Rytieri Martin - JOJ ŠPORT SR 18
 Záznam zápasu Slovenskej hokejovej ligy., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130153500 +0100" stop="20261130165500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130154500 +0100" stop="20261130170500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Highlighty Európskej a Konferenčnej ligy UEFA</title>
     <desc lang="sk">Záznam highlightov futbalových zápasov UEFA., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130165500 +0100" stop="20261130183500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130170500 +0100" stop="20261130182000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIS Svetový pohár slalom ženy</title>
     <desc lang="sk">Killington, USA - 1. kolo
 Záznam podujatia prestížnej lyžiarskej súťaže v slalome žien., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130183500 +0100" stop="20261130195000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130182000 +0100" stop="20261130194500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIS Svetový pohár slalom ženy</title>
     <desc lang="sk">Killington, USA - 2. kolo
 Záznam podujatia prestížnej lyžiarskej súťaže v slalome žien., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261130195000 +0100" stop="20261130215000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261130194500 +0100" stop="20261130215000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Futbal - Európska liga</title>
     <desc lang="sk">AC Sparta Praha - AZ Alkmaar
 Záznam zápasu Európskej futbalovej ligy UEFA., (šport)</desc>
@@ -3087,7 +3079,7 @@ Slovenský dokumentárny seriál (2025)., (dokument)</desc>
   </programme>
   <channel id="JOJCINEMA.cz">
     <display-name>JOJ Cinema</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/a495df5c73045da66c3f87fa0c8ed9d5.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/800244a29155204f4df7cf9e15f604ab.svg" />
   </channel>
   <programme start="20261130012500 +0100" stop="20261130031000 +0100" channel="JOJCINEMA.cz">
     <title lang="sk">Odsúdený</title>
@@ -3200,12 +3192,12 @@ Slovenský dokumentárny seriál (2025)., (dokument)</desc>
     <desc lang="sk">Obrazový životopis slavných - tentokrát Ladislava Freje, který oslavil 85. narozeniny (2009). Režie: K. Průchová, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261130020000 +0100" stop="20261130030800 +0100" channel="CZ - ČT1">
+  <programme start="20261130020000 +0100" stop="20261130030700 +0100" channel="CZ - ČT1">
     <title lang="sk">Manéž Bolka Polívky</title>
     <desc lang="sk">Spoluúčinkují: Z. Stivínová, Z. Korčián, "český Elvis Presley" V. Lichnovský a Českomoravská hudební společnost (2001). Režie: R. Chudoba, (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130030800 +0100" stop="20261130033500 +0100" channel="CZ - ČT1">
+  <programme start="20261130030700 +0100" stop="20261130033500 +0100" channel="CZ - ČT1">
     <title lang="sk">Banánové rybičky</title>
     <desc lang="sk">Halina Pawlowská a její hosté – držitelka titulu Živnostník roku 2006 L. Vavříková a zpěvák J. Hutka vám nabízí dobrou radu na váš problém – nesplněný sen. Režie: K. Czaban, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -3220,12 +3212,12 @@ Slovenský dokumentárny seriál (2025)., (dokument)</desc>
     <desc lang="sk">Vysaďte si přírodu až z Dálného východu (2007). Fůra nápadů pro vaši zahradu, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130042500 +0100" stop="20261130044900 +0100" channel="CZ - ČT1">
+  <programme start="20261130042500 +0100" stop="20261130044800 +0100" channel="CZ - ČT1">
     <title lang="sk">Chalupa je hra</title>
     <desc lang="sk">Kuchyň snů ze starého harampádí (2009). Magazín nejen pro chataře a chalupáře, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261130044900 +0100" stop="20261130051000 +0100" channel="CZ - ČT1">
+  <programme start="20261130044800 +0100" stop="20261130051000 +0100" channel="CZ - ČT1">
     <title lang="sk">Pod pokličkou</title>
     <desc lang="sk">Šunka, salám, páreček, rázem nejsi drobeček (2006). Co všechno nevíme a víme o tom, co pijeme a jíme, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -4029,7 +4021,7 @@ Obľúbený Jiří Krampol a jeho hostia v špeciálnych vydaniach úspešného 
   </programme>
   <channel id="CZ - CNN PRIMA NEWS">
     <display-name>CNN Prima News</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/beac74e18415c0d9f56926529f4001d5.svg" />
   </channel>
   <programme start="20261130012000 +0100" stop="20261130015000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Spáleniště... Příběhy hasičů</title>
@@ -4693,7 +4685,7 @@ Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ nezn�
   </programme>
   <channel id="215-barrandov">
     <display-name>Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/eb17bab82adf3c2056f3ec895cc2c0f4.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/0df71aced13ad5a0767b3a29fd15b285.svg" />
   </channel>
   <programme start="20261130031000 +0100" stop="20261130033000 +0100" channel="215-barrandov">
     <title lang="sk">Na plac!</title>
@@ -4825,7 +4817,7 @@ Reportér Jaroslav Mareš je na stopách největších záhad, nevysvětlených 
   </programme>
   <channel id="Barrandov Kino ">
     <display-name>Kino Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/b80d688ded8ff36547d06cf81d01e3d7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/9ac7f83baba5cdfb2b35ad1eb0ba4379.svg" />
   </channel>
   <programme start="20261130020000 +0100" stop="20261130034500 +0100" channel="Barrandov Kino ">
     <title lang="sk">Na plac!</title>
@@ -4944,7 +4936,7 @@ Reportér Jaroslav Mareš je na stopách největších záhad, nevysvětlených 
   </programme>
   <channel id="Barrandov.Krimi.HD.sk">
     <display-name>Barrandov Krimi</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/9ec7fff6c8093d35c3b210b3980cb74e.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/8d7ff3a199dde02b11e916a5e5bd7642.svg" />
   </channel>
   <programme start="20261130035000 +0100" stop="20261130050500 +0100" channel="Barrandov.Krimi.HD.sk">
     <title lang="sk">Ostříháno</title>
