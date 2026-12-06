@@ -360,7 +360,7 @@ Vlastiveda o zabudnutých, no dôležitých svetových lokalitách na Slovensku.
   <programme start="20261206131500 +0100" stop="20261206135500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Veľké činy malých hrdinov</title>
     <desc lang="sk">Pomoc rodine
-Rodina je miestom, kde sa učíme pomáhať, často bez toho, aby sme si to uvedomovali. V druhej časti dokumentárneho cyklu Veľké činy malých hrdinov spoznáme tri autentické príbehy o rodinných putách, zodpovednosti a dobrote, ktorá sa nerodí z povinnosti, ale zo srdca. Slovenská republika (2025)., (dokument)</desc>
+Dokumentárna séria o hrdinoch, ktorí sa už v detskom veku stali vzorom pre dospelých. Rodina je miestom, kde sa učíme pomáhať, často bez toho, aby sme si to uvedomovali. V druhej časti dokumentárneho cyklu Veľké činy malých hrdinov spoznáme tri autentické príbehy o rodinných putách, zodpovednosti a dobrote, ktorá sa nerodí z povinnosti, ale zo srdca. Slovenská republika (2025)., (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
   <programme start="20261206135500 +0100" stop="20261206140000 +0100" channel="DVOJKA.cz">
@@ -2644,51 +2644,57 @@ Slovenská republika (2026)., (šport), stereo</desc>
     <display-name>JOJ Šport</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/54fbaca022052183413574a6c79b70b1.svg" />
   </channel>
-  <programme start="20261206010000 +0100" stop="20261206034000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">IIHF MS juniorov 2025</title>
-    <desc lang="sk">Švajčiarsko - Slovensko
-Záznam zápasu Majstrovstviev sveta v ľadovom hokeji hráčov do 20 rokov., (šport)</desc>
+  <programme start="20261206023500 +0100" stop="20261206033000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">Krasokorčuľovanie ISU Grand Prix</title>
+    <desc lang="sk">Tokio, Japonsko - krátky program: páry
+Záznam krasokorčuliarskeho podujatia z ISU Grand Prix., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206034000 +0100" stop="20261206061000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">Spengler Cup</title>
-    <desc lang="sk">HC Davos - Univerzitný výber USA
-Záznam zápasu hokejového turnaja Spengler Cup., (šport)</desc>
+  <programme start="20261206033000 +0100" stop="20261206061000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">Krasokorčuľovanie ISU Grand Prix</title>
+    <desc lang="sk">Tokio, Japonsko - voľná jazda: ženy
+Záznam krasokorčuliarskeho podujatia z ISU Grand Prix., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206061000 +0100" stop="20261206083000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261206061000 +0100" stop="20261206081000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
+    <desc lang="sk">Švédsko - Nemecko
+Záznam 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
+    <category lang="sk">šport</category>
+  </programme>
+  <programme start="20261206081000 +0100" stop="20261206102500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
     <desc lang="sk">Slovensko - Srbsko
 Záznam 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206083000 +0100" stop="20261206113500 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">Maratón</title>
-    <desc lang="sk">Shanghai Marathon 2026
-Premiérový záznam maratónskeho behu., (šport)</desc>
+  <programme start="20261206102500 +0100" stop="20261206122500 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">FIS Beh na lyžiach</title>
+    <desc lang="sk">Trondheim, Nórsko - 20 km Skiatlon, muži
+Priamy prenos podujatia prestížnej súťaže v behu na lyžiach., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206113500 +0100" stop="20261206125000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">FIS Svetový pohár Super G muži</title>
-    <desc lang="sk">Beaver Creek, USA
-Záznam podujatia prestížnej lyžiarskej súťaže Super G mužov., (šport)</desc>
+  <programme start="20261206122500 +0100" stop="20261206140500 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">FIS Beh na lyžiach</title>
+    <desc lang="sk">Trondheim, Nórsko - 20 km Skiatlon, ženy
+Priamy prenos podujatia prestížnej súťaže v behu na lyžiach., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206125000 +0100" stop="20261206154000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">Hokej - Tipsport liga</title>
-    <desc lang="sk">25. kolo: HK Poprad - HK Nitra
-Záznam hokejového zápasu Tipsport ligy., (šport)</desc>
+  <programme start="20261206140500 +0100" stop="20261206150000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">Hokej je na JOJke - Extra Shift</title>
+    <desc lang="sk">Relácia o Tipsport lige
+Záznam športovo-publicistickej relácie Extra Shift., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206154000 +0100" stop="20261206155500 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">FIS štúdio</title>
-    <desc lang="sk">Svetový pohár obrovský slalom ženy, (šport)</desc>
+  <programme start="20261206150000 +0100" stop="20261206152000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">JOJŠPORT štúdio</title>
+    <desc lang="sk">EHF Euro 2026 ženy: Švédsko - Slovensko, (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206155500 +0100" stop="20261206174000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">FIS Svetový pohár obrovský slalom ženy</title>
-    <desc lang="sk">Tremblant, Kanada - 1. kolo
-Priamy prenos podujatia prestížnej lyžiarskej súťaže v obrovskom slalome žien., (šport)</desc>
+  <programme start="20261206152000 +0100" stop="20261206174000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
+    <desc lang="sk">Švédsko - Slovensko
+Priamy prenos 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <programme start="20261206174000 +0100" stop="20261206175500 +0100" channel="CZ - JOJ ŠPORT">
@@ -2696,16 +2702,10 @@ Priamy prenos podujatia prestížnej lyžiarskej súťaže v obrovskom slalome �
     <desc lang="sk">Svetový pohár obrovský slalom muži, (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206175500 +0100" stop="20261206185500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261206175500 +0100" stop="20261206204000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">FIS Svetový pohár obrovský slalom muži</title>
     <desc lang="sk">Beaver Creek, USA - 1. kolo
 Priamy prenos podujatia prestížnej lyžiarskej súťaže v obrovskom slalome mužov., (šport)</desc>
-    <category lang="sk">šport</category>
-  </programme>
-  <programme start="20261206185500 +0100" stop="20261206204000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">FIS Svetový pohár obrovský slalom ženy</title>
-    <desc lang="sk">Tremblant, Kanada - 2. kolo
-Priamy prenos podujatia prestížnej lyžiarskej súťaže v obrovskom slalome žien., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <programme start="20261206204000 +0100" stop="20261206205500 +0100" channel="CZ - JOJ ŠPORT">
@@ -2719,7 +2719,7 @@ Priamy prenos podujatia prestížnej lyžiarskej súťaže v obrovskom slalome �
 Priamy prenos podujatia prestížnej lyžiarskej súťaže v obrovskom slalome mužov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206224000 +0100" stop="20261207012000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261206224000 +0100" stop="20261207011500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hokej - Tipos SHL</title>
     <desc lang="sk">HK Gladiators Trnava - JOJ Šport SR 18
 Záznam zápasu Slovenskej hokejovej ligy., (šport)</desc>
@@ -2729,57 +2729,40 @@ Záznam zápasu Slovenskej hokejovej ligy., (šport)</desc>
     <display-name>JOJ Šport 2</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/fbf8b20a1336c41d3c30a3c8b82c9edc.svg" />
   </channel>
-  <programme start="20261206010000 +0100" stop="20261206041000 +0100" channel="JOJ Šport 2.cz">
-    <title lang="sk">Volejbal - ME 2026 ženy</title>
-    <desc lang="sk">Česko - Ukrajina
-Záznam volejbalového zápasu Majstrovstiev Európy žien., (šport)</desc>
+  <programme start="20261206033500 +0100" stop="20261206060500 +0100" channel="JOJ Šport 2.cz">
+    <title lang="sk">Volejbal CEV Liga Majstrov ženy</title>
+    <desc lang="sk">Novara - Rzeszow
+Záznam zápasu volejbalovej CEV Ligy majstrov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206041000 +0100" stop="20261206064500 +0100" channel="JOJ Šport 2.cz">
-    <title lang="sk">Volejbal - ME 2026 muži</title>
-    <desc lang="sk">Slovinsko - Grécko
-Záznam volejbalového zápasu Majstrovstiev Európy mužov., (šport)</desc>
-    <category lang="sk">šport</category>
-  </programme>
-  <programme start="20261206064500 +0100" stop="20261206090500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261206060500 +0100" stop="20261206082000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIBA Europe Cup</title>
     <desc lang="sk">Coretec Oostende - Patrioti Levice
 Záznam basketbalového zápasu Európskeho pohára FIBA., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206090500 +0100" stop="20261206112000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261206082000 +0100" stop="20261206105000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIBA Europe Cup</title>
     <desc lang="sk">BC Prievidza - Yukatel Denizli Basket
 Záznam basketbalového zápasu Európskeho pohára FIBA., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206112000 +0100" stop="20261206122500 +0100" channel="JOJ Šport 2.cz">
-    <title lang="sk">Hokej - Zostrihy Tipsport ligy</title>
-    <desc lang="sk">25. kolo
-Záznam highlightov hokejovej Tipsport ligy., (šport)</desc>
+  <programme start="20261206105000 +0100" stop="20261206125000 +0100" channel="JOJ Šport 2.cz">
+    <title lang="sk">FIS Svetový pohár Super G muži</title>
+    <desc lang="sk">Beaver Creek, USA
+Záznam podujatia prestížnej lyžiarskej súťaže Super G mužov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206122500 +0100" stop="20261206132500 +0100" channel="JOJ Šport 2.cz">
-    <title lang="sk">FIS Svetový pohár obrovský slalom ženy</title>
-    <desc lang="sk">Tremblant, Kanada - 1. kolo
-Záznam podujatia prestížnej lyžiarskej súťaže v obrovskom slalome žien., (šport)</desc>
+  <programme start="20261206125000 +0100" stop="20261206155500 +0100" channel="JOJ Šport 2.cz">
+    <title lang="sk">Hokej - Tipsport liga</title>
+    <desc lang="sk">25. kolo: HK Poprad - HK Nitra
+Záznam hokejového zápasu Tipsport ligy., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206132500 +0100" stop="20261206150000 +0100" channel="JOJ Šport 2.cz">
-    <title lang="sk">FIS Svetový pohár obrovský slalom ženy</title>
-    <desc lang="sk">Tremblant, Kanada - 2. kolo
-Záznam podujatia prestížnej lyžiarskej súťaže v obrovskom slalome žien., (šport)</desc>
-    <category lang="sk">šport</category>
-  </programme>
-  <programme start="20261206150000 +0100" stop="20261206152000 +0100" channel="JOJ Šport 2.cz">
-    <title lang="sk">JOJŠPORT štúdio</title>
-    <desc lang="sk">EHF Euro 2026 ženy: Švédsko - Slovensko, (šport)</desc>
-    <category lang="sk">šport</category>
-  </programme>
-  <programme start="20261206152000 +0100" stop="20261206175000 +0100" channel="JOJ Šport 2.cz">
-    <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
-    <desc lang="sk">Švédsko - Slovensko
-Priamy prenos 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
+  <programme start="20261206155500 +0100" stop="20261206175000 +0100" channel="JOJ Šport 2.cz">
+    <title lang="sk">FIS Skoky na lyžiach</title>
+    <desc lang="sk">Wisla, Poľsko - muži HS134
+Priamy prenos podujatia prestížnej súťaže v skoku a lete na lyžiach., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <programme start="20261206175000 +0100" stop="20261206202000 +0100" channel="JOJ Šport 2.cz">
@@ -2788,22 +2771,22 @@ Priamy prenos 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (
 Priamy prenos 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206202000 +0100" stop="20261206223000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261206202000 +0100" stop="20261206223500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
     <desc lang="sk">Holandsko - Rakúsko
 Priamy prenos 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206223000 +0100" stop="20261206233500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261206223500 +0100" stop="20261206234500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Krasokorčuľovanie ISU Grand Prix</title>
     <desc lang="sk">Tokio, Japonsko - voľné tance
-Premiérový záznam krasokorčuliarskeho podujatia z ISU Grand Prix., (šport)</desc>
+Záznam krasokorčuliarskeho podujatia z ISU Grand Prix., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206233500 +0100" stop="20261207013000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261206234500 +0100" stop="20261207013000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Krasokorčuľovanie ISU Grand Prix</title>
     <desc lang="sk">Tokio, Japonsko - voľná jazda: páry
-Premiérový záznam krasokorčuliarskeho podujatia z ISU Grand Prix., (šport)</desc>
+Záznam krasokorčuliarskeho podujatia z ISU Grand Prix., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <channel id="JOJSVET.cz">
@@ -3106,22 +3089,22 @@ nými kamarátkami je podrobené skúške, keď jedna z nich ťažko ochorie a d
 Nová pravidla politické hry - emoce místo argumentů, sociální sítě místo tradičních médií, extrémy jako norma, (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261206014000 +0100" stop="20261206020500 +0100" channel="CZ - ČT1">
+  <programme start="20261206014000 +0100" stop="20261206020700 +0100" channel="CZ - ČT1">
     <title lang="sk">Přes nový práh</title>
     <desc lang="sk">Magazín pro všechny, kteří uvažují o změně bydlení. Realitní experti vás dovedou ke dveřím vašeho příštího domova (2009), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206020500 +0100" stop="20261206022100 +0100" channel="CZ - ČT1">
+  <programme start="20261206020700 +0100" stop="20261206022300 +0100" channel="CZ - ČT1">
     <title lang="sk">Bulhaři ve Slezském divadle</title>
     <desc lang="sk">Bulharský akcent uměleckého souboru Slezského divadla v Opavě, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206022100 +0100" stop="20261206035200 +0100" channel="CZ - ČT1">
+  <programme start="20261206022300 +0100" stop="20261206035400 +0100" channel="CZ - ČT1">
     <title lang="sk">Sama doma</title>
     <desc lang="sk">Být doma neznamená šeď a nudu. Móda, zdraví, děti a tipy na víkend, (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206035200 +0100" stop="20261206043500 +0100" channel="CZ - ČT1">
+  <programme start="20261206035400 +0100" stop="20261206043500 +0100" channel="CZ - ČT1">
     <title lang="sk">Banánové rybičky</title>
     <desc lang="sk">Zábavná talk show Haliny Pawlowské, tentokrát na téma "jak si užít džungli" (2003). Spoluúčinkují P. Fejk a L. Vondráčková. Režie: P. Ryšavý a K. Czaban, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -3167,24 +3150,24 @@ Nová pravidla politické hry - emoce místo argumentů, sociální sítě míst
     <desc lang="sk">Zajímavá výročí týdne uvádí Saskia Burešová, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206095000 +0100" stop="20261206102100 +0100" channel="CZ - ČT1">
+  <programme start="20261206095000 +0100" stop="20261206102000 +0100" channel="CZ - ČT1">
     <title lang="sk">Toulavá kamera</title>
     <desc lang="sk">Mozaika z regionů, (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206102100 +0100" stop="20261206105500 +0100" channel="CZ - ČT1">
+  <programme start="20261206102000 +0100" stop="20261206105500 +0100" channel="CZ - ČT1">
     <title lang="sk">Objektiv</title>
     <desc lang="sk">Magazín zahraničních zajímavostí, (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206105500 +0100" stop="20261206115200 +0100" channel="CZ - ČT1">
+  <programme start="20261206105500 +0100" stop="20261206115400 +0100" channel="CZ - ČT1">
     <title lang="sk">Milí Bakaláři</title>
     <desc lang="sk">Vladimír Menšík a Martina Menšíková uvádějí malou retrospektivu bakalářských příběhů Jaroslava Dietla a režiséra Jaroslava Dudka (2000). V povídkách Kbelík, Revizoři a Zip hrají: J. Bláha, A. Vránová, D. Hlaváčová, M. Nedbal, J. Kepka, J. Hlaváčová, L. Munzar, J. Dítětová, V. Fabianová... Připravili: A. Berková, A. Nožička a J. Dudek, (seriál, komédia, rodinný), Česká republika, 2000</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261206115200 +0100" stop="20261206120000 +0100" channel="CZ - ČT1">
+  <programme start="20261206115400 +0100" stop="20261206120000 +0100" channel="CZ - ČT1">
     <title lang="sk">StarDance XIV... kolem dokola</title>
     <desc lang="sk">Exkluzivní pohled do zákulisí taneční show, (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -3194,13 +3177,13 @@ Nová pravidla politické hry - emoce místo argumentů, sociální sítě míst
     <desc lang="sk">Nejdůležitější politické události týdne, přímé střety hlavních aktérů a odpovědi na otázky, které hýbou Českem. Hlavní diskusní pořad České televize spojuje dynamickou debatu politiků s okamžitou analýzou odborníků, kteří ověřují fakta a vysvětlují souvislosti. Moderní formát, který jde dál než běžná politická debata, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261206130000 +0100" stop="20261206135800 +0100" channel="CZ - ČT1">
+  <programme start="20261206130000 +0100" stop="20261206135600 +0100" channel="CZ - ČT1">
     <title lang="sk">Světýlka z blat</title>
     <desc lang="sk">Chodská pohádka o odvážné Hančí (1992). Hrají: M. Kuklová, P. Mourková, B. Holišová, S. Zindulka, D. Prachař, J. Preissová, P. Štěpánek, M. Reifová, J. Langmajer... Scénář J. Pacnerová. Kamera: M. Dostál. Režie: V. Janečková, (detský, rozprávka), Československo, 1992</desc>
     <category lang="sk">detský</category>
     <category lang="sk">rozprávka</category>
   </programme>
-  <programme start="20261206135800 +0100" stop="20261206150100 +0100" channel="CZ - ČT1">
+  <programme start="20261206135600 +0100" stop="20261206150100 +0100" channel="CZ - ČT1">
     <title lang="sk">O princezně na klíček</title>
     <desc lang="sk">Pohádka o zámku, kde si všichni rádi hrají (1987). Hrají: P. Nárožný, I. Janžurová, M. Dvorská, S. Nálepková, O. Kaiser, J. Lábus, D. Veškrnová, M. Vladyka... Scénář J. Hanzlík. Kamera: M. Dostál. Režie: L. Koutná, (detský, komédia, rozprávka, hudba), Československo, 1987</desc>
     <category lang="sk">hudba</category>
@@ -3262,7 +3245,7 @@ Nová pravidla politické hry - emoce místo argumentů, sociální sítě míst
     <desc lang="sk">Exkluzivní pohled do zákulisí taneční show, (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206202000 +0100" stop="20261206212000 +0100" channel="CZ - ČT1">
+  <programme start="20261206202000 +0100" stop="20261206212300 +0100" channel="CZ - ČT1">
     <title lang="sk">Anežka I (1/2)</title>
     <sub-title lang="sk">Princezna</sub-title>
     <desc lang="sk">(Princezna), Anežka Česká se dokázala postavit době a zvolit místo světské moci cestu víry, lidskosti a pomoci druhým. Premiéra historické minisérie o přemyslovské princezně. Hrají: E. Křenková, V. Zavadil, J. Kolařík, M. Mitaš, J. Plesl, J. Jankovský, J. Trojan, B. Bočková, D. Fischer... Scénář T. Brdečková. Kamera: M. Štrba. Režie: L. Wimmerová, (seriál, dráma, história)</desc>
@@ -3270,7 +3253,7 @@ Nová pravidla politické hry - emoce místo argumentů, sociální sítě míst
     <category lang="sk">dráma</category>
     <category lang="sk">história</category>
   </programme>
-  <programme start="20261206212000 +0100" stop="20261206220900 +0100" channel="CZ - ČT1">
+  <programme start="20261206212300 +0100" stop="20261206220900 +0100" channel="CZ - ČT1">
     <title lang="sk">Výborná SHOW</title>
     <desc lang="sk">Talk show Lucie Výborné se sklářem Jiřím Pačinkem, automechanikem Tomášem Nerudou a kominicí Ivetou Jelínkovou na téma "Těmahle rukama". Režie: J. Sommer, (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -3285,12 +3268,12 @@ Nová pravidla politické hry - emoce místo argumentů, sociální sítě míst
     <category lang="sk">krimi</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261206235000 +0100" stop="20261207003800 +0100" channel="CZ - ČT1">
+  <programme start="20261206235000 +0100" stop="20261207003600 +0100" channel="CZ - ČT1">
     <title lang="sk">Na kus řeči</title>
     <desc lang="sk">Hosty Miroslava Donutila jsou pěvecké hvězdy světového formátu – Peter Dvorský a Karel Gott – 2. díl (2001). Režie: I. Paukert, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261207003800 +0100" stop="20261207013000 +0100" channel="CZ - ČT1">
+  <programme start="20261207003600 +0100" stop="20261207013000 +0100" channel="CZ - ČT1">
     <title lang="sk">Slečna Holmesová (2)</title>
     <sub-title lang="sk">Hledá se K-Lista</sub-title>
     <desc lang="sk">(Hledá se K-Lista), Pronikavý úsudek a vášeň pro housle aneb geny se nezapřou. Francouzsko-belgický kriminální seriál (2024). Hrají: L. Dewaere, T. Villa, D. Prévost, T. Jouannet, A. Abibouová, A. Del Solová... Režie: Frédéric Berthe, (seriál, fantastika), bilingual, 2024</desc>
@@ -3301,17 +3284,23 @@ Nová pravidla politické hry - emoce místo argumentů, sociální sítě míst
     <display-name>ČT2</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/9a74edca24f901c1b44730cb8554f88f.svg" />
   </channel>
-  <programme start="20261206012600 +0100" stop="20261206015100 +0100" channel="CZ - ČT2">
+  <programme start="20261206011000 +0100" stop="20261206012700 +0100" channel="CZ - ČT2">
+    <title lang="sk">Zašlapané projekty</title>
+    <desc lang="sk">Zapomeňte na škodovku
+Normalizace znemožnila, aby se Škoda 720 mohla vyrovnat renomovaným západním vozům. Dokument z cyklu o unikátních nápadech, projektech a objevech, které za minulého režimu nesměly spatřit světlo světa (2009). Připravili J. Skalický a J. Procházka, (dokument)</desc>
+    <category lang="sk">dokument</category>
+  </programme>
+  <programme start="20261206012700 +0100" stop="20261206015200 +0100" channel="CZ - ČT2">
     <title lang="sk">Království divočiny: Daman skalní</title>
     <desc lang="sk">Většinu dne prospí, ale jakmile se dá do pohybu, nic ho nezastaví. Japonský dokumentární cyklus, (dokument), bilingual</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206015100 +0100" stop="20261206020700 +0100" channel="CZ - ČT2">
+  <programme start="20261206015200 +0100" stop="20261206020800 +0100" channel="CZ - ČT2">
     <title lang="sk">Babylonská věž</title>
     <desc lang="sk">Dobrodružné pátrání po stopách biblických příběhů pokračuje. Budeme zkoumat, jak a proč si lidé nerozumějí (2013), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206020700 +0100" stop="20261206022800 +0100" channel="CZ - ČT2">
+  <programme start="20261206020800 +0100" stop="20261206022800 +0100" channel="CZ - ČT2">
     <title lang="sk">Církev ve svobodě</title>
     <desc lang="sk">Reminiscence šestnácti let náboženského života v našich zemích (2006). Dokument J. Nerušila a V. Karase, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
@@ -3322,12 +3311,12 @@ Nová pravidla politické hry - emoce místo argumentů, sociální sítě míst
 Epizoda dokumentárního cyklu mapujícího práci a zásadní případy složek českého záchranného systému. Současnost a vize moderních center akutního příjmu – emergency (2016). Scénář a režie: M. a D. Vaňurovi, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206025900 +0100" stop="20261206032600 +0100" channel="CZ - ČT2">
+  <programme start="20261206025900 +0100" stop="20261206032500 +0100" channel="CZ - ČT2">
     <title lang="sk">Písničky nahé i nastrojené</title>
     <desc lang="sk">Lidová píseň v proměnách. Od prostého nápěvu přes hudeckou muziku, cimbálový orchestr až k mezižánrovým fúzím a inspiracím v klasické hudbě (2011). Režie: D. Hrubá, (hudba), stereo</desc>
     <category lang="sk">hudba</category>
   </programme>
-  <programme start="20261206032600 +0100" stop="20261206035600 +0100" channel="CZ - ČT2">
+  <programme start="20261206032500 +0100" stop="20261206035600 +0100" channel="CZ - ČT2">
     <title lang="sk">Legendy kriminalistiky IV</title>
     <desc lang="sk">Vrah bez viny
 Drobný detail usvědčil vraha uškrcené dívky z jižních Čech. Případ z roku 2002. Čtvrtá řada dokumentární série o novodobých českých zločinech (2025). Režie: M. Vaňura, (dokument), stereo</desc>
@@ -3338,39 +3327,38 @@ Drobný detail usvědčil vraha uškrcené dívky z jižních Čech. Případ z 
     <desc lang="sk">O tom, kdo se počítá k elitě národa, koho považujeme za součást této skupiny lidí (2007). Scénář a režie: P. Kaňka, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206042300 +0100" stop="20261206043600 +0100" channel="CZ - ČT2">
+  <programme start="20261206042300 +0100" stop="20261206043500 +0100" channel="CZ - ČT2">
     <title lang="sk">Čtenářský deník</title>
     <desc lang="sk">Svatopluk Sládeček uvádí autora J. Oliče a jeho knihu. Literární průvodce českou prózou (2010). Režie: J. Dadák, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206043600 +0100" stop="20261206050300 +0100" channel="CZ - ČT2">
+  <programme start="20261206043500 +0100" stop="20261206050200 +0100" channel="CZ - ČT2">
     <title lang="sk">Před půlnocí</title>
     <desc lang="sk">Zachovejme náš venkov – téma pro hosta J. Novotného, ekozemědělce, folkloristu a ekologa (2012), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261206050300 +0100" stop="20261206051900 +0100" channel="CZ - ČT2">
+  <programme start="20261206050200 +0100" stop="20261206051800 +0100" channel="CZ - ČT2">
     <title lang="sk">Klima v souvislostech (7/8)</title>
     <desc lang="sk">Klima a budovy
 Klíčové dopady klimatické změny pod drobnohledem. Jak posílit klimatickou odolnost české krajiny i tuzemských měst a obcí. Nová řada publicistického cyklu. Připravili M. Žák a D. Tichý, (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206051900 +0100" stop="20261206054600 +0100" channel="CZ - ČT2">
+  <programme start="20261206051800 +0100" stop="20261206054500 +0100" channel="CZ - ČT2">
     <title lang="sk">Křesťanský magazín</title>
     <desc lang="sk">Zajímavosti ze života víry. Uvádí J. Slomiany, (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206054600 +0100" stop="20261206060000 +0100" channel="CZ - ČT2">
+  <programme start="20261206054500 +0100" stop="20261206060000 +0100" channel="CZ - ČT2">
     <title lang="sk">Zprávy v českém znakovém jazyce</title>
     <desc lang="sk">(spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261206060000 +0100" stop="20261206065200 +0100" channel="CZ - ČT2">
-    <title lang="sk">Operace Barbarossa: V srdci temnoty (2/2)</title>
-    <desc lang="sk">Zima
-Od začátku září 1941 Wehrmacht postupoval na všech frontách. Němci dobyli Kyjev, Leningrad byl v obležení a Smolensk, původně bariéra na cestě do Moskvy, padl. Ještě před zimou chtěl Hitler využít situace a zahájit velkou operaci proti hlavnímu městu. Francouzský dokumentární cyklus, (dokument), bilingual</desc>
+  <programme start="20261206060000 +0100" stop="20261206065100 +0100" channel="CZ - ČT2">
+    <title lang="sk">Pearl Harbor: Drama v Pacifiku</title>
+    <desc lang="sk">Neděle 7. prosince 1941, časné ráno. Pod tropickým sluncem havajského souostroví Japonsko před 85 lety překvapivě zaútočilo na americkou základnu Pearl Harbor. Francouzský dokument, (dokument), bilingual</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206065200 +0100" stop="20261206072000 +0100" channel="CZ - ČT2">
+  <programme start="20261206065100 +0100" stop="20261206072000 +0100" channel="CZ - ČT2">
     <title lang="sk">Naše tradice</title>
     <desc lang="sk">Svatá Barbora a svatá Lucie
 Svátky dvou křesťanských mučednic v adventním období byly pro naše předky spjaté s dívčí nevinností, věštbami i strašením. Dokumentárním pořadem provází Miroslav Táborský (2014). Režie: O. Kallus, (dokument), stereo</desc>
@@ -3425,12 +3413,12 @@ Přímý přenos utkání základní skupiny (Tampere), (šport), stereo</desc>
     <desc lang="sk">Docusoap České televize o užívání života do poslední chvíle (2024). Režie: L. Kallistová Jablonská a J. Třešňák, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206142500 +0100" stop="20261206145000 +0100" channel="CZ - ČT2">
-    <title lang="sk">Na plovárně s Ondřejem Bankem</title>
-    <desc lang="sk">Rozhovor Marka Ebena s bývalým alpským lyžařem, který byl před deseti lety jedním z finalistů StarDance. Režie: J. Hojtaš, (zábava), stereo</desc>
+  <programme start="20261206142500 +0100" stop="20261206145100 +0100" channel="CZ - ČT2">
+    <title lang="sk">Na plovárně s Michaelem Cainem</title>
+    <desc lang="sk">Rozhovor Marka Ebena s vynikajícím anglickým hercem a spisovatelem uvádíme jako vzpomínku a k uctění jeho památky. Michael Caine odešel v úterý 1. 12. ve věku 93 let. Režie J. Hojtaš, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206145000 +0100" stop="20261206152000 +0100" channel="CZ - ČT2">
+  <programme start="20261206145100 +0100" stop="20261206152000 +0100" channel="CZ - ČT2">
     <title lang="sk">Manu a Matěj na cestě po Toskánsku (9/10)</title>
     <desc lang="sk">Tradiční moderátorská dvojice Emanuele Ridi a Matěj Ruppert na cestách za osobnostmi italské gastronomie, zajímavými lokálními produkty a recepty prosycenými italským sluncem. Tentokrát se vypraví do údolí podél řeky Serchio zvané Garfagnana. Režie: M. Herz, (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -3447,13 +3435,13 @@ Nejzajímavější stavební projekty realizované na našem území od vzniku s
 Přímý přenos utkání 26. kola nejvyšší ligy mužů, (šport), stereo</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206190000 +0100" stop="20261206192000 +0100" channel="CZ - ČT2">
+  <programme start="20261206190000 +0100" stop="20261206192100 +0100" channel="CZ - ČT2">
     <title lang="sk">Zašlapané projekty</title>
     <desc lang="sk">Dálník pana Andrleho
 Sen o unikátním motocyklu si český konstruktér splnil až v emigraci. Dokument z cyklu o unikátních nápadech, projektech a objevech, které za minulého režimu nesměly spatřit světlo světa (2009). Připravili L. Carbolová a J. Novák, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206192000 +0100" stop="20261206195000 +0100" channel="CZ - ČT2">
+  <programme start="20261206192100 +0100" stop="20261206195000 +0100" channel="CZ - ČT2">
     <title lang="sk">Zajímavosti z regionů</title>
     <desc lang="sk">Události a informace z kraje, v němž žijete, (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
@@ -3465,24 +3453,23 @@ Sen o unikátním motocyklu si český konstruktér splnil až v emigraci. Dokum
   </programme>
   <programme start="20261206200000 +0100" stop="20261206214000 +0100" channel="CZ - ČT2">
     <title lang="sk">Zlomené kopí</title>
-    <desc lang="sk">Ranč s velkými stády a obrovskými pozemky se stal jejich prokletím. Spencer Tracy v hlavní roli amerického westernu, oceněného Oscarem (1954). Dále hrají: R. Wagner, R. Widmark, K. Juradoová, E. G. Marshall, P. Ober... Režie: Edward Dmytryk, (film, western, dráma), bilingual, USA, 1954</desc>
+    <desc lang="sk">Ranč s velkými stády a obrovskými pozemky se stal jejich prokletím. Spencer Tracy v hlavní roli amerického westernu, oceněného Oscarem (1954). Dále hrají: R. Wagner, R. Widmark, K. Juradoová, E. G. Marshall, P. Ober... Režie: Edward Dmytryk, (film, western), bilingual, USA, 1954</desc>
     <category lang="sk">film</category>
-    <category lang="sk">dráma</category>
     <category lang="sk">western</category>
   </programme>
-  <programme start="20261206214000 +0100" stop="20261206232700 +0100" channel="CZ - ČT2">
+  <programme start="20261206214000 +0100" stop="20261206232600 +0100" channel="CZ - ČT2">
     <title lang="sk">Brilantní plán</title>
-    <desc lang="sk">On měl plán, ona zase motiv. Britsko-lucemburské kriminální drama o troufalé loupeži diamantů s Demi Mooreovou a Michaelem Cainem v hlavních rolích (2007). Dále hrají: L. Wilson, N. Jones, S. Townsend, N. Parker, N. Dormerová, J. Ackland, J. Aris... Režie: Michael Radford, (film, dráma, krimi), bilingual, Veľká Británia, 2007</desc>
+    <desc lang="sk">On měl plán, ona zase motiv. Britsko-lucemburské kriminální drama o troufalé loupeži diamantů s Demi Mooreovou a Michaelem Cainem v hlavních rolích. Film uvádíme jako vzpomínku na zesnulého Michaela Cainea (2007). Dále hrají: L. Wilson, N. Jones, S. Townsend, N. Parker, N. Dormerová, J. Ackland, J. Aris a další. Režie Michael Radford, (film, dráma, krimi), bilingual, Veľká Británia, 2007</desc>
     <category lang="sk">film</category>
     <category lang="sk">dráma</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206232700 +0100" stop="20261207003100 +0100" channel="CZ - ČT2">
+  <programme start="20261206232600 +0100" stop="20261207003000 +0100" channel="CZ - ČT2">
     <title lang="sk">Mimo systém</title>
     <desc lang="sk">Ti dva by nemohli být rozdílnější. Dvojportrét jedinečného páru v režii J. Vanýska a R. Vodičky, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261207003100 +0100" stop="20261207012900 +0100" channel="CZ - ČT2">
+  <programme start="20261207003000 +0100" stop="20261207012800 +0100" channel="CZ - ČT2">
     <title lang="sk">Catfishing: Hon na kybergang</title>
     <desc lang="sk">Začalo to romanticky, ale vzápětí se z toho stala noční můra? Zamilovali jste se do někoho přes internet a o dva měsíce později jste přišli o úspory na účtu? Pak jste se stali obětí catfishingu, stejně jako James Blake, jehož profil zneužili kyberpodvodníci. Britský dokument, (dokument), bilingual</desc>
     <category lang="sk">dokument</category>
@@ -3810,12 +3797,12 @@ Speváčka Blanka Šrůmová a kúzelník Pavel Kožíšek sú ďalšími hosťa
     <desc lang="sk">Pekné bývanie nie je o luxuse, ale o inšpirácii a nápadoch. A zručný majster Pepa Libický má plno nápadov doslova na celý program. Podelí sa s nami o najnovšie trendy v materiáloch aj technológiách, predstaví nevšedné realizácie, zrenovuje nábytok na exkluzívne kúsky, sprostredkuje návštevu inšpiratívnych domovov a pridá aj rady bytových architektov., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206083000 +0100" stop="20261206093000 +0100" channel="CZ - PRIMA SK">
+  <programme start="20261206083000 +0100" stop="20261206093500 +0100" channel="CZ - PRIMA SK">
     <title lang="sk">Show Jana Krause</title>
     <desc lang="sk">Jan Kraus, ako ho poznáte, v úspešnej šou! Aktuálni hostia, témy bez cenzúry a tá najlepšia late night show., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206093000 +0100" stop="20261206100500 +0100" channel="CZ - PRIMA SK">
+  <programme start="20261206093500 +0100" stop="20261206100500 +0100" channel="CZ - PRIMA SK">
     <title lang="sk">Prima ČESKO</title>
     <desc lang="sk">Cestujte s nami po Česku a spoznajte najzaujímavejšie miesta u našich západných susedov., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -3864,12 +3851,12 @@ Speváčka Blanka Šrůmová a kúzelník Pavel Kožíšek sú ďalšími hosťa
     <desc lang="sk">Farma Vojty Kotka je späť a s ňou ďalší rok života na českom vidieku. Na farme, ktorá sa každý deň mení, pribúdajú zvieratá, úroda aj práca okolo domu. Rodina postupne zisťuje, čo všetko obnáša zapustiť korene v malej dedine. Druhá sezóna prinesie nové výzvy, radosti aj poriadnu dávku driny. Sledujte, ako sa z farmárskeho sna stáva skutočný domov. Program je opatrený skrytými titulkami (ST), (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206170000 +0100" stop="20261206174500 +0100" channel="CZ - PRIMA SK">
+  <programme start="20261206170000 +0100" stop="20261206175000 +0100" channel="CZ - PRIMA SK">
     <title lang="sk">Zdeňkova akademie</title>
     <desc lang="sk">Program Zdeňkova akademie je nefalšovanou školou varenia Zdeňka Pohlreicha. Ten si svojich žiakov vybral doslova z radov divákov a neváhal ich pozvať rovno do svojej kuchyne. Dvanásť premiérových dielov, dvanásť kuchárskych techník! Priamo v praxi ich zažijete nielen prostredníctvom kuchárov tých najlepších reštaurácií, ale aj v domácom prostredí Zdeňkovho obľúbeného statku. Ako si Zdeňek poradí s úlohou učiteľa? A ako obstoja jeho žiaci? To si rozhodne nenechajte ujsť. Program je opatrený skrytými titulkami (ST), (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206174500 +0100" stop="20261206190000 +0100" channel="CZ - PRIMA SK">
+  <programme start="20261206175000 +0100" stop="20261206190000 +0100" channel="CZ - PRIMA SK">
     <title lang="sk">Půlnoční zpověď I (1)</title>
     <sub-title lang="sk">Kapitola první</sub-title>
     <desc lang="sk">(Kapitola první), Ďalšie osudy kňaza Alberta a vzťahovej terapeutky Stely, v ktorých nahliadneme hlbšie do ich minulosti. Samovražda Marianny Krausovej odkryje vypäté vzťahy v zámožnej rodine jej exmanžela, ale znovu pretne aj osudy súrodencov. U Stely si totiž tesne pred svojou smrťou Marianna odložila kabelku so šokujúcim obsahom. Detektívny príbeh. Hrajú: M. Plánková, M. Lambora, J. Dvořák, M. Taclík, L. Příkazký, Ch. Poullain, I. Orozovič, D. Barešová a ďalší. Réžia: J. Bártů. Program je opatrený skrytými titulkami (ST), (seriál, komédia, dráma), stereo, 2023</desc>
@@ -3924,20 +3911,31 @@ Jedinečná a zábavná show, v ktorej okrem oslávenca Jaromíra Jágra budú �
     <display-name>CNN Prima News</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
   </channel>
-  <programme start="20261206012000 +0100" stop="20261206015000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261206012000 +0100" stop="20261206014000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Hlasy zločinu</title>
     <desc lang="sk">(spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261206015000 +0100" stop="20261206024000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261206014000 +0100" stop="20261206021500 +0100" channel="CZ - CNN PRIMA NEWS">
+    <title lang="sk">Půlnoční hudba</title>
+    <desc lang="sk">VELIKÁNI FILMOVÉ HUDBY
+Koncerty bez vstupenky s Českým národním symfonickým orchestrem., (hudba), stereo</desc>
+    <category lang="sk">hudba</category>
+  </programme>
+  <programme start="20261206021500 +0100" stop="20261206024000 +0100" channel="CZ - CNN PRIMA NEWS">
+    <title lang="sk">Prima ČESKO</title>
+    <desc lang="sk">Cestujte s námi po Česku a poznejte nejzajímavější místa naší země., (zábava), stereo</desc>
+    <category lang="sk">zábava</category>
+  </programme>
+  <programme start="20261206024000 +0100" stop="20261206024500 +0100" channel="CZ - CNN PRIMA NEWS">
+    <title lang="sk">HLAVNÍ ZPRÁVY</title>
+    <desc lang="sk">Ty nejdůležitější aktuální zprávy z domova i ze světa v hlavní zpravodajské relaci. Atraktivně a srozumitelně., (spravodajstvo), stereo</desc>
+    <category lang="sk">spravodajstvo</category>
+  </programme>
+  <programme start="20261206024500 +0100" stop="20261206034500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Co na to vaše zdraví</title>
     <desc lang="sk">Výchova dětí bez křiku
 Výchova dětí bez křiku, (spravodajstvo), stereo</desc>
-    <category lang="sk">spravodajstvo</category>
-  </programme>
-  <programme start="20261206024000 +0100" stop="20261206034500 +0100" channel="CZ - CNN PRIMA NEWS">
-    <title lang="sk">HLAVNÍ ZPRÁVY</title>
-    <desc lang="sk">Ty nejdůležitější aktuální zprávy z domova i ze světa v hlavní zpravodajské relaci. Atraktivně a srozumitelně., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
   <programme start="20261206034500 +0100" stop="20261206040500 +0100" channel="CZ - CNN PRIMA NEWS">
@@ -3980,12 +3978,12 @@ Výchova dětí bez křiku, (spravodajstvo), stereo</desc>
     <desc lang="sk">Cestujte s námi po Česku a poznejte nejzajímavější místa naší země., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206110000 +0100" stop="20261206115000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261206110000 +0100" stop="20261206115500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">PARTIE Terezie Tománkové</title>
     <desc lang="sk">Tah dámou!, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261206115000 +0100" stop="20261206130000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261206115500 +0100" stop="20261206130000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">PARTIE Terezie Tománkové</title>
     <desc lang="sk">Politická debata Terezie Tománkové na témata, která hýbou společností., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
@@ -4045,12 +4043,12 @@ Výchova dětí bez křiku, (spravodajstvo), stereo</desc>
     <desc lang="sk">(zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206194500 +0100" stop="20261206213000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261206194500 +0100" stop="20261206212500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Zpravodajské centrum</title>
     <desc lang="sk">(spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261206213000 +0100" stop="20261206220000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261206212500 +0100" stop="20261206220000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Spáleniště... Příběhy hasičů</title>
     <desc lang="sk">Tragédie v Koryčanech
 Tragédie v Koryčanech, (spravodajstvo), stereo</desc>
@@ -4075,46 +4073,46 @@ Tragédie v Koryčanech, (spravodajstvo), stereo</desc>
     <display-name>Prima Cool SK</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/6abbba4fbabb01c0a5cb45e1be4e41ae.svg" />
   </channel>
-  <programme start="20261206013500 +0100" stop="20261206015500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206013500 +0100" stop="20261206020000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Comedy Club</title>
     <desc lang="sk">Jan Geryk, Jan Studnička, Adéla Elbel, Lukáš Pavlásek
 Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ neznáme talenty, aby počas polhodiny ukázal, že veselosť sa dá prejaviť mnohými spôsobmi – od tichého chichotania až po rehot, z ktorého vás budú chytať kŕče. Český komediálny program (2017)., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206015500 +0100" stop="20261206022000 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206020000 +0100" stop="20261206022500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Comedy Club</title>
     <desc lang="sk">Tomáš Měcháček, Jaroslav Cerman, Lujza Schrameková, Arnošt Frauenberg
 Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ neznáme talenty, aby počas polhodiny ukázal, že veselosť sa dá prejaviť mnohými spôsobmi – od tichého chichotania až po rehot, z ktorého vás budú chytať kŕče. Český komediálny program (2017)., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206022000 +0100" stop="20261206030000 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206022500 +0100" stop="20261206030500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Křik u sousedů / Podivné ráno / Ztracené dítě / Fetky u kostela
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je opatrený skrytými titulkami (ST), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206030000 +0100" stop="20261206034500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206030500 +0100" stop="20261206035000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Hlídka v centru Prahy I / Dceři došla trpělivost / Hlídka v centru Prahy II
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je opatrený skrytými titulkami (ST), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206034500 +0100" stop="20261206043500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206035000 +0100" stop="20261206044000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Autosalon</title>
     <desc lang="sk">Svetové novinky, neľútostné testy či koncepty budúcnosti v tradičnom motoristickom magazíne., (šport), stereo</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206043500 +0100" stop="20261206050500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206044000 +0100" stop="20261206051000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Partička</title>
     <desc lang="sk">Improvizačná show, v ktorej je zábava tak hustá, že by sa dala krájať. Nenechajte si ujsť jedinečnú príležitosť vidieť, ako si konečne niekto robí srandu aj z Genzera a Suchánka. Konkrétne teda ich kolegovia Igor Chmela, Ondřej Sokol a samozrejme, Dano Dangl. A ako také trápenie známych zabávačov vyzerá? Uvidíte v Partičke!, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206050500 +0100" stop="20261206053000 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206051000 +0100" stop="20261206053500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Bikesalon</title>
     <desc lang="sk">Už žiadne premýšľanie, kam na výlet s bicyklom, aké vybavenie vybrať, ako sa pripraviť na sezónu či na čo si dať pri cykloturistike pozor! Magazín Bikesalon je novou bibliou pre všetkých cyklistov. Zahŕňa predvádzanie a testovanie všetkých druhov bicyklov, príslušenstva, doplnkov aj oblečenia., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206053000 +0100" stop="20261206054500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206053500 +0100" stop="20261206054500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Vlakem přes Labské údolí</title>
     <desc lang="sk">(dokument), stereo</desc>
     <category lang="sk">dokument</category>
@@ -4128,26 +4126,26 @@ Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ nezn�
     <desc lang="sk">(dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206061500 +0100" stop="20261206071500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206061500 +0100" stop="20261206071000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Top Gear XII (5)</title>
     <sub-title lang="sk">The Ferrari vs powerboat race</sub-title>
     <desc lang="sk">(The Ferrari vs powerboat race), Najslávnejší motoristický magazín sveta, ktorý pravidelne sleduje tristo miliónov divákov. Vizuálne pôsobivé predstavenie vozidiel je sprevádzané odľahčeným komentárom, ktorý zaujme nielen technických nadšencov. Preteky auta s rýchlovlakom, futbal s autami a mnoho ďalších šialených nápadov. A k tomu všetkému nesúrodá, a zároveň skvele sa doplňujúca trojica vtipných moderátorov. Britský magazín (2008 - 2009). Účinkujú: J. Clarkson, J. May, R. Hammond a ďalší. Program je opatrený skrytými titulkami (ST), (zábava, komédia), stereo, Veľká Británia, 2008</desc>
     <category lang="sk">zábava</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261206071500 +0100" stop="20261206081000 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206071000 +0100" stop="20261206081000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Prima Partička</title>
     <desc lang="sk">Jakub Žáček
 Obľúbená a nespútaná Partička! Sledujte show, ktorá srší humorom, improvizáciou a neskutočnými momentmi, za ktorými aj tentokrát stoja Michal Suchánek, Richard Genzer, Daniel Dangl, Igor Chmela a Michal Novotný., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206081000 +0100" stop="20261206090500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206081000 +0100" stop="20261206090000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Křik u sousedů / Podivné ráno / Ztracené dítě / Fetky u kostela
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je opatrený skrytými titulkami (ST), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206090500 +0100" stop="20261206095500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206090000 +0100" stop="20261206095500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Hlídka v centru Prahy I / Dceři došla trpělivost / Hlídka v centru Prahy II
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je opatrený skrytými titulkami (ST), (dokument), stereo</desc>
@@ -4158,29 +4156,29 @@ Obľúbená a nespútaná Partička! Sledujte show, ktorá srší humorom, impro
     <desc lang="sk">Svetové novinky, neľútostné testy či koncepty budúcnosti v tradičnom motoristickom magazíne., (šport), stereo</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206110500 +0100" stop="20261206113500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206110500 +0100" stop="20261206113000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Comedy Club</title>
     <desc lang="sk">Jan Geryk, Jan Studnička, Adéla Elbel, Lukáš Pavlásek
 Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ neznáme talenty, aby počas polhodiny ukázal, že veselosť sa dá prejaviť mnohými spôsobmi – od tichého chichotania až po rehot, z ktorého vás budú chytať kŕče. Český komediálny program (2017)., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206113500 +0100" stop="20261206115500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206113000 +0100" stop="20261206115500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Comedy Club</title>
     <desc lang="sk">Tomáš Měcháček, Jaroslav Cerman, Lujza Schrameková, Arnošt Frauenberg
 Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ neznáme talenty, aby počas polhodiny ukázal, že veselosť sa dá prejaviť mnohými spôsobmi – od tichého chichotania až po rehot, z ktorého vás budú chytať kŕče. Český komediálny program (2017)., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206115500 +0100" stop="20261206125500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206115500 +0100" stop="20261206125000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Prima Partička</title>
     <desc lang="sk">Obľúbená a nespútaná Partička! Sledujte show, ktorá srší humorom, improvizáciou a neskutočnými momentmi, za ktorými aj tento rok budú stáť Michal Suchánek, Richard Genzer, Daniel Dangl, Igor Chmela a Michal Novotný spoločne so špeciálnymi hosťami!, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206125500 +0100" stop="20261206133500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206125000 +0100" stop="20261206133500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Partička</title>
     <desc lang="sk">Improvizačná show, v ktorej je zábava tak hustá, že by sa dala krájať. Nenechajte si ujsť jedinečnú príležitosť vidieť, ako si konečne niekto robí srandu aj z Genzera a Suchánka. Konkrétne teda ich kolegovia Igor Chmela, Ondřej Sokol a samozrejme, Dano Dangl. A ako také trápenie známych zabávačov vyzerá? Uvidíte v Partičke!, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206133500 +0100" stop="20261206140500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206133500 +0100" stop="20261206140000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Simpsonovi XIX (15)</title>
     <sub-title lang="sk">Není kouře bez tance</sub-title>
     <desc lang="sk">(Není kouře bez tance), Taká normálna žltá rodinka... Americký kultový animovaný seriál (2007 - 2008). Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, komédia, rodinný, animovaný), stereo, USA, 2008</desc>
@@ -4189,7 +4187,7 @@ Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ nezn�
     <category lang="sk">rodinný</category>
     <category lang="sk">animovaný</category>
   </programme>
-  <programme start="20261206140500 +0100" stop="20261206142500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206140000 +0100" stop="20261206142500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Simpsonovi XIX (16)</title>
     <sub-title lang="sk">Táta na útěku</sub-title>
     <desc lang="sk">(Táta na útěku), Taká normálna žltá rodinka... Americký kultový animovaný seriál (2007 - 2008). Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, komédia, rodinný, animovaný), stereo, USA, 2008</desc>
@@ -4210,19 +4208,19 @@ Moderátor Tomáš Jeřábek privíta obľúbených interpretov aj zatiaľ nezn�
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je opatrený skrytými titulkami (ST), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206161000 +0100" stop="20261206171000 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206161000 +0100" stop="20261206171500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Autosalon</title>
     <desc lang="sk">Svetové novinky, neľútostné testy či koncepty budúcnosti v tradičnom motoristickom magazíne., (šport), stereo</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261206171000 +0100" stop="20261206182000 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206171500 +0100" stop="20261206182500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Top Gear XII (6)</title>
     <sub-title lang="sk">The 'sensible' Fiesta test</sub-title>
     <desc lang="sk">(The 'sensible' Fiesta test), Najslávnejší motoristický magazín sveta, ktorý pravidelne sleduje tristo miliónov divákov. Vizuálne pôsobivé predstavenie vozidiel je sprevádzané odľahčeným komentárom, ktorý zaujme nielen technických nadšencov. Preteky auta s rýchlovlakom, futbal s autami a mnoho ďalších šialených nápadov. A k tomu všetkému nesúrodá, a zároveň skvele sa doplňujúca trojica vtipných moderátorov. Britský magazín (2008 - 2009). Účinkujú: J. Clarkson, J. May, R. Hammond a ďalší. Program je opatrený skrytými titulkami (ST), (zábava, komédia), stereo, Veľká Británia, 2008</desc>
     <category lang="sk">zábava</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261206182000 +0100" stop="20261206185000 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261206182500 +0100" stop="20261206185000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Simpsonovi XIX (17)</title>
     <sub-title lang="sk">Kraví apokalypsa</sub-title>
     <desc lang="sk">(Kraví apokalypsa), Taká normálna žltá rodinka... Americký kultový animovaný seriál (2007 - 2008). Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, komédia, rodinný, animovaný), stereo, USA, 2008</desc>
@@ -4306,14 +4304,14 @@ Obľúbená a nespútaná Partička! Sledujte show, ktorá srší humorom, impro
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261206023000 +0100" stop="20261206031500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206023000 +0100" stop="20261206031000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Záchranáři z hor III (9)</title>
     <sub-title lang="sk">Zády ke zdi 1/2</sub-title>
     <desc lang="sk">(Zády ke zdi 1/2), V lesoch okolo Ramsau sa objavil medveď, ktorý roztrhal miestnym farmárom zopár oviec. Je teda povolaná expertka na medvede, aby pomohla. Ukazuje sa, že je to Susanne Tiefenseerová, ktorá z Ramsau pred dvadsiatimi rokmi odišla. Susanne však náhle zmizla a nie je k nájdeniu. V lese po nej zostala zakrvavená bunda a tiež zranený medveď. Nemecký seriál (2012). Hrajú: M. Gruber, S. von Poserová, S. Stumphová a ďalší. Program je opatrený skrytými titulkami (ST), (seriál, akcia), stereo, 2012</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">akcia</category>
   </programme>
-  <programme start="20261206031500 +0100" stop="20261206035500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206031000 +0100" stop="20261206035500 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Záchranáři z hor III (10)</title>
     <sub-title lang="sk">Zády ke zdi 2/2</sub-title>
     <desc lang="sk">(Zády ke zdi 2/2), Pátranie po Susanne nakoniec úspešné, vďaka tomu, že jej otec povie Andreasovi pravdu a navedie ho na myšlienku, že bola unesená. Andreas sa rozhodne zostať v Ramsau a doktorka Auerbachová mu ponúka tykanie. Nemecký seriál (2012). Hrajú: M. Gruber, S. von Poserová, S. Stumphová a ďalší. Program je opatrený skrytými titulkami (ST), (seriál, akcia), stereo, 2012</desc>
@@ -4325,12 +4323,12 @@ Obľúbená a nespútaná Partička! Sledujte show, ktorá srší humorom, impro
     <desc lang="sk">Talkshow 21. storočia, v ktorej Michal Suchánek a Richard Genzer prichádzajú každý týždeň so zaujímavými hosťami. Nielen slávne tváre vám moderátori predstavia v inom svetle, než ako ste na nich boli zvyknutí. Tešiť sa môžete na netradičný večer, kde nie je núdza o zaujímavé bonusy. Réžia: O. Sokol., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206044500 +0100" stop="20261206053500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206044500 +0100" stop="20261206053000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Jak se staví sen</title>
     <desc lang="sk">Sledujte premeny vašich domovov a splňte si sen o krajšom bývaní. Za päť dní vytvoríme nové miesto, kde sa nielen lepšie býva, ale aj lepšie žije. Chýbať nebudú ani rady dizajnérov a odborníkov. Uvádza L. Něrgešová. Program je opatrený skrytými titulkami (ST), (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206053500 +0100" stop="20261206054500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206053000 +0100" stop="20261206054500 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Relaxační podívaná</title>
     <desc lang="sk">Relaxační podívaná, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -4370,28 +4368,28 @@ Tentokrát sa Zdeněk Pohlreich vráti do dvojice reštaurácií, v ktorých ned
     <category lang="sk">seriál</category>
     <category lang="sk">akcia</category>
   </programme>
-  <programme start="20261206103000 +0100" stop="20261206112500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206103000 +0100" stop="20261206113000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Záchranáři z hor III (10)</title>
     <sub-title lang="sk">Zády ke zdi 2/2</sub-title>
     <desc lang="sk">(Zády ke zdi 2/2), Pátranie po Susanne nakoniec úspešné, vďaka tomu, že jej otec povie Andreasovi pravdu a navedie ho na myšlienku, že bola unesená. Andreas sa rozhodne zostať v Ramsau a doktorka Auerbachová mu ponúka tykanie. Nemecký seriál (2012). Hrajú: M. Gruber, S. von Poserová, S. Stumphová a ďalší. Program je opatrený skrytými titulkami (ST), (seriál, akcia), stereo, 2012</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">akcia</category>
   </programme>
-  <programme start="20261206112500 +0100" stop="20261206123000 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206113000 +0100" stop="20261206123500 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Velmi křehké vztahy II (97)</title>
     <sub-title lang="sk">Promyšlený krok</sub-title>
     <desc lang="sk">(Promyšlený krok), Na všetko sama. Svadba sa nekoná. Pôvodný český seriál. Hrajú: D. Morávková, Z. Žádníková-Volencová, H. Holišová, D. Bambas, V. Limr, L. Termerová, J. Kačer, O. Kallus, O. Vízner, S. Rašilov, M. Mejzlík, J. Maléř a ďalší. Réžia: V. Drha., (seriál, romantika), stereo, Česká republika, 2012</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261206123000 +0100" stop="20261206134000 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206123500 +0100" stop="20261206134000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Velmi křehké vztahy II (98)</title>
     <sub-title lang="sk">Jsme svoji</sub-title>
     <desc lang="sk">(Jsme svoji), V ohrození. Z posledných síl. Záver druhej série pôvodného českého seriálu. Hrajú: D. Morávková, Z. Žádníková-Volencová, H. Holišová, D. Bambas, V. Limr, L. Termerová, J. Kačer, O. Kallus, O. Vízner, S. Rašilov, M. Mejzlík, J. Maléř a ďalší. Réžia: V. Drha., (seriál, romantika), stereo, Česká republika, 2012</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261206134000 +0100" stop="20261206153000 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206134000 +0100" stop="20261206153500 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Inga Lindström IV (3)</title>
     <sub-title lang="sk">Emma Svenssonová a láska</sub-title>
     <desc lang="sk">(Emma Svenssonová a láska), Mladá študentka Hilla sa rozhoduje, či je jej snúbenec, bohatý právnik Max, pre ňu ten pravý. Na babičkinom statku sa zamiluje do chudobného Frederika, ktorého pozná už od detstva. Nemecký romantický príbeh z cyklu televíznych filmov podľa románov Ingy Lindströmovej (2007). Hrajú: H. Kellerová, K. H. Vosgerau, I. Schönherrová a ďalší. Réžia: K. Meederová., (seriál, dráma, romantika), stereo, Nemecko, 2006</desc>
@@ -4399,7 +4397,7 @@ Tentokrát sa Zdeněk Pohlreich vráti do dvojice reštaurácií, v ktorých ned
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261206153000 +0100" stop="20261206162500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206153500 +0100" stop="20261206163000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">V hre je láska I (91)</title>
     <sub-title lang="sk">Návštěva</sub-title>
     <desc lang="sk">(Návštěva), Defne pochádza zo skromných pomerov a v živote má iba starosti a chaos. Ömer je naopak úspešný introvertný workoholik z bohatej rodiny, ktorá sa mu snaží nájsť nevestu za každú cenu. Týchto dvoch úplne odlišných ľudí nespojil len osud, niekto mu značne pomohol... Turecký romantický seriál (2015). Hrajú: E. Sanguová, B. Arduç, S. Bademci a ďalší., (seriál, komédia, romantika), stereo</desc>
@@ -4407,7 +4405,7 @@ Tentokrát sa Zdeněk Pohlreich vráti do dvojice reštaurácií, v ktorých ned
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261206162500 +0100" stop="20261206172000 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206163000 +0100" stop="20261206172500 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">V hre je láska I (92)</title>
     <sub-title lang="sk">Hádka</sub-title>
     <desc lang="sk">(Hádka), Defne pochádza zo skromných pomerov a v živote má iba starosti a chaos. Ömer je naopak úspešný introvertný workoholik z bohatej rodiny, ktorá sa mu snaží nájsť nevestu za každú cenu. Týchto dvoch úplne odlišných ľudí nespojil len osud, niekto mu značne pomohol... Turecký romantický seriál (2015). Hrajú: E. Sanguová, B. Arduç, S. Bademci a ďalší., (seriál, komédia, romantika), stereo</desc>
@@ -4415,7 +4413,7 @@ Tentokrát sa Zdeněk Pohlreich vráti do dvojice reštaurácií, v ktorých ned
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261206172000 +0100" stop="20261206182500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206172500 +0100" stop="20261206182500 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Ano, šéfe!</title>
     <desc lang="sk">Restaurace Blue Note - Kralupy nad Vltavou
 Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snažiť pomôcť majiteľom a kuchárom v reštaurácii Blue Note. Podarí sa mu aj túto reštauráciu priviesť na lepšiu cestu? Program je opatrený skrytými titulkami (ST)Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snažiť pomôcť majiteľom a kuchárom v reštaurácii Blue Note. Podarí sa mu aj túto reštauráciu priviesť na lepšiu cestu? Program je opatrený skrytými titulkami (ST) (2010), (zábava), stereo</desc>
@@ -4435,7 +4433,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">seriál</category>
     <category lang="sk">akcia</category>
   </programme>
-  <programme start="20261206201500 +0100" stop="20261206220500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206201500 +0100" stop="20261206221000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Inga Lindström IV (4)</title>
     <sub-title lang="sk">Inga Lindströmová. Leto pri jazere Lilja</sub-title>
     <desc lang="sk">(Inga Lindströmová. Leto pri jazere Lilja), Hanne sa rozpadá manželstvo a jej dcéra Lina odchádza z domu študovať, a tak Linu pozve na dovolenku k jazeru Lilja. Tu sa Hanna zamiluje do farmára Pera a Lina do Carla, ktorý jej nedávno pomohol vyviaznuť z autonehody. Nemecký romantický príbeh z cyklu televíznych filmov podľa románov Ingy Lindströmovej (2007). Hrajú: Ch. Rainerová, J. Horst, J.-M. Böhrnsen a ďalší. Réžia: J. Delbridge., (seriál, dráma, romantika, rozprávka), stereo, Nemecko, 2007</desc>
@@ -4444,20 +4442,20 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">romantika</category>
     <category lang="sk">rozprávka</category>
   </programme>
-  <programme start="20261206220500 +0100" stop="20261206230500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206221000 +0100" stop="20261206231000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Ano, šéfe!</title>
     <desc lang="sk">Restaurace Blue Note - Kralupy nad Vltavou
 Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snažiť pomôcť majiteľom a kuchárom v reštaurácii Blue Note. Podarí sa mu aj túto reštauráciu priviesť na lepšiu cestu? Program je opatrený skrytými titulkami (ST)Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snažiť pomôcť majiteľom a kuchárom v reštaurácii Blue Note. Podarí sa mu aj túto reštauráciu priviesť na lepšiu cestu? Program je opatrený skrytými titulkami (ST) (2010), (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261206230500 +0100" stop="20261207001000 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261206231000 +0100" stop="20261207001500 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Velmi křehké vztahy II (97)</title>
     <sub-title lang="sk">Promyšlený krok</sub-title>
     <desc lang="sk">(Promyšlený krok), Na všetko sama. Svadba sa nekoná. Pôvodný český seriál. Hrajú: D. Morávková, Z. Žádníková-Volencová, H. Holišová, D. Bambas, V. Limr, L. Termerová, J. Kačer, O. Kallus, O. Vízner, S. Rašilov, M. Mejzlík, J. Maléř a ďalší. Réžia: V. Drha., (seriál, romantika), stereo, Česká republika, 2012</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261207001000 +0100" stop="20261207010500 +0100" channel="CZ - PRIMA LOVE">
+  <programme start="20261207001500 +0100" stop="20261207011000 +0100" channel="CZ - PRIMA LOVE">
     <title lang="sk">Velmi křehké vztahy II (98)</title>
     <sub-title lang="sk">Jsme svoji</sub-title>
     <desc lang="sk">(Jsme svoji), V ohrození. Z posledných síl. Záver druhej série pôvodného českého seriálu. Hrajú: D. Morávková, Z. Žádníková-Volencová, H. Holišová, D. Bambas, V. Limr, L. Termerová, J. Kačer, O. Kallus, O. Vízner, S. Rašilov, M. Mejzlík, J. Maléř a ďalší. Réžia: V. Drha., (seriál, romantika), stereo, Česká republika, 2012</desc>
@@ -4513,23 +4511,23 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <desc lang="sk">(dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206054500 +0100" stop="20261206060000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206054500 +0100" stop="20261206060500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vysielacia prestávka</title>
     <desc lang="sk">stereo</desc>
   </programme>
-  <programme start="20261206060000 +0100" stop="20261206064000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206060500 +0100" stop="20261206064500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Otec proti dědovi / Rozsběsněný manžel / Dealer
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206064000 +0100" stop="20261206072000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206064500 +0100" stop="20261206072500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Kočárek v řece / Falešná těhotná / Romeo a Julie / Žená v pátrání
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261206072000 +0100" stop="20261206091000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206072500 +0100" stop="20261206091500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Julie Lescautová VIII (4)</title>
     <sub-title lang="sk">Nevesta z Pont Neuf</sub-title>
     <desc lang="sk">(Nevesta z Pont Neuf), Uškrtená mladá žena je nájdená v lodi zmietanej na rieke. Okolnosti jej smrti komisárke Lescautovej pripomínajú prípad, ktorý vyriešila už pred rokmi. Lenže páchateľ je opäť na slobode a práve ona má byť ďalšou obeťou... Francúzsky kriminálny seriál (2010). Hrajú: V. Genestová, G. Gabriel, J. Lauretová a ďalší. Réžia: Ch. Barbier. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, dráma, krimi), stereo, 2000</desc>
@@ -4537,7 +4535,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">dráma</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206091000 +0100" stop="20261206110000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206091500 +0100" stop="20261206110500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Midsomeru XXII (4)</title>
     <sub-title lang="sk">Vraždy strašiakov</sub-title>
     <desc lang="sk">(Vraždy strašiakov), V dedine sa koná festival slamených strašiakov na podporu kostola vikára Oscara, ktorý pred rokmi vyhral milióny v lotérii. V deň začiatku festivalu nájdu jeho dcéru Naomi uškrtenú a naaranžovanú do podoby strašiaka... Britský detektívny seriál (2021). Hrajú: N. Dudgeon, N. Hendrix, F. Dolmanová a ďalší. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, dráma, krimi, fantastika), stereo, 2021</desc>
@@ -4546,7 +4544,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">krimi</category>
     <category lang="sk">fantastika</category>
   </programme>
-  <programme start="20261206110000 +0100" stop="20261206125000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206110500 +0100" stop="20261206125500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Julie Lescautová IX (4)</title>
     <sub-title lang="sk">Priznanie</sub-title>
     <desc lang="sk">(Priznanie), Rok po zadržaní Kevina Berjota, ktorý pri vlámaní zavraždil majiteľku domu, pani Meierovú, predvoláva sudca Júlie ako svedkyňu. Zatýkanie bolo pre Julie veľmi traumatizujúce, pretože páchateľ ju zvlášť surovo ohrozoval zbraňou. Navyše Júliina dcéra Sára spolupracuje na Berjotovej obhajobe... Vychádza najavo, že prípad nie je zďaleka tak jasný, ako sa pôvodne zdalo. Kevin išiel do domu naisto s tým, že majiteľka mala druhý deň kupovať nehnuteľnosť za 300-tisíc eur a hotovosť prechovávala v sejfe. Vo výpovedi však uviedol, že sa k peniazom nedostal... Francúzsky kriminálny seriál (2012). Hrajú: V. Genestová, G. Gabriel, J. Lauretová a ďalší. Réžia: Ch. Bonnet. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, dráma, krimi), stereo, 2000</desc>
@@ -4554,7 +4552,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">dráma</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206125000 +0100" stop="20261206134000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206125500 +0100" stop="20261206134500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Kitzbühelu II (4)</title>
     <sub-title lang="sk">Svatojánský oheň</sub-title>
     <desc lang="sk">(Svatojánský oheň), Počas svätojánskych slávností sa v ohni nájde ľudská lebka. Obeť je identifikovaná ako miestny veterinár doktor Fiala. Kriminalisti Andreas a Karin rozbiehajú pátranie... Rakúsky kriminálny seriál (2002). Hrajú: K. Sprengerová, H. Sigl, A. L'Arrongeová a ďalší. Réžia: C. Lang. Program je opatrený skrytými titulkami (ST), (seriál, akcia, krimi), 2002</desc>
@@ -4562,7 +4560,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">akcia</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206134000 +0100" stop="20261206143500 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206134500 +0100" stop="20261206144000 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Kitzbühelu II (5)</title>
     <sub-title lang="sk">Idol</sub-title>
     <desc lang="sk">(Idol), Kitzbühelskí kriminalisti vyšetrujú smrť lyžiarskeho pretekára, pod ktorým sa prelomila lávka. Karin a Andreas majú podozrenie na cudzie zavinenie... Rakúsky kriminálny seriál (2002). Hrajú: K. Sprengerová, H. Sigl, A. L'Arrongeová a ďalší. Réžia: M. Zens. Program je opatrený skrytými titulkami (ST), (seriál, akcia, krimi), 2002</desc>
@@ -4570,7 +4568,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">akcia</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206143500 +0100" stop="20261206163000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206144000 +0100" stop="20261206163500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Midsomeru XXII (5)</title>
     <sub-title lang="sk">Pripravte sa na smrť</sub-title>
     <desc lang="sk">(Pripravte sa na smrť), Ochotnícky divadelný súbor Midsomerskí komedianti skúša známu komickú operu Piráti z Penzance. Počas jednej zo skúšok nájdu v truhlici s pokladom mŕtve telo neznámeho muža. Šéfinšpektor Barnaby začína pátranie v dedine, kde sa všetci poznajú... Britský detektívny seriál (2021). Hrajú: N. Dudgeon, N. Hendrix, F. Dolmanová a ďalší. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, dráma, krimi, fantastika), stereo, 2021</desc>
@@ -4579,7 +4577,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">krimi</category>
     <category lang="sk">fantastika</category>
   </programme>
-  <programme start="20261206163000 +0100" stop="20261206182000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206163500 +0100" stop="20261206182500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Julie Lescautová X (1)</title>
     <sub-title lang="sk">Smrt houslistky</sub-title>
     <desc lang="sk">(Smrt houslistky), Pri skúške je nádejná zavraždená huslistka Esther, ktorú nedávno angažoval slávny dirigent Corman. Esther nebola príliš obľúbená kvôli svojej ctižiadostivosti. Pri vražde ale zmizli aj vzácne husle. Prípad nie je ľahký a vyšetrovanie komplikujú výpadky pamäti, ktorými trpí komisárka Lescautová... Francúzsky kriminálny seriál (2013). Hrajú: V. Genestová, G. Gabriel, J. Lauretová a ďalší. Réžia: A. Choquart. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, dráma, krimi), stereo, 2001</desc>
@@ -4587,7 +4585,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">dráma</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206182000 +0100" stop="20261206191500 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206182500 +0100" stop="20261206192000 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Kitzbühelu II (6)</title>
     <sub-title lang="sk">Jízda smrti</sub-title>
     <desc lang="sk">(Jízda smrti), Andreas a Karin vyšetrujú smrť nádejného lyžiara, ktorý v plnej rýchlosti narazil na nastražené lano. Kriminalisti začnú najprv rozpletať jeho zložité rodinné vzťahy... Rakúsky kriminálny seriál (2002). Hrajú: K. Sprengerová, H. Sigl, A. L'Arrongeová a ďalší. Réžia: M. Zens. Program je opatrený skrytými titulkami (ST), (seriál, akcia, krimi), 2003</desc>
@@ -4595,7 +4593,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">akcia</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206191500 +0100" stop="20261206201500 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206192000 +0100" stop="20261206202000 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Kitzbühelu III (1)</title>
     <sub-title lang="sk">Barvy smrti</sub-title>
     <desc lang="sk">(Barvy smrti), Kriminalisti Karin a Andreas tentoraz čelia vrahovi milujúcemu maliarstvo. Svoje obete totiž aranžuje do pozícií známych z obrazov... Rakúsky kriminálny seriál (2002). Hrajú: K. Sprengerová, H. Sigl, A. L'Arrongeová, H. Marecek a ďalší. Réžia: C. Lang. Program je opatrený skrytými titulkami (ST), (seriál, akcia, krimi), 2003</desc>
@@ -4603,7 +4601,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">akcia</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206201500 +0100" stop="20261206220000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206202000 +0100" stop="20261206220500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Midsomeru XXII (6)</title>
     <sub-title lang="sk">Čarodějky z Angel's Rise</sub-title>
     <desc lang="sk">(Čarodějky z Angel's Rise), Pod vežou neďaleko Angel''s Rise nájdu mŕtve telo mladej ženy. Leží uprostred rituálneho kruhu a vrah ju prebodol krištáľovou paličkou. Na hrudi má tarotovú kartu znázorňujúcu diabla a v dedine sa práve konajú duchovné dni... Britský detektívny seriál (2021). Hrajú: N. Dudgeon, N. Hendrix, F. Dolmanová a ďalší. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (seriál, dráma, krimi, fantastika), stereo, 2021</desc>
@@ -4612,7 +4610,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">krimi</category>
     <category lang="sk">fantastika</category>
   </programme>
-  <programme start="20261206220000 +0100" stop="20261206225500 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206220500 +0100" stop="20261206230000 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Kitzbühelu II (2)</title>
     <sub-title lang="sk">Pytlák</sub-title>
     <desc lang="sk">(Pytlák), Barón von Wegenstein číha s puškou na pytliaka, ktorý mu škodí v jeho revíri. Po výstrele však k zemi padá mŕtvy samotný barón... Rakúsky kriminálny seriál (2002). Hrajú: K. Sprengerová, H. Sigl, A. L'Arrongeová, H. Marecek a ďalší. Réžia: C. Lang. Program je opatrený skrytými titulkami (ST), (seriál, akcia, krimi), 2002</desc>
@@ -4620,7 +4618,7 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">akcia</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206225500 +0100" stop="20261206235000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206230000 +0100" stop="20261206235500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Kitzbühelu II (3)</title>
     <sub-title lang="sk">Vražedné včely</sub-title>
     <desc lang="sk">(Vražedné včely), Kitzbühelski kriminalisti Karin a Andreas vyšetrujú smrť úspešného chirurga, ktorá najprv vyzerá ako alergická reakcia na včelie uštipnutie. Záhy však nadobudnú dojem, že mu k nej niekto dopomohol... Rakúsky kriminálny seriál (2002). Hrajú: K. Sprengerová, H. Sigl, A. L'Arrongeová, H. Marecek a ďalší. Réžia: M. Zens. Program je opatrený skrytými titulkami (ST), (seriál, akcia, krimi), 2002</desc>
@@ -4628,14 +4626,14 @@ Zdeněk Pohlreich tentokrát zavíta do Kralúp nad Vltavou, kde sa bude snaži�
     <category lang="sk">akcia</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261206235000 +0100" stop="20261207003000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261206235500 +0100" stop="20261207003500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy, které šokovaly XXV (3)</title>
     <sub-title lang="sk">Uloma Curry-Walkerová</sub-title>
     <desc lang="sk">(Uloma Curry-Walkerová), Spoznajte priebeh vyšetrovania prostredníctvom svedkov, rodiny i odborníkov a odhaľte, čo ženy – vrahyne viedlo k spáchaniu trestných zločinov... Americký dokumentárny seriál (2019)., (dokument, krimi), stereo, 2019</desc>
     <category lang="sk">dokument</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261207003000 +0100" stop="20261207011500 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261207003500 +0100" stop="20261207011500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy, které šokovaly XXV (4)</title>
     <sub-title lang="sk">Alisha Noel-Murrayová</sub-title>
     <desc lang="sk">(Alisha Noel-Murrayová), Spoznajte priebeh vyšetrovania prostredníctvom svedkov, rodiny i odborníkov a odhaľte, čo ženy – vrahyne viedlo k spáchaniu trestných zločinov... Americký dokumentárny seriál (2019)., (dokument, krimi), stereo, 2019</desc>
