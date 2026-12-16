@@ -2735,7 +2735,7 @@ Záznam volejbalového zápasu mužskej extraligy., (šport)</desc>
   </programme>
   <programme start="20261216152000 +0100" stop="20261216173000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
-    <desc lang="sk">Štvrťfinálová skupina 2 - 10. zápas
+    <desc lang="sk">Štvrťfinálová skupina 2: Chorvátsko - Francúzsko
 Priamy prenos 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
@@ -2752,7 +2752,7 @@ Priamy prenos basketbalového zápasu Európskeho pohára FIBA., (šport)</desc>
   </programme>
   <programme start="20261216202000 +0100" stop="20261216225000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
-    <desc lang="sk">Štvrťfinálová skupina 2 - 12. zápas
+    <desc lang="sk">Štvrťfinálová skupina 2: Poľsko - Švédsko
 Priamy prenos 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
@@ -2766,7 +2766,7 @@ Záznam podujatia prestížnej súťaže v skoku a lete na lyžiach., (šport)</
     <display-name>JOJ Šport 2</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/fbf8b20a1336c41d3c30a3c8b82c9edc.svg" />
   </channel>
-  <programme start="20261216024000 +0100" stop="20261216040500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261216023000 +0100" stop="20261216040500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIS Svetový pohár freestyle</title>
     <desc lang="sk">Peking, Čína - Freeski Big Air
 Záznam prestížnej freestylovej súťaže v snowboardingu a freeskiingu., (šport)</desc>
