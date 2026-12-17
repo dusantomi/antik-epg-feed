@@ -772,9 +772,8 @@ Skutočné príbehy ľudí, ktorým sa život vymkol z rúk., (dokument)</desc>
   </programme>
   <programme start="20261217173000 +0100" stop="20261217175500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Reflex</title>
-    <desc lang="sk">Ľudia - príbehy - emócie., (film, akcia), USA, 2014</desc>
-    <category lang="sk">film</category>
-    <category lang="sk">akcia</category>
+    <desc lang="sk">Ľudia - príbehy - emócie., (spravodajstvo)</desc>
+    <category lang="sk">spravodajstvo</category>
   </programme>
   <programme start="20261217175500 +0100" stop="20261217190000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Rodinné prípady (51)</title>
@@ -3810,7 +3809,7 @@ Země pyramid a kamenné pouště, (dokument), stereo</desc>
     <display-name>Prima SK</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/766e20b377d037e898715d4f4abdbf7c.svg" />
   </channel>
-  <programme start="20261217020500 +0100" stop="20261217030000 +0100" channel="CZ - PRIMA SK">
+  <programme start="20261217020000 +0100" stop="20261217030000 +0100" channel="CZ - PRIMA SK">
     <title lang="sk">Kamarádi (98)</title>
     <desc lang="sk">Radka je zúfalá z Oskarovej reakcie. Oskarovi našťastie prehovorí do duše Mach. Kája s Veronikou hľadajú ďalšie denníky svojho otca a zapoja do toho aj Helenu Královú. Helena nájde niečo, čo naozaj nečakala. Král s Musilom musia ísť s pravdou von. Zatiaľ všetko povedia Oliverovi a Petrovi. Tí však musia povedať pravdu Veronike a Káji. Štěpánka sa ďalej zamotáva do svojich klamstiev o svojom fiktívnom priateľovi. Rodinný seriál (2026). Hrajú: A. Chocholatá, D. Gránský, J. Komínek, P. Děrgel, A. Dvořáková, M. Preissová, P. Řezníček, R. Řandová, I. Korolová, D. Syslová, J. Polášek, D. Krejčík, V. Kopta. Réžia: P. Zahrádka. Program je opatrený skrytými titulkami (ST), (seriál, komédia, rodinný), stereo</desc>
     <category lang="sk">seriál</category>
@@ -4101,13 +4100,13 @@ Národní onkologické centrum, (spravodajstvo), stereo</desc>
     <desc lang="sk">Svetové novinky, neľútostné testy či koncepty budúcnosti v tradičnom motoristickom magazíne., (šport), stereo</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261217023000 +0100" stop="20261217031500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261217023000 +0100" stop="20261217031000 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Opilec Blázinec / Nebudu doma / Ukradená pizza
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261217031500 +0100" stop="20261217035500 +0100" channel="CZ - PRIMA COOL">
+  <programme start="20261217031000 +0100" stop="20261217035500 +0100" channel="CZ - PRIMA COOL">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Falešný kriminalista / Místní osobní znalost / Zpátky na houpačku
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je vybavený audiodeskripciou (AD) a skrytými titulkami (ST), (dokument), stereo</desc>
@@ -4473,14 +4472,14 @@ Sme tu preto, aby ste v reštauráciách nejedli blafy! Zdeněk Pohlreich v dnes
     <category lang="sk">dokument</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261217015500 +0100" stop="20261217023500 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261217015000 +0100" stop="20261217023000 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy, které šokovaly XXV (22)</title>
     <sub-title lang="sk">Melisa Patersson</sub-title>
     <desc lang="sk">(Melisa Patersson), Spoznajte priebeh vyšetrovania prostredníctvom svedkov, rodiny i odborníkov a odhaľte, čo ženy – vrahyne viedlo k spáchaniu trestných zločinov... Americký dokumentárny seriál (2019)., (dokument, krimi), stereo, 2019</desc>
     <category lang="sk">dokument</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261217023500 +0100" stop="20261217031500 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261217023000 +0100" stop="20261217031500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy, které šokovaly XXV (11)</title>
     <sub-title lang="sk">Kisha Schabergová</sub-title>
     <desc lang="sk">(Kisha Schabergová), Spoznajte priebeh vyšetrovania prostredníctvom svedkov, rodiny i odborníkov a odhaľte, čo ženy – vrahyne viedlo k spáchaniu trestných zločinov... Americký dokumentárny seriál (2019)., (dokument, krimi), stereo, 2019</desc>
@@ -4494,13 +4493,13 @@ Sme tu preto, aby ste v reštauráciách nejedli blafy! Zdeněk Pohlreich v dnes
     <category lang="sk">dokument</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261217035500 +0100" stop="20261217044000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261217035500 +0100" stop="20261217043500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Bezdomovkyně / Táta nácek / Motorkář a bratranec /Opilí kamarádi
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je opatrený skrytými titulkami (ST), (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261217044000 +0100" stop="20261217052000 +0100" channel="CZ - PRIMA KRIMI">
+  <programme start="20261217043500 +0100" stop="20261217052000 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Policie v akci</title>
     <desc lang="sk">Otec a syn / Výtržníci na ledu / Okradený ňouma / Tchán a zeť
 Štyri prípady, štyri ľudské osudy. Reálni policajti, prípady ukazujúce skutočný život a volanie o pomoc. Program je opatrený skrytými titulkami (ST), (dokument), stereo</desc>
