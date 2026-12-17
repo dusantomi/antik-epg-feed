@@ -2303,7 +2303,7 @@ Extrémne súdne prípady zo Slovenska plné emócii, ktoré sú inšpirované s
   </programme>
   <channel id="TA3.cz">
     <display-name>TA3</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/5433973ecdcccae223dc7c23663b2b6b.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/a92a0127acea617b5931733cd6f39107.svg" />
   </channel>
   <programme start="20261217010000 +0100" stop="20261217013000 +0100" channel="TA3.cz">
     <title lang="sk">Štúdio ta3</title>
@@ -3341,7 +3341,7 @@ Nezapomenutelná Viktorka a výrazná herečka Libuše Geprtová ve vzpomínkác
     <desc lang="sk">Soutěž pro každého, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261218004000 +0100" stop="20261218011200 +0100" channel="CZ - ČT1">
+  <programme start="20261218004000 +0100" stop="20261218011100 +0100" channel="CZ - ČT1">
     <title lang="sk">Koptashow</title>
     <desc lang="sk">Známí lidé, jak je neznáte. Vašek Kopta zpovídá G. Míčovou, M. Etzlera a P. Jarchovského. Režie: R. Petrenko, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -3356,22 +3356,22 @@ Nezapomenutelná Viktorka a výrazná herečka Libuše Geprtová ve vzpomínkác
 Jedinečné letecké pohledy ve francouzském dokumentu, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261217012000 +0100" stop="20261217021300 +0100" channel="CZ - ČT2">
+  <programme start="20261217012000 +0100" stop="20261217021200 +0100" channel="CZ - ČT2">
     <title lang="sk">Vikinské ženy: Zamlčená sága</title>
     <desc lang="sk">Islandské ságy občas líčí ženy jako hrdinky - bojovnice, dobrodružky a kolonizátorky. Ženy, které opustily své domovy, aby prozkoumávaly svět. Kolik je na těchto příbězích pravdy? Koprodukční dokument, (dokument), bilingual</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261217021300 +0100" stop="20261217024000 +0100" channel="CZ - ČT2">
+  <programme start="20261217021200 +0100" stop="20261217024000 +0100" channel="CZ - ČT2">
     <title lang="sk">Před půlnocí</title>
     <desc lang="sk">Fotím jinou Indii - téma pro K. Berndorffovou, fotografku (2012), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261217024000 +0100" stop="20261217030900 +0100" channel="CZ - ČT2">
+  <programme start="20261217024000 +0100" stop="20261217030800 +0100" channel="CZ - ČT2">
     <title lang="sk">Dva strážníci</title>
     <desc lang="sk">Kriminalita na venkově očima obecní policie (2014). Režie: Z. Skokan, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261217030900 +0100" stop="20261217033500 +0100" channel="CZ - ČT2">
+  <programme start="20261217030800 +0100" stop="20261217033500 +0100" channel="CZ - ČT2">
     <title lang="sk">Padající květináč</title>
     <desc lang="sk">Televize a elektronická média. Jak a proč nás tolik ovlivňují? (2007). Režie: J. Dadák, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
@@ -3382,12 +3382,12 @@ Jedinečné letecké pohledy ve francouzském dokumentu, (dokument), stereo</des
 Nejasné okolnosti přepadení kurzovního vozu převážejícího 25 milionů nedaleko Brna v roce 2003. Čtvrtá řada dokumentární série o novodobých českých zločinech (2025). Režie: M. Vaňura, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261217040600 +0100" stop="20261217043400 +0100" channel="CZ - ČT2">
+  <programme start="20261217040600 +0100" stop="20261217043300 +0100" channel="CZ - ČT2">
     <title lang="sk">Folklor uprostřed velkoměsta</title>
     <desc lang="sk">O znovuobnovených masopustních tradicích v Tuřanech a Jundrově (2014). Režie: D. Hrubá, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261217043400 +0100" stop="20261217045200 +0100" channel="CZ - ČT2">
+  <programme start="20261217043300 +0100" stop="20261217045200 +0100" channel="CZ - ČT2">
     <title lang="sk">Neratov</title>
     <desc lang="sk">Putování po známých i méně známých místech hlubokých tradic. Pořadem provázejí Josef Somr a Ladislav Lakomý (2008). Režie: J. Šindar, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
@@ -3959,30 +3959,30 @@ Sledujte špeciál zábavného programu k výročiu vzniku samostatných štáto
   </programme>
   <channel id="CZ - CNN PRIMA NEWS">
     <display-name>CNN Prima News</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/beac74e18415c0d9f56926529f4001d5.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
   </channel>
-  <programme start="20261217021500 +0100" stop="20261217024000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261217021000 +0100" stop="20261217024000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Prima ČESKO</title>
     <desc lang="sk">Cestujte s námi po Česku a poznejte nejzajímavější místa naší země., (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261217024000 +0100" stop="20261217032000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261217024000 +0100" stop="20261217031500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Co na to vaše zdraví: Speciál</title>
     <desc lang="sk">Národní onkologické centrum
 Národní onkologické centrum, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261217032000 +0100" stop="20261217040500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261217031500 +0100" stop="20261217040500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">HLAVNÍ ZPRÁVY</title>
     <desc lang="sk">Ty nejdůležitější aktuální zprávy z domova i ze světa v hlavní zpravodajské relaci. Atraktivně a srozumitelně., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261217040500 +0100" stop="20261217041500 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261217040500 +0100" stop="20261217041000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Sportovní zprávy</title>
     <desc lang="sk">(spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261217041500 +0100" stop="20261217043000 +0100" channel="CZ - CNN PRIMA NEWS">
+  <programme start="20261217041000 +0100" stop="20261217043000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">SHOWTIME</title>
     <desc lang="sk">Exkluzivní zákulisí života celebrit – luxusní večírky, žhavé drby, slavnostní premiéry a módní trendy!, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
