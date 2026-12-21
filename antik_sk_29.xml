@@ -727,8 +727,8 @@ Skutočné príbehy ľudí, ktorým sa život vymkol z rúk., (dokument)</desc>
   </programme>
   <programme start="20261221115500 +0100" stop="20261221125500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Kobra 11 XVIII (1)</title>
-    <sub-title lang="sk">Anjel smrti</sub-title>
-    <desc lang="sk">(Anjel smrti), Kriminálny seriál, Nemecko (2012-2013). Hrajú: E. Atalay, T. Beck, K. Woywoodová., (seriál, thriller, dráma, akcia, dobrodružstvo, krimi), 2012</desc>
+    <sub-title lang="sk">Na vlastnú päsť</sub-title>
+    <desc lang="sk">(Na vlastnú päsť), Kriminálny seriál, Nemecko (2012-2013). Hrajú: E. Atalay, T. Beck, K. Woywoodová., (seriál, thriller, dráma, akcia, dobrodružstvo, krimi), Nemecko, 2008</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">thriller</category>
     <category lang="sk">dráma</category>
@@ -773,9 +773,8 @@ Skutočné príbehy ľudí, ktorým sa život vymkol z rúk., (dokument)</desc>
   </programme>
   <programme start="20261221173000 +0100" stop="20261221175500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Reflex</title>
-    <desc lang="sk">Ľudia - príbehy - emócie., (film, akcia), USA, 2014</desc>
-    <category lang="sk">film</category>
-    <category lang="sk">akcia</category>
+    <desc lang="sk">Ľudia - príbehy - emócie., (spravodajstvo)</desc>
+    <category lang="sk">spravodajstvo</category>
   </programme>
   <programme start="20261221175500 +0100" stop="20261221190000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Rodinné prípady (2)</title>
@@ -2562,8 +2561,7 @@ Záznam hokejového zápasu Tipsport ligy., (šport)</desc>
   </programme>
   <programme start="20261221163000 +0100" stop="20261221165000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Šachmat magazín (4)</title>
-    <desc lang="sk">Šachmat magazín_SVK
-Premiérový záznam šachového magazínu.</desc>
+    <desc lang="sk">December patril šachu</desc>
   </programme>
   <programme start="20261221165000 +0100" stop="20261221172500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">SB magazín (1)</title>
@@ -2957,7 +2955,7 @@ Záznam podujatia prestížnej lyžiarskej súťaže v obrovskom slalome mužov.
   </programme>
   <channel id="CZ - ČT1">
     <display-name>ČT1</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/89f8dc13317fb6802334c16ca15379c8.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/bb151d2838859cc04d9ed06aa99eefbc.svg" />
   </channel>
   <programme start="20261221013700 +0100" stop="20261221021500 +0100" channel="CZ - ČT1">
     <title lang="sk">Banánové rybičky</title>
@@ -3146,30 +3144,30 @@ Na windsorskou novogotiku nad Vltavou za Pyšnou princeznou, filmovými kostýmy
   </programme>
   <channel id="CZ - ČT2">
     <display-name>ČT2</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/e3b13acc7c1107459ce5a79ecd5ee509.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/9a74edca24f901c1b44730cb8554f88f.svg" />
   </channel>
   <programme start="20261221011700 +0100" stop="20261221013000 +0100" channel="CZ - ČT2">
     <title lang="sk">Lidé blízko nebe</title>
     <desc lang="sk">Dokumentární výprava za indiánským národem Ajmarů, který našel svůj domov na březích jezera Tititaca (1976). Režie: J. Šikl, (dokument)</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261221013000 +0100" stop="20261221014500 +0100" channel="CZ - ČT2">
+  <programme start="20261221013000 +0100" stop="20261221014600 +0100" channel="CZ - ČT2">
     <title lang="sk">Metuzalém</title>
     <desc lang="sk">Moudrost
 Jak úspěšně stárnout. Eseje F. Koukolíka (2012). Připravil O. Reif, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261221014500 +0100" stop="20261221021300 +0100" channel="CZ - ČT2">
+  <programme start="20261221014600 +0100" stop="20261221021300 +0100" channel="CZ - ČT2">
     <title lang="sk">Před půlnocí</title>
     <desc lang="sk">"Co je to vlastně salát?" Téma pro fejetonistu P. Tomeše (2012), (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261221021300 +0100" stop="20261221023000 +0100" channel="CZ - ČT2">
+  <programme start="20261221021300 +0100" stop="20261221023100 +0100" channel="CZ - ČT2">
     <title lang="sk">Vánoční příběh</title>
     <desc lang="sk">Jak silná musí být tma, aby zakryla světlo? (2009). Režie: M. Benc, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261221023000 +0100" stop="20261221025800 +0100" channel="CZ - ČT2">
+  <programme start="20261221023100 +0100" stop="20261221025800 +0100" channel="CZ - ČT2">
     <title lang="sk">Oči Velkého Bratra</title>
     <desc lang="sk">Svět zaplněný kamerovými systémy vybízí k úvaze, zda si příliš lehkovážně nezvykáme na ztrátu soukromí a intimity. Naplňuje se Orwellova vize, že budeme pod něčí neustálou kontrolou? (2007). Režie: P. Kaňka, (dokument), stereo</desc>
     <category lang="sk">dokument</category>
@@ -3330,7 +3328,7 @@ Karel Žlábek málem splnil sen Čechů o vlastním moři. Dokument z cyklu o u
   </programme>
   <channel id="CZ - ČT24">
     <display-name>ČT24</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/4b057e943a1ce6fcaf81ce83b909777b.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/2369dead9a65975cf0f36f144c5c18a3.svg" />
   </channel>
   <programme start="20261221010000 +0100" stop="20261221011000 +0100" channel="CZ - ČT24">
     <title lang="sk">Zprávy</title>
@@ -3761,7 +3759,7 @@ Zábavný program Máme rádi Česko opäť preverí nielen znalosti divákov, a
   </programme>
   <channel id="CZ - CNN PRIMA NEWS">
     <display-name>CNN Prima News</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/beac74e18415c0d9f56926529f4001d5.svg" />
   </channel>
   <programme start="20261221010000 +0100" stop="20261221012500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Spáleniště... Příběhy hasičů</title>
@@ -4185,9 +4183,9 @@ Niet nad domácu pohodu! A k tej jednoznačne patrí nielen dobrá nálada, ale 
     <category lang="sk">zábava</category>
   </programme>
   <programme start="20261221074500 +0100" stop="20261221092500 +0100" channel="CZ - PRIMA LOVE">
-    <title lang="sk">Inga Lindström</title>
+    <title lang="sk">Inga Lindström XIX (3)</title>
     <sub-title lang="sk">Koně na útěku</sub-title>
-    <desc lang="sk">(Koně na útěku), Lea preváža plachetnice ich majiteľom a do Švédska sa vracia len na skok, aby navštívila hrob svojej matky. Cestou na cintorín zazrie muža zo starej matkinej fotografie a je presvedčená, že by to mohol byť jej otec, ktorého nikdy nespoznala. Rozhodne sa využiť príležitosť, začne pracovať v jeho stajniach a pokúsi sa zistiť, kto je tento tajomný muž... Nemecký romantický príbeh z cyklu televíznych filmov podľa románov Ingy Lindströmovej (2022). Hrajú: V. Tepelová, F. Frowein, F. Coorsová a ďalší. Réžia: O. Dieckman., (seriál, dráma, romantika), stereo, Nemecko, 2004</desc>
+    <desc lang="sk">(Koně na útěku), Lea preváža plachetnice ich majiteľom a do Švédska sa vracia len na skok, aby navštívila hrob svojej matky. Cestou na cintorín zazrie muža zo starej matkinej fotografie a je presvedčená, že by to mohol byť jej otec, ktorého nikdy nespoznala. Rozhodne sa využiť príležitosť, začne pracovať v jeho stajniach a pokúsi sa zistiť, kto je tento tajomný muž... Nemecký romantický príbeh z cyklu televíznych filmov podľa románov Ingy Lindströmovej (2022). Hrajú: V. Tepelová, F. Frowein, F. Coorsová a ďalší. Réžia: O. Dieckman., (seriál, dráma, romantika), stereo, 2022</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
@@ -4271,9 +4269,9 @@ Sme tu preto, aby ste v reštauráciách nejedli blafy! Kamaráti Filip a Jakub 
     <category lang="sk">akcia</category>
   </programme>
   <programme start="20261221201500 +0100" stop="20261221220500 +0100" channel="CZ - PRIMA LOVE">
-    <title lang="sk">Inga Lindström</title>
+    <title lang="sk">Inga Lindström XX (2)</title>
     <sub-title lang="sk">Sladký život</sub-title>
-    <desc lang="sk">(Sladký život), Cukrárka Juna sa nepohodne so šéfom a rozhodne sa od základov zmeniť svoj život. Odíde aj s dcérou zo Štokholmu na vidiek, aby vypomáhala v miestnej pekárni. Možno sa na ňu opäť usmeje šťastie, keď po rokoch stretne svoju dávnu lásku... Nemecký romantický príbeh z cyklu televíznych filmov podľa románov Ingy Lindströmovej (2023). Hrajú: S. Valenciaová, M. Barthel, Ch. M. Ohrt a ďalší. Réžia: L. Thies., (seriál, dráma, romantika), stereo, Nemecko, 2004</desc>
+    <desc lang="sk">(Sladký život), Cukrárka Juna sa nepohodne so šéfom a rozhodne sa od základov zmeniť svoj život. Odíde aj s dcérou zo Štokholmu na vidiek, aby vypomáhala v miestnej pekárni. Možno sa na ňu opäť usmeje šťastie, keď po rokoch stretne svoju dávnu lásku... Nemecký romantický príbeh z cyklu televíznych filmov podľa románov Ingy Lindströmovej (2023). Hrajú: S. Valenciaová, M. Barthel, Ch. M. Ohrt a ďalší. Réžia: L. Thies., (seriál, dráma, romantika), stereo, Nemecko, 2023</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
@@ -4413,10 +4411,9 @@ Sme tu preto, aby ste v reštauráciách nejedli blafy! Kamaráti Filip a Jakub 
   <programme start="20261221164500 +0100" stop="20261221183000 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Big Ben I (11)</title>
     <sub-title lang="sk">Hledá se tělo</sub-title>
-    <desc lang="sk">(Hledá se tělo), Nenápadný, usporiadaný občan Tölzu Paul Köstner sa stal obeťou automobilovej nehody. Neznámy páchateľ z miesta činu ušiel, prípadu sa teda ujíma kriminálne oddelenie. Spočiatku všetko nasvedčuje tomu, že vyšetrovanie prebehne v rámci obvyklej policajnej rutiny. Komisár Berghammer však postupne odhaľuje zaujímavé skutočnosti. Smrteľne chorý Köstner si u priateľky uschoval kufrík plný falošných bankoviek, ktoré zrejme získal vydieraním... Nemecký seriál o svojráznom „XXL“ detektívovi (1996). Hrajú: O. Fischer, K. Jacobová, H. P. Hallwachs, F. von Thun a ďalší. Program je opatrený skrytými titulkami (ST), (seriál, komédia, krimi)</desc>
+    <desc lang="sk">(Hledá se tělo), Nenápadný, usporiadaný občan Tölzu Paul Köstner sa stal obeťou automobilovej nehody. Neznámy páchateľ z miesta činu ušiel, prípadu sa teda ujíma kriminálne oddelenie. Spočiatku všetko nasvedčuje tomu, že vyšetrovanie prebehne v rámci obvyklej policajnej rutiny. Komisár Berghammer však postupne odhaľuje zaujímavé skutočnosti. Smrteľne chorý Köstner si u priateľky uschoval kufrík plný falošných bankoviek, ktoré zrejme získal vydieraním... Nemecký seriál o svojráznom „XXL“ detektívovi (1996). Hrajú: O. Fischer, K. Jacobová, H. P. Hallwachs, F. von Thun a ďalší. Program je opatrený skrytými titulkami (ST), (seriál, krimi), Nemecko, 1997</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">krimi</category>
-    <category lang="sk">komédia</category>
   </programme>
   <programme start="20261221183000 +0100" stop="20261221192500 +0100" channel="CZ - PRIMA KRIMI">
     <title lang="sk">Vraždy v Kitzbühelu IV (9)</title>
@@ -4475,7 +4472,7 @@ Sme tu preto, aby ste v reštauráciách nejedli blafy! Kamaráti Filip a Jakub 
   </programme>
   <channel id="215-barrandov">
     <display-name>Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/eb17bab82adf3c2056f3ec895cc2c0f4.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/0df71aced13ad5a0767b3a29fd15b285.svg" />
   </channel>
   <programme start="20261221020500 +0100" stop="20261221032500 +0100" channel="215-barrandov">
     <title lang="sk">Na plac!</title>
@@ -4592,7 +4589,7 @@ Jiří Babica představuje jednoduché a chutné recepty s tím, co máte doma, 
   </programme>
   <channel id="Barrandov Kino ">
     <display-name>Kino Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/b80d688ded8ff36547d06cf81d01e3d7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/9ac7f83baba5cdfb2b35ad1eb0ba4379.svg" />
   </channel>
   <programme start="20261221020000 +0100" stop="20261221034000 +0100" channel="Barrandov Kino ">
     <title lang="sk">Na plac!</title>
@@ -4711,7 +4708,7 @@ Jiří Babica představuje jednoduché a chutné recepty s tím, co máte doma, 
   </programme>
   <channel id="Barrandov.Krimi.HD.sk">
     <display-name>Barrandov Krimi</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/9ec7fff6c8093d35c3b210b3980cb74e.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/8d7ff3a199dde02b11e916a5e5bd7642.svg" />
   </channel>
   <programme start="20261221024000 +0100" stop="20261221041000 +0100" channel="Barrandov.Krimi.HD.sk">
     <title lang="sk">Exkluziv!</title>
