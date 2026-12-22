@@ -759,8 +759,9 @@ Skutočné príbehy ľudí, ktorým sa život vymkol z rúk., (dokument)</desc>
   </programme>
   <programme start="20261222173000 +0100" stop="20261222175500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Reflex</title>
-    <desc lang="sk">Ľudia - príbehy - emócie., (spravodajstvo)</desc>
-    <category lang="sk">spravodajstvo</category>
+    <desc lang="sk">Ľudia - príbehy - emócie., (film, akcia), USA, 2014</desc>
+    <category lang="sk">film</category>
+    <category lang="sk">akcia</category>
   </programme>
   <programme start="20261222175500 +0100" stop="20261222190000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Rodinné prípady (60)</title>
@@ -1351,7 +1352,7 @@ Skutočné príbehy ľudí, ktorým sa život vymkol z rúk., (dokument)</desc>
     <category lang="sk">fantastika</category>
   </programme>
   <programme start="20261222205000 +0100" stop="20261222220000 +0100" channel="MARKIZA_KRIMI.cz">
-    <title lang="sk">Vraždy v raji: Návrat domov – Prípad vianočného ducha</title>
+    <title lang="sk">Vraždy v raji: Návrat domov - Prípad vianočného ducha</title>
     <desc lang="sk">Vianočný špeciál kriminálneho seriálu, VB (2024). Hrajú: K. Marshall, Z. Ahmadiová, S. Brettonová., (seriál, thriller, dráma, krimi, fantastika), Veľká Británia, Francúzsko, 2011</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">thriller</category>
