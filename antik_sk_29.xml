@@ -2527,7 +2527,7 @@ Spojené štáty americké (2026)., (šport), stereo</desc>
     <display-name>JOJ Šport</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/54fbaca022052183413574a6c79b70b1.svg" />
   </channel>
-  <programme start="20261223013000 +0100" stop="20261223024000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223012500 +0100" stop="20261223024000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hokej je na JOJke - Extra Shift</title>
     <desc lang="sk">Relácia o Tipsport lige
 Záznam športovo-publicistickej relácie Extra Shift., (šport)</desc>
@@ -2545,37 +2545,31 @@ Záznam semifinálového zápasu hokejového turnaja Spengler Cup., (šport)</de
 Záznam z atletických pretekov World Gold Continental Tour., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223065500 +0100" stop="20261223091500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223065500 +0100" stop="20261223090500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">FIS Svetový pohár freestyle</title>
     <desc lang="sk">Innichen, Taliansko - Freestyle Ski Cross
 Záznam prestížnej freestylovej súťaže v snowboardingu a freeskiingu., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223091500 +0100" stop="20261223112500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223090500 +0100" stop="20261223113000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
-    <desc lang="sk">O bronz
+    <desc lang="sk">O bronz: Nórsko - Maďarsko
 Záznam 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223112500 +0100" stop="20261223132500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223113000 +0100" stop="20261223135500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
-    <desc lang="sk">Finále
+    <desc lang="sk">Finále: Francúzsko - Nemecko
 Záznam 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223132500 +0100" stop="20261223134000 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">SB magazín (1)</title>
-    <desc lang="sk">Magazín - Slovan Bratislava
-Premiérový záznam športového magazínu., (šport)</desc>
-    <category lang="sk">šport</category>
-  </programme>
-  <programme start="20261223134000 +0100" stop="20261223143500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223135500 +0100" stop="20261223145000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hokej - Zostrihy Tipsport ligy</title>
     <desc lang="sk">30. kolo
 Premiérový záznam highlightov hokejovej Tipsport ligy., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223143500 +0100" stop="20261223172500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223145000 +0100" stop="20261223172500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hokej - Tipsport liga</title>
     <desc lang="sk">30. kolo: Vlci Žilina - HC Slovan Bratislava
 Záznam hokejového zápasu Tipsport ligy., (šport)</desc>
@@ -2586,15 +2580,21 @@ Záznam hokejového zápasu Tipsport ligy., (šport)</desc>
     <desc lang="sk">Svetový pohár slalom muži, (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223174000 +0100" stop="20261223193000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223174000 +0100" stop="20261223191000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">FIS Svetový pohár slalom muži</title>
     <desc lang="sk">Maddona di Campiglio, Taliansko - 1. kolo
 Priamy prenos podujatia prestížnej lyžiarskej súťaže v slalome mužov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223193000 +0100" stop="20261223204000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223191000 +0100" stop="20261223201000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Magazín UEFA</title>
-    <desc lang="sk">Záznam futbalového magazínu ligy UEFA., (šport)</desc>
+    <desc lang="sk">Premiérový záznam futbalového magazínu ligy UEFA., (šport)</desc>
+    <category lang="sk">šport</category>
+  </programme>
+  <programme start="20261223201000 +0100" stop="20261223204000 +0100" channel="CZ - JOJ ŠPORT">
+    <title lang="sk">SB magazín (2)</title>
+    <desc lang="sk">SB magazín SVK
+Premiérový záznam športového magazínu., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <programme start="20261223204000 +0100" stop="20261223205500 +0100" channel="CZ - JOJ ŠPORT">
@@ -2608,13 +2608,13 @@ Priamy prenos podujatia prestížnej lyžiarskej súťaže v slalome mužov., (�
 Priamy prenos podujatia prestížnej lyžiarskej súťaže v slalome mužov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223221500 +0100" stop="20261223234000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223221500 +0100" stop="20261223233000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hokej je na JOJke - Extra Shift</title>
     <desc lang="sk">Relácia o Tipsport lige
 záznam športovo-publicistickej relácie Extra Shift., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223234000 +0100" stop="20261224020000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261223233000 +0100" stop="20261224020000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Basketbal - Tipos SBL</title>
     <desc lang="sk">13. kolo: MBK Baník Handlová - Inter Basket
 Záznam zápasu slovenskej basketbalovej ligy Tipos., (šport)</desc>
@@ -2624,46 +2624,52 @@ Záznam zápasu slovenskej basketbalovej ligy Tipos., (šport)</desc>
     <display-name>JOJ Šport 2</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/fbf8b20a1336c41d3c30a3c8b82c9edc.svg" />
   </channel>
-  <programme start="20261223023000 +0100" stop="20261223052500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223024500 +0100" stop="20261223053500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Volejbal - ME 2026 muži</title>
     <desc lang="sk">Osemfinále: Nemecko - Bulharsko
 Záznam osemfinálového volejbalového zápasu Majstrovstiev Európy mužov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223052500 +0100" stop="20261223075500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223053500 +0100" stop="20261223080500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">IIHF MS juniorov 2026</title>
     <desc lang="sk">Finále: Švédsko - Česko
 Záznam finálového zápasu Majstrovstviev sveta v ľadovom hokeji hráčov do 20 rokov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223075500 +0100" stop="20261223104500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223080500 +0100" stop="20261223102500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Spengler Cup</title>
     <desc lang="sk">Finále: Univerzitný výber USA - HC Davos
 Záznam finálového zápasu hokejového turnaja Spengler Cup., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223104500 +0100" stop="20261223120000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223102500 +0100" stop="20261223111500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Hokej je na JOJke - Extra Shift</title>
     <desc lang="sk">Relácia o Tipsport lige
 Záznam športovo-publicistickej relácie Extra Shift., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223120000 +0100" stop="20261223140500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223111500 +0100" stop="20261223131000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIS Skoky na lyžiach</title>
     <desc lang="sk">Engelberg, Švajčiarsko - muži, HS140
 Záznam podujatia prestížnej súťaže v skoku a lete na lyžiach., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223140500 +0100" stop="20261223154000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223131000 +0100" stop="20261223151500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIS Skoky na lyžiach</title>
     <desc lang="sk">Engelberg, Švajčiarsko - ženy, HS140
 Záznam podujatia prestížnej súťaže v skoku a lete na lyžiach., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223154000 +0100" stop="20261223183000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223151500 +0100" stop="20261223180000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Volejbal - Niké Extraliga muži</title>
     <desc lang="sk">10. kolo: VO TJ Spartak Myjava - VK Slovan Bratislava
 Záznam volejbalového zápasu mužskej extraligy., (šport)</desc>
+    <category lang="sk">šport</category>
+  </programme>
+  <programme start="20261223180000 +0100" stop="20261223183000 +0100" channel="JOJ Šport 2.cz">
+    <title lang="sk">SB magazín (2)</title>
+    <desc lang="sk">SB magazín SVK
+Premiérový záznam športového magazínu., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <programme start="20261223183000 +0100" stop="20261223185500 +0100" channel="JOJ Šport 2.cz">
@@ -2671,25 +2677,25 @@ Záznam volejbalového zápasu mužskej extraligy., (šport)</desc>
     <desc lang="sk">FIBA Europe Cup, (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223185500 +0100" stop="20261223214000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223185500 +0100" stop="20261223213500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIBA Europe Cup</title>
     <desc lang="sk">BC Prievidza - Lions de Geneve
 Priamy prenos basketbalového zápasu Európskeho pohára FIBA., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223214000 +0100" stop="20261223225500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223213500 +0100" stop="20261223224000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIS Svetový pohár slalom ženy</title>
     <desc lang="sk">Courchevel, Francúzsko - 1. kolo
 Záznam podujatia prestížnej lyžiarskej súťaže v slalome žien., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261223225500 +0100" stop="20261224004500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261223224000 +0100" stop="20261224003500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">FIS Svetový pohár slalom ženy</title>
     <desc lang="sk">Courchevel, Francúzsko - 2. kolo
 Záznam podujatia prestížnej lyžiarskej súťaže v slalome žien., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261224004500 +0100" stop="20261224033500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261224003500 +0100" stop="20261224033500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Volejbal - ME 2026 ženy</title>
     <desc lang="sk">Štvrťfinále: Taliansko - Švédsko
 Záznam štvrťfinálového volejbalového zápasu Majstrovstiev Európy žien., (šport)</desc>
