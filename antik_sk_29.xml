@@ -3795,7 +3795,7 @@ Zábavný program Máme rádi Česko opäť preverí nielen znalosti divákov, a
   </programme>
   <channel id="CZ - CNN PRIMA NEWS">
     <display-name>CNN Prima News</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/beac74e18415c0d9f56926529f4001d5.svg" />
   </channel>
   <programme start="20261225011500 +0100" stop="20261225021500 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Showtime: Vánoční speciál</title>
@@ -4620,7 +4620,7 @@ Sme tu preto, aby ste v reštauráciách nejedli blafy! Pán Karel má v prenáj
   </programme>
   <channel id="215-barrandov">
     <display-name>Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/eb17bab82adf3c2056f3ec895cc2c0f4.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/0df71aced13ad5a0767b3a29fd15b285.svg" />
   </channel>
   <programme start="20261225023000 +0100" stop="20261225033000 +0100" channel="215-barrandov">
     <title lang="sk">Na plac!</title>
@@ -4734,7 +4734,7 @@ Jiří Babica představuje jednoduché a chutné recepty s tím, co máte doma, 
   </programme>
   <channel id="Barrandov Kino ">
     <display-name>Kino Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/b80d688ded8ff36547d06cf81d01e3d7.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/9ac7f83baba5cdfb2b35ad1eb0ba4379.svg" />
   </channel>
   <programme start="20261225014000 +0100" stop="20261225030500 +0100" channel="Barrandov Kino ">
     <title lang="sk">Na plac!</title>
@@ -4853,7 +4853,7 @@ Jiří Babica představuje jednoduché a chutné recepty s tím, co máte doma, 
   </programme>
   <channel id="Barrandov.Krimi.HD.sk">
     <display-name>Barrandov Krimi</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/9ec7fff6c8093d35c3b210b3980cb74e.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/8d7ff3a199dde02b11e916a5e5bd7642.svg" />
   </channel>
   <programme start="20261225034500 +0100" stop="20261225041500 +0100" channel="Barrandov.Krimi.HD.sk">
     <title lang="sk">Exkluziv!</title>
