@@ -698,7 +698,7 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">dobrodružstvo</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261228084500 +0100" stop="20261228104000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261228084500 +0100" stop="20261228103500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Pokémon: Detektív Pikachu</title>
     <desc lang="sk">Rodinná komédia, VB-Kanada- Japonsko-USA (2019). Réžia R. Letterman. Hrajú: R. Reynolds, J. Smith, K. Newtonová, B. Nighy, K. Watanabe., (film, komédia, akcia, dobrodružstvo, scifi, rodinný, fantastika), Japonsko, USA, 2019</desc>
     <category lang="sk">film</category>
@@ -709,21 +709,21 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">scifi</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261228104000 +0100" stop="20261228122500 +0100" channel="MARKÍZA.cz">
+  <programme start="20261228103500 +0100" stop="20261228122500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">S tebou mě baví svět</title>
     <desc lang="sk">Komédia, Československo (1982). Réžia M. Poledňáková. Hrajú: J. Satinský, V. Postránecký, P. Nový, J. Šulcová, E. Balzerová, Z. Studenková., (film, komédia, rodinný), Československo, 1982</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261228122500 +0100" stop="20261228145000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261228122500 +0100" stop="20261228145500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Fantastické zvery a ich výskyt</title>
     <desc lang="sk">Dobrodružný rodinný film, VB-USA (2016). Réžia D. Yates. Hrajú: E. Redmayne, J. Voight, C. Farrell, R. Perlman, K. Waterstonová., (film, dobrodružstvo, rodinný), Veľká Británia, USA, 2016</desc>
     <category lang="sk">film</category>
     <category lang="sk">dobrodružstvo</category>
     <category lang="sk">rodinný</category>
   </programme>
-  <programme start="20261228145000 +0100" stop="20261228171000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261228145500 +0100" stop="20261228170500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Wonka</title>
     <desc lang="sk">Rodinný film, VB-Kanada-USA (2023). Réžia P. King. Hrajú: T. Chalamet, H. Grant, R. Atkinson, C. Lanová, K. Key, O. Colmanová., (film, komédia, dobrodružstvo, rodinný, muzikál), USA, Kanada, Írsko, Austrália, Francúzsko, 2023</desc>
     <category lang="sk">film</category>
@@ -732,7 +732,7 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">rodinný</category>
     <category lang="sk">muzikál</category>
   </programme>
-  <programme start="20261228171000 +0100" stop="20261228190000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261228170500 +0100" stop="20261228190000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Ženy v běhu</title>
     <desc lang="sk">Komédia, ČR (2019). Réžia M. Horský. Hrajú: Z. Adamovská, T. Kostková, V. Khek Kubařová, J. Boková, O. Vetchý., (film, komédia, romantika), Česká republika, 2019</desc>
     <category lang="sk">film</category>
@@ -799,13 +799,13 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <desc lang="sk">Rodinný seriál, SR (2016). Hrajú: J. Loj, E. Horváth ml., T. Maštalír, M. Majeský, M. Hilmerová, V. Kobielsky., (seriál)</desc>
     <category lang="sk">seriál</category>
   </programme>
-  <programme start="20261228065000 +0100" stop="20261228091000 +0100" channel="DOMA.cz">
+  <programme start="20261228065000 +0100" stop="20261228090500 +0100" channel="DOMA.cz">
     <title lang="sk">Recept na nezabudnuteľné Vianoce</title>
     <desc lang="sk">Romantický film, Kanada-USA (2022). Réžia C. Cyranová. Hrajú: S. Powerová, J. Irving, M. Wyllieová, M. Tarasiuk, B. Bridges., (film, romantika), Kanada, USA, 2022</desc>
     <category lang="sk">film</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228091000 +0100" stop="20261228111000 +0100" channel="DOMA.cz">
+  <programme start="20261228090500 +0100" stop="20261228111000 +0100" channel="DOMA.cz">
     <title lang="sk">Šťastné a veselé z Kalifornie</title>
     <desc lang="sk">Romantický film, USA (2020). Réžia S. P. Piccinino. Hrajú: L. Swickardová, J. Swickard, D. Del Rio, A. Afshar., (film, komédia, dráma, romantika), USA, 2020</desc>
     <category lang="sk">film</category>
@@ -813,14 +813,14 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228111000 +0100" stop="20261228130000 +0100" channel="DOMA.cz">
+  <programme start="20261228111000 +0100" stop="20261228125500 +0100" channel="DOMA.cz">
     <title lang="sk">Keď vločky láske prajú</title>
     <desc lang="sk">Romantická komédia, USA-Kanada (2019). Réžia A. Kaderali. Hrajú: J. Guillová, C. Sevier, Ch. Laddová, T. Atherton, P. Brancatiová, J. Blair., (film, komédia, romantika), USA, 2019</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228130000 +0100" stop="20261228145000 +0100" channel="DOMA.cz">
+  <programme start="20261228125500 +0100" stop="20261228145000 +0100" channel="DOMA.cz">
     <title lang="sk">Zasnežené spomienky</title>
     <desc lang="sk">Romantický film, USA-Kanada (2021). Réžia L. L. Hayterová. Hrajú: N. DeLoachová, D. Haydn-Jones, S. Millerová, A. Jones., (film, romantika), USA, Kanada, 2021</desc>
     <category lang="sk">film</category>
@@ -872,12 +872,12 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228205000 +0100" stop="20261228210000 +0100" channel="DOMA.cz">
+  <programme start="20261228205000 +0100" stop="20261228205500 +0100" channel="DOMA.cz">
     <title lang="sk">Varte s nami (52)</title>
     <desc lang="sk">Recepty šéfkuchára Marcela Ihnačáka a skúsenej cukrárky Veroniky Bušovej., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261228210000 +0100" stop="20261228231500 +0100" channel="DOMA.cz">
+  <programme start="20261228205500 +0100" stop="20261228231500 +0100" channel="DOMA.cz">
     <title lang="sk">Ženy v pokušení</title>
     <desc lang="sk">Komédia, ČR (2010). Réžia J. Vejdělek. Hrajú: E. Balzerová, L. Vlasáková, J. Macháček, V. Dyk, V. Khek Kubařová., (film, komédia, romantika), Česká republika, 2010</desc>
     <category lang="sk">film</category>
@@ -904,12 +904,12 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <display-name>DajTo</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/b3a07de118d35983c4fc91605c47e0c3.svg" />
   </channel>
-  <programme start="20261228022000 +0100" stop="20261228031500 +0100" channel="DAJTO.cz">
+  <programme start="20261228022500 +0100" stop="20261228032000 +0100" channel="DAJTO.cz">
     <title lang="sk">Stalo sa v NHL (13)</title>
     <desc lang="sk">Góly a aktuality zo zámorskej hokejovej ligy., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228031500 +0100" stop="20261228033000 +0100" channel="DAJTO.cz">
+  <programme start="20261228032000 +0100" stop="20261228033000 +0100" channel="DAJTO.cz">
     <title lang="sk">Športové noviny</title>
     <desc lang="sk">To najlepšie a najzaujímavejšie z domáceho a svetového športu., (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
@@ -920,14 +920,14 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
 Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. Ráková, M. Sládečková., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261228041500 +0100" stop="20261228050500 +0100" channel="DAJTO.cz">
+  <programme start="20261228041500 +0100" stop="20261228051000 +0100" channel="DAJTO.cz">
     <title lang="sk">Horná Dolná XI (5)</title>
     <sub-title lang="sk">Vlasy</sub-title>
     <desc lang="sk">(Vlasy), Komediálny seriál, SR (2020). Hrajú: P. Polnišová, Z. Kubovčíková Šebová, D. Heriban, P. Brajerčík, M. Majeský, M. Sládečková, M. Kubovčík, P. Sklár., (seriál, komédia)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261228050500 +0100" stop="20261228060000 +0100" channel="DAJTO.cz">
+  <programme start="20261228051000 +0100" stop="20261228060000 +0100" channel="DAJTO.cz">
     <title lang="sk">Smiechoty (29)</title>
     <desc lang="sk">Čo sa nemalo stať a stalo sa - zachytené domácim videom., (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -1021,7 +1021,7 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228141500 +0100" stop="20261228144000 +0100" channel="DAJTO.cz">
+  <programme start="20261228141500 +0100" stop="20261228143500 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku XII (4)</title>
     <sub-title lang="sk">The Tam Turbulence</sub-title>
     <desc lang="sk">(The Tam Turbulence), Sitkom, USA (2018-2019). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2018</desc>
@@ -1029,7 +1029,7 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228144000 +0100" stop="20261228145500 +0100" channel="DAJTO.cz">
+  <programme start="20261228143500 +0100" stop="20261228145500 +0100" channel="DAJTO.cz">
     <title lang="sk">Teória veľkého tresku XII (5)</title>
     <sub-title lang="sk">The Planetarium Collision</sub-title>
     <desc lang="sk">(The Planetarium Collision), Sitkom, USA (2018-2019). Hrajú: J. Galecki, J. Parsons, K. Cuocová., (seriál, komédia, romantika), USA, 2018</desc>
@@ -1045,7 +1045,7 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228152000 +0100" stop="20261228155000 +0100" channel="DAJTO.cz">
+  <programme start="20261228152000 +0100" stop="20261228154500 +0100" channel="DAJTO.cz">
     <title lang="sk">Priatelia VI (3)</title>
     <sub-title lang="sk">Jak Ross zapíral</sub-title>
     <desc lang="sk">(Jak Ross zapíral), Sitkom, USA (1999-2000). Hrajú: J. Anistonová, C. Coxová, L. Kudrowová., (seriál, komédia, romantika), USA, 1999</desc>
@@ -1053,7 +1053,7 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228155000 +0100" stop="20261228161500 +0100" channel="DAJTO.cz">
+  <programme start="20261228154500 +0100" stop="20261228161500 +0100" channel="DAJTO.cz">
     <title lang="sk">Priatelia VI (4)</title>
     <sub-title lang="sk">Jak Joey neměl pojištění</sub-title>
     <desc lang="sk">(Jak Joey neměl pojištění), Sitkom, USA (1999-2000). Hrajú: J. Anistonová, C. Coxová, L. Kudrowová., (seriál, komédia, romantika), USA, 1999</desc>
@@ -1077,26 +1077,26 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261228170000 +0100" stop="20261228173000 +0100" channel="DAJTO.cz">
+  <programme start="20261228170000 +0100" stop="20261228172500 +0100" channel="DAJTO.cz">
     <title lang="sk">2 baby na mizine VI (15)</title>
     <desc lang="sk">Sitkom, USA (2016-2017). Hrajú: K. Denningsová, B. Behrsová., (seriál, komédia), 2017</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261228173000 +0100" stop="20261228175500 +0100" channel="DAJTO.cz">
+  <programme start="20261228172500 +0100" stop="20261228175000 +0100" channel="DAJTO.cz">
     <title lang="sk">2 baby na mizine VI (16)</title>
     <desc lang="sk">Sitkom, USA (2016-2017). Hrajú: K. Denningsová, B. Behrsová., (seriál, komédia), 2017</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261228175500 +0100" stop="20261228190000 +0100" channel="DAJTO.cz">
+  <programme start="20261228175000 +0100" stop="20261228185500 +0100" channel="DAJTO.cz">
     <title lang="sk">Horná Dolná XI (7)</title>
     <sub-title lang="sk">Očista</sub-title>
     <desc lang="sk">(Očista), Komediálny seriál, SR (2020). Hrajú: P. Polnišová, Z. Kubovčíková Šebová, D. Heriban, P. Brajerčík, M. Majeský, M. Sládečková, M. Kubovčík, P. Sklár., (seriál, komédia)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261228190000 +0100" stop="20261228193500 +0100" channel="DAJTO.cz">
+  <programme start="20261228185500 +0100" stop="20261228193500 +0100" channel="DAJTO.cz">
     <title lang="sk">Susedia (5)</title>
     <sub-title lang="sk">Voľby</sub-title>
     <desc lang="sk">(Voľby), Komediálny seriál, SR (2018). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. Ráková, M. Sládečková, D. Richterová., (seriál, komédia)</desc>
@@ -1109,7 +1109,7 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
 Priamy prenos., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228225500 +0100" stop="20261229003000 +0100" channel="DAJTO.cz">
+  <programme start="20261228225500 +0100" stop="20261229002500 +0100" channel="DAJTO.cz">
     <title lang="sk">(Super)Hrdinky</title>
     <desc lang="sk">Akčný film, USA-VB (2023). Réžia J. Gertner. Hrajú: S. Lussová, W. Dayová, I. Fuhrmanová, J. Kesy, S. Jacksonová., (film, komédia, akcia, dobrodružstvo, krimi), USA, Veľká Británia, 2023</desc>
     <category lang="sk">film</category>
@@ -1118,13 +1118,13 @@ Priamy prenos., (šport)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261229003000 +0100" stop="20261229004500 +0100" channel="DAJTO.cz">
+  <programme start="20261229002500 +0100" stop="20261229004000 +0100" channel="DAJTO.cz">
     <title lang="sk">Nou Hau (5)</title>
     <desc lang="sk">O nemocnici
 Zábavno-vzdelávací projekt Nou Hau nahliada do zákulisia vybraných profesií a spoločností na Slovensku a odhaľuje ako funguje svet okolo nás., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261229004500 +0100" stop="20261229010500 +0100" channel="DAJTO.cz">
+  <programme start="20261229004000 +0100" stop="20261229010000 +0100" channel="DAJTO.cz">
     <title lang="sk">Dajto v pokri z Card Casina (100)</title>
     <desc lang="sk">(šport)</desc>
     <category lang="sk">šport</category>
@@ -1394,27 +1394,25 @@ Zábavno-vzdelávací projekt Nou Hau nahliada do zákulisia vybraných profesi�
     <category lang="sk">rodinný</category>
     <category lang="sk">horor</category>
   </programme>
-  <programme start="20261228092000 +0100" stop="20261228110000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261228092000 +0100" stop="20261228110500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Dovolenka v Las Vegas</title>
     <desc lang="sk">Komédia, USA (1997). Réžia S. Kessler. Hrajú: Ch. Chase, B. D’Angelo, R. Quaid, E. Embry, M. Nicholsová., (film, komédia), USA, 1997</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261228110000 +0100" stop="20261228121500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261228110500 +0100" stop="20261228122000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Malý pitaval z veľkého mesta (11)</title>
-    <sub-title lang="sk">Autorka detektívnych poviedok</sub-title>
-    <desc lang="sk">(Autorka detektívnych poviedok), Kriminálny seriál, Československo (1982-1986). Hrajú: J. Krampol, L. Frej st., M. Pešek, P. Zedníček, J. Abrhám., (seriál, krimi), 1986</desc>
+    <desc lang="sk">Kriminálny seriál, Československo (1982-1986). Hrajú: J. Krampol, L. Frej st., M. Pešek, P. Zedníček, J. Abrhám., (seriál, krimi)</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261228121500 +0100" stop="20261228133000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261228122000 +0100" stop="20261228133500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Malý pitaval z veľkého mesta (12)</title>
-    <sub-title lang="sk">Exoti</sub-title>
-    <desc lang="sk">(Exoti), Kriminálny seriál, Československo (1982-1986). Hrajú: J. Krampol, L. Frej st., M. Pešek, P. Zedníček, J. Abrhám., (seriál, krimi), 1986</desc>
+    <desc lang="sk">Kriminálny seriál, Československo (1982-1986). Hrajú: J. Krampol, L. Frej st., M. Pešek, P. Zedníček, J. Abrhám., (seriál, krimi), Československo, 1982</desc>
     <category lang="sk">seriál</category>
     <category lang="sk">krimi</category>
   </programme>
-  <programme start="20261228133000 +0100" stop="20261228151500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261228133500 +0100" stop="20261228151500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Princezná Fantaghiró III (2)</title>
     <desc lang="sk">Rozprávka, Taliansko (1993). Réžia L. Bava. Hrajú: A. Martinesová, U. Andressová, N. Rogers, K. Rossi Stuart, E. D’Ippolito., (film, romantika, fantastika), Taliansko, 1993</desc>
     <category lang="sk">film</category>
@@ -1450,7 +1448,7 @@ Zábavno-vzdelávací projekt Nou Hau nahliada do zákulisia vybraných profesi�
     <category lang="sk">krimi</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261228175000 +0100" stop="20261228184500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261228175000 +0100" stop="20261228185000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Kobra 11 XVIII (2)</title>
     <sub-title lang="sk">Bez svedomia</sub-title>
     <desc lang="sk">(Bez svedomia), Kriminálny seriál, Nemecko (2012-2013). Hrajú: E. Atalay, T. Beck, K. Woywoodová., (seriál, thriller, dráma, akcia, dobrodružstvo, krimi), 2012</desc>
@@ -1461,7 +1459,7 @@ Zábavno-vzdelávací projekt Nou Hau nahliada do zákulisia vybraných profesi�
     <category lang="sk">krimi</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261228184500 +0100" stop="20261228193500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261228185000 +0100" stop="20261228193500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Walker, texaský ranger III (4)</title>
     <sub-title lang="sk">Zrážkový kurz</sub-title>
     <desc lang="sk">(Zrážkový kurz), Kriminálny seriál, USA (1995-1996). V hlavnej úlohe Ch. Norris., (seriál, western, komédia, dráma, akcia, krimi), USA, 1995</desc>
