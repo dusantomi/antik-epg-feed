@@ -2522,19 +2522,19 @@ Belgicko (2026)., (šport)</desc>
     <display-name>JOJ Šport</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/54fbaca022052183413574a6c79b70b1.svg" />
   </channel>
-  <programme start="20261228033000 +0100" stop="20261228054500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261228033500 +0100" stop="20261228054500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
     <desc lang="sk">Semifinále: Nórsko - Francúzsko
 Záznam 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228054500 +0100" stop="20261228080500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261228054500 +0100" stop="20261228081000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Spengler Cup</title>
     <desc lang="sk">Ilves Tampere - porazený zo zápasu 1
 Záznam zápasu hokejového turnaja Spengler Cup., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228080500 +0100" stop="20261228111000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261228081000 +0100" stop="20261228111000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Spengler Cup</title>
     <desc lang="sk">HC Davos - porazený zo zápasu 2
 Záznam zápasu hokejového turnaja Spengler Cup., (šport)</desc>
@@ -2545,13 +2545,13 @@ Záznam zápasu hokejového turnaja Spengler Cup., (šport)</desc>
     <desc lang="sk">Svetový pohár zjazd muži, (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228112500 +0100" stop="20261228132500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261228112500 +0100" stop="20261228133000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">FIS Svetový pohár zjazd muži</title>
     <desc lang="sk">Bormio, Taliansko
 Priamy prenos podujatia prestížnej lyžiarskej súťaže v zjazde mužov., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228132500 +0100" stop="20261228151000 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261228133000 +0100" stop="20261228151000 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">Hokej - Zostrihy Tipsport ligy</title>
     <desc lang="sk">31. kolo
 Záznam highlightov hokejovej Tipsport ligy., (šport)</desc>
@@ -2579,23 +2579,23 @@ Priamy prenos hokejového zápasu Tipsport ligy., (šport)</desc>
     <desc lang="sk">IIHF MS juniorov 2027: Slovensko - USA, (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228213000 +0100" stop="20261229003500 +0100" channel="CZ - JOJ ŠPORT">
+  <programme start="20261228213000 +0100" stop="20261229010500 +0100" channel="CZ - JOJ ŠPORT">
     <title lang="sk">IIHF MS juniorov 2027</title>
     <desc lang="sk">Slovensko - USA
 Priamy prenos zápasu Majstrovstviev sveta v ľadovom hokeji hráčov do 20 rokov., (šport)</desc>
-    <category lang="sk">šport</category>
-  </programme>
-  <programme start="20261229003500 +0100" stop="20261229014500 +0100" channel="CZ - JOJ ŠPORT">
-    <title lang="sk">Hokej - Zostrihy Tipsport ligy</title>
-    <desc lang="sk">31. kolo
-Záznam highlightov hokejovej Tipsport ligy., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
   <channel id="JOJ Šport 2.cz">
     <display-name>JOJ Šport 2</display-name>
     <icon src="https://web02.antik.sk/assets/img/channels/fbf8b20a1336c41d3c30a3c8b82c9edc.svg" />
   </channel>
-  <programme start="20261228031000 +0100" stop="20261228061000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261228012500 +0100" stop="20261228035000 +0100" channel="JOJ Šport 2.cz">
+    <title lang="sk">Volejbal - ME 2026 ženy</title>
+    <desc lang="sk">Štvrťfinále: Nemecko - Turecko
+Záznam štvrťfinálového volejbalového zápasu Majstrovstiev Európy žien., (šport)</desc>
+    <category lang="sk">šport</category>
+  </programme>
+  <programme start="20261228035000 +0100" stop="20261228061500 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Volejbal - ME 2026 muži</title>
     <desc lang="sk">Štvrťfinále: Belgicko - Slovinsko
 Záznam štvrťfinálového volejbalového zápasu Majstrovstiev Európy mužov., (šport)</desc>
@@ -2607,13 +2607,13 @@ Záznam štvrťfinálového volejbalového zápasu Majstrovstiev Európy mužov.
 Záznam 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228080500 +0100" stop="20261228095500 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261228080500 +0100" stop="20261228095000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Hádzaná - EHF Euro 2026 ženy</title>
     <desc lang="sk">O 5. miesto: Holandsko - Dánsko
 Záznam 17. ročníka ženského hádzanárskeho šampionátu EHF Euro., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
-  <programme start="20261228095500 +0100" stop="20261228123000 +0100" channel="JOJ Šport 2.cz">
+  <programme start="20261228095000 +0100" stop="20261228123000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Hokej - Tipsport liga</title>
     <desc lang="sk">31. kolo: HC Prešov - HK Spišská Nová Ves
 Záznam hokejového zápasu Tipsport ligy., (šport)</desc>
@@ -2638,7 +2638,7 @@ Priamy prenos zápasu hokejového turnaja Spengler Cup., (šport)</desc>
   </programme>
   <programme start="20261228191000 +0100" stop="20261228201000 +0100" channel="JOJ Šport 2.cz">
     <title lang="sk">Hokej je na JOJke - Extra Shift</title>
-    <desc lang="sk">Relácia o Tipsport lige
+    <desc lang="sk">Bilancia hokejového roka 2026 a blížiace sa MS U20
 Záznam športovo-publicistickej relácie Extra Shift., (šport)</desc>
     <category lang="sk">šport</category>
   </programme>
@@ -2944,7 +2944,7 @@ Slovenský dokumentárny seriál (2025)., (dokument)</desc>
   </programme>
   <channel id="CZ - ČT1">
     <display-name>ČT1</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/89f8dc13317fb6802334c16ca15379c8.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/bb151d2838859cc04d9ed06aa99eefbc.svg" />
   </channel>
   <programme start="20261228012500 +0100" stop="20261228015100 +0100" channel="CZ - ČT1">
     <title lang="sk">Po stopách hvězd</title>
@@ -3767,7 +3767,7 @@ Zábavný program Máme rádi Česko opäť preverí nielen znalosti divákov, a
   </programme>
   <channel id="CZ - CNN PRIMA NEWS">
     <display-name>CNN Prima News</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/beac74e18415c0d9f56926529f4001d5.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
   </channel>
   <programme start="20261228011000 +0100" stop="20261228013000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Spáleniště... Příběhy hasičů</title>
