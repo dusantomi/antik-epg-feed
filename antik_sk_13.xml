@@ -735,7 +735,7 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">dráma</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261230230000 +0100" stop="20261231011500 +0100" channel="MARKÍZA.cz">
+  <programme start="20261230230000 +0100" stop="20261231012000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Bohovia Egypta</title>
     <desc lang="sk">Dobrodružný film, USA-Austrália (2016). Réžia A. Proyas. Hrajú: N. Coster-Waldau, B. Thwaites, Ch. Boseman, C. Eatonová, G. Butler, G. Rush., (film, akcia, dobrodružstvo), USA, Austrália, 2016</desc>
     <category lang="sk">film</category>
@@ -759,12 +759,12 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">film</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261230043500 +0100" stop="20261230050500 +0100" channel="DOMA.cz">
+  <programme start="20261230043500 +0100" stop="20261230050000 +0100" channel="DOMA.cz">
     <title lang="sk">Smotánka</title>
     <desc lang="sk">Nevšedný svet kľúčovou dierkou., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261230050500 +0100" stop="20261230054000 +0100" channel="DOMA.cz">
+  <programme start="20261230050000 +0100" stop="20261230054000 +0100" channel="DOMA.cz">
     <title lang="sk">Adela show</title>
     <desc lang="sk">Je vysoká, štíhla, úspešná... a je to blondína. Čím nás prekvapí dnes večer? Vaše večery bude spríjemňovať Adela Banášová reflexiou každodenných problémov, ktoré za pomoci svojich glosátorských kolegov rozmení na drobné, podfarbí vtipom a odľahčí iróniou. Samozrejme nebudú chýbať ani zaujímaví hostia., (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -1361,12 +1361,12 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <desc lang="sk">Zábavný seriál, ktorý vás presvedčí, že netreba dať na prvý dojem., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261230060000 +0100" stop="20261230075500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230060000 +0100" stop="20261230075000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Aj múdry schybí - Silvester 2008</title>
     <desc lang="sk">Zábavná sonda do hlbín našich nevedomostí spolu s hosťami relácie M. Donutilom, P. Novotným, P. Nagyom a M. Almásy., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261230075500 +0100" stop="20261230083000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230075000 +0100" stop="20261230083000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Rodina Addamsovcov (23)</title>
     <sub-title lang="sk">Thing Is Missing</sub-title>
     <desc lang="sk">(Thing Is Missing), Sitkom, USA (1964-1966). Hrajú: C. Jonesová, J. Astin, T. Cassidy., (seriál, komédia, horor, rodinný), USA, 1965</desc>
@@ -1409,13 +1409,13 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261230125000 +0100" stop="20261230143500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230125000 +0100" stop="20261230143000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Princezná Fantaghiró IV (2)</title>
     <desc lang="sk">Rozprávka, Taliansko (1994). Réžia L. Bava. Hrajú: A. Martinesová, N. Rogers, U. Andressová, H. Buchholz., (film, romantika), Taliansko, 1994</desc>
     <category lang="sk">film</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261230143500 +0100" stop="20261230152000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230143000 +0100" stop="20261230151500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka XI (11)</title>
     <sub-title lang="sk">Black Widow</sub-title>
     <desc lang="sk">(Black Widow), Seriál, USA (2000-2001). Hrajú: J. Momoa, S. Kamanová, M. Bergin, B. Rodericková, Ch. Brumbly., (seriál, dráma, akcia, dobrodružstvo), USA, 2000</desc>
@@ -1424,7 +1424,7 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">akcia</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261230152000 +0100" stop="20261230161000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230151500 +0100" stop="20261230160500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka XI (12)</title>
     <sub-title lang="sk">The Ex-Files</sub-title>
     <desc lang="sk">(The Ex-Files), Seriál, USA (2000-2001). Hrajú: J. Momoa, S. Kamanová, M. Bergin, B. Rodericková, Ch. Brumbly., (seriál, dráma, akcia, dobrodružstvo), USA, 2001</desc>
@@ -1433,7 +1433,7 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">akcia</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261230161000 +0100" stop="20261230170000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230160500 +0100" stop="20261230170000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka XI (13)</title>
     <sub-title lang="sk">The Stalker</sub-title>
     <desc lang="sk">(The Stalker), Seriál, USA (2000-2001). Hrajú: J. Momoa, S. Kamanová, M. Bergin, B. Rodericková, Ch. Brumbly., (seriál, dráma, akcia, dobrodružstvo), USA, 2001</desc>
@@ -1501,14 +1501,9 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261230225000 +0100" stop="20261231005500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230225000 +0100" stop="20261231010000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">SILVESTROMANIA (1)</title>
     <desc lang="sk">Silvestrovská show., (zábava)</desc>
-    <category lang="sk">zábava</category>
-  </programme>
-  <programme start="20261231005500 +0100" stop="20261231015000 +0100" channel="Markíza KLASIK.cz">
-    <title lang="sk">Silvestrohity</title>
-    <desc lang="sk">Prehliadka najúspešnejších silvestrovských programov., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
   <channel id="JOJ.cz">

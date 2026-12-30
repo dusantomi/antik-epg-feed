@@ -735,7 +735,7 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">dráma</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261230230000 +0100" stop="20261231011500 +0100" channel="MARKÍZA.cz">
+  <programme start="20261230230000 +0100" stop="20261231012000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Bohovia Egypta</title>
     <desc lang="sk">Dobrodružný film, USA-Austrália (2016). Réžia A. Proyas. Hrajú: N. Coster-Waldau, B. Thwaites, Ch. Boseman, C. Eatonová, G. Butler, G. Rush., (film, akcia, dobrodružstvo), USA, Austrália, 2016</desc>
     <category lang="sk">film</category>
@@ -759,12 +759,12 @@ Cestopis, ktorý nepozná hranice. Dobrodružná výprava po divoch sveta a nezn
     <category lang="sk">film</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261230043500 +0100" stop="20261230050500 +0100" channel="DOMA.cz">
+  <programme start="20261230043500 +0100" stop="20261230050000 +0100" channel="DOMA.cz">
     <title lang="sk">Smotánka</title>
     <desc lang="sk">Nevšedný svet kľúčovou dierkou., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261230050500 +0100" stop="20261230054000 +0100" channel="DOMA.cz">
+  <programme start="20261230050000 +0100" stop="20261230054000 +0100" channel="DOMA.cz">
     <title lang="sk">Adela show</title>
     <desc lang="sk">Je vysoká, štíhla, úspešná... a je to blondína. Čím nás prekvapí dnes večer? Vaše večery bude spríjemňovať Adela Banášová reflexiou každodenných problémov, ktoré za pomoci svojich glosátorských kolegov rozmení na drobné, podfarbí vtipom a odľahčí iróniou. Samozrejme nebudú chýbať ani zaujímaví hostia., (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -1361,12 +1361,12 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <desc lang="sk">Zábavný seriál, ktorý vás presvedčí, že netreba dať na prvý dojem., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261230060000 +0100" stop="20261230075500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230060000 +0100" stop="20261230075000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Aj múdry schybí - Silvester 2008</title>
     <desc lang="sk">Zábavná sonda do hlbín našich nevedomostí spolu s hosťami relácie M. Donutilom, P. Novotným, P. Nagyom a M. Almásy., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261230075500 +0100" stop="20261230083000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230075000 +0100" stop="20261230083000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Rodina Addamsovcov (23)</title>
     <sub-title lang="sk">Thing Is Missing</sub-title>
     <desc lang="sk">(Thing Is Missing), Sitkom, USA (1964-1966). Hrajú: C. Jonesová, J. Astin, T. Cassidy., (seriál, komédia, horor, rodinný), USA, 1965</desc>
@@ -1409,13 +1409,13 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261230125000 +0100" stop="20261230143500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230125000 +0100" stop="20261230143000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Princezná Fantaghiró IV (2)</title>
     <desc lang="sk">Rozprávka, Taliansko (1994). Réžia L. Bava. Hrajú: A. Martinesová, N. Rogers, U. Andressová, H. Buchholz., (film, romantika), Taliansko, 1994</desc>
     <category lang="sk">film</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261230143500 +0100" stop="20261230152000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230143000 +0100" stop="20261230151500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka XI (11)</title>
     <sub-title lang="sk">Black Widow</sub-title>
     <desc lang="sk">(Black Widow), Seriál, USA (2000-2001). Hrajú: J. Momoa, S. Kamanová, M. Bergin, B. Rodericková, Ch. Brumbly., (seriál, dráma, akcia, dobrodružstvo), USA, 2000</desc>
@@ -1424,7 +1424,7 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">akcia</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261230152000 +0100" stop="20261230161000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230151500 +0100" stop="20261230160500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka XI (12)</title>
     <sub-title lang="sk">The Ex-Files</sub-title>
     <desc lang="sk">(The Ex-Files), Seriál, USA (2000-2001). Hrajú: J. Momoa, S. Kamanová, M. Bergin, B. Rodericková, Ch. Brumbly., (seriál, dráma, akcia, dobrodružstvo), USA, 2001</desc>
@@ -1433,7 +1433,7 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">akcia</category>
     <category lang="sk">dobrodružstvo</category>
   </programme>
-  <programme start="20261230161000 +0100" stop="20261230170000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230160500 +0100" stop="20261230170000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Pobrežná hliadka XI (13)</title>
     <sub-title lang="sk">The Stalker</sub-title>
     <desc lang="sk">(The Stalker), Seriál, USA (2000-2001). Hrajú: J. Momoa, S. Kamanová, M. Bergin, B. Rodericková, Ch. Brumbly., (seriál, dráma, akcia, dobrodružstvo), USA, 2001</desc>
@@ -1501,14 +1501,9 @@ Záruka najlepšej zábavy., (zábava)</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261230225000 +0100" stop="20261231005500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20261230225000 +0100" stop="20261231010000 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">SILVESTROMANIA (1)</title>
     <desc lang="sk">Silvestrovská show., (zábava)</desc>
-    <category lang="sk">zábava</category>
-  </programme>
-  <programme start="20261231005500 +0100" stop="20261231015000 +0100" channel="Markíza KLASIK.cz">
-    <title lang="sk">Silvestrohity</title>
-    <desc lang="sk">Prehliadka najúspešnejších silvestrovských programov., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
   <channel id="JOJ.cz">
@@ -3001,14 +2996,14 @@ Slovenský dokumentárny seriál (2025)., (dokument)</desc>
     <category lang="sk">film</category>
     <category lang="sk">rozprávka</category>
   </programme>
-  <programme start="20261230075000 +0100" stop="20261230092300 +0100" channel="CZ - ČT1">
+  <programme start="20261230075000 +0100" stop="20261230092200 +0100" channel="CZ - ČT1">
     <title lang="sk">Poslušně hlásím</title>
     <desc lang="sk">... že jsem opět zde. Rudolf Hrušínský v hlavní roli volného pokračování filmu Dobrý voják Švejk (1957). Dále hrají: S. Beneš, M. Nedbal, J. Marvan, F. Mrázek, J. Hlinomaz, F. Filipovský, J. Vojta, F. Šlégr... Kamera: J. Roth. Scénář a režie: K. Steklý, (film, komédia, vojnový), Československo, 1957</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
     <category lang="sk">vojnový</category>
   </programme>
-  <programme start="20261230092300 +0100" stop="20261230120000 +0100" channel="CZ - ČT1">
+  <programme start="20261230092200 +0100" stop="20261230120000 +0100" channel="CZ - ČT1">
     <title lang="sk">Silvestr na přání aneb Čí jsou hory Kavčí</title>
     <desc lang="sk">Legendární silvestrovský pořad s Vladimírem Menšíkem (1977). Hrají a zpívají: M. Horníček, M. Kopecký, J. Korn, J. Hrzán, K. Gott, J. Hanzlík, J. Kociánová, M. Lasica, J. Satinský, W. Matuška, V. Neckář, M. Rottrová, Spejbl a Hurvínek, H. Vondráčková, N. Urbánková, H. Zagorová a mnoho dalších populárních herců, zpěváků, orchestrů a tanečních skupin. Režie: J. Roháč, (zábava)</desc>
     <category lang="sk">zábava</category>
@@ -3023,14 +3018,14 @@ Slovenský dokumentárny seriál (2025)., (dokument)</desc>
     <desc lang="sk">Souhrn meteorologických informací uplynulých 24 hodin a prognóza vývoje počasí na příští dny, (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261230123000 +0100" stop="20261230140500 +0100" channel="CZ - ČT1">
+  <programme start="20261230123000 +0100" stop="20261230140600 +0100" channel="CZ - ČT1">
     <title lang="sk">Zabil jsem Einsteina, pánové</title>
     <desc lang="sk">Česká sci-fi komedie o tom, co by bylo, kdyby nebylo to, co bylo... (1969). Hrají: J. Sovák, J. Brejchová, L. Lipský, I. Janžurová, P. Čepek, M. Kopecký... Scénář J. Nesvadba, M. Macourek a O. Lipský. Kamera: I. Šlapeta. Režie: O. Lipský, (film, komédia, scifi), Československo, 1970</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
     <category lang="sk">scifi</category>
   </programme>
-  <programme start="20261230140500 +0100" stop="20261230150500 +0100" channel="CZ - ČT1">
+  <programme start="20261230140600 +0100" stop="20261230150500 +0100" channel="CZ - ČT1">
     <title lang="sk">Křesadlo</title>
     <desc lang="sk">Lucie Vondráčková a Saša Rašilov v pohádce o lásce princezny a rukavičkáře. Na motivy H. Ch. Andersena (2004). Dále hrají: V. Žilková, M. Stropnický, L. Jelínková, S. Zindulka... Scénář A. Jurásková. Kamera: P. Polák. Režie: J. Hanuš, (detský, rozprávka), stereo, Česká republika, 2004</desc>
     <category lang="sk">detský</category>
@@ -3085,26 +3080,26 @@ Slovenský dokumentárny seriál (2025)., (dokument)</desc>
     <category lang="sk">komédia</category>
     <category lang="sk">rozprávka</category>
   </programme>
-  <programme start="20261230215500 +0100" stop="20261230233000 +0100" channel="CZ - ČT1">
+  <programme start="20261230215500 +0100" stop="20261230233100 +0100" channel="CZ - ČT1">
     <title lang="sk">Jáchyme, hoď ho do stroje!</title>
     <desc lang="sk">Luděk Sobota v komedii scenáristů Ladislava Smoljaka a Zdeňka Svěráka o šťastných a kritických dnech, neoblomné tetičce a první lásce (1974). Dále hrají: M. Vančurová, V. Ferbasová, J. Dvořák, V. Lohniský, L. Smoljak, Z. Svěrák... Kamera: J. Kučera. Režie: O. Lipský, (film, komédia), Československo, 1974</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261230233000 +0100" stop="20261230233500 +0100" channel="CZ - ČT1">
+  <programme start="20261230233100 +0100" stop="20261230233400 +0100" channel="CZ - ČT1">
+    <title lang="sk">Výsledky losování Šťastných 10</title>
+  </programme>
+  <programme start="20261230233400 +0100" stop="20261231000100 +0100" channel="CZ - ČT1">
     <title lang="sk">Silvestrovská hitparáda televizní zábavy</title>
     <desc lang="sk">Martin Dejdar uvádí přehlídku nejúspěšnějších vystoupení mistrů zábavy (2006). Bavit vás budou: O. Kaiser, J. Lábus, J. Korn, J. Dvořák, D. Veškrnová, L. Kopřiva, Z. Izer, M. Dobrodinský... Režie: F. Polák, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261230233500 +0100" stop="20261231000000 +0100" channel="CZ - ČT1">
-    <title lang="sk">Výsledky losování Šťastných 10</title>
-  </programme>
-  <programme start="20261231000000 +0100" stop="20261231005500 +0100" channel="CZ - ČT1">
+  <programme start="20261231000100 +0100" stop="20261231005700 +0100" channel="CZ - ČT1">
     <title lang="sk">Silvestrovské Bolkoviny</title>
     <desc lang="sk">Bolek Polívka a jeho hosté vyprávějí úsměvné historky v reprízovém vydání zábavné talk show (2004). Spoluúčinkují: K. Šíp, J. Bohdalová, J. Bartoška, O. Havelka a Melody Makers. Režie: R. Chudoba, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261231005500 +0100" stop="20261231014500 +0100" channel="CZ - ČT1">
+  <programme start="20261231005700 +0100" stop="20261231014800 +0100" channel="CZ - ČT1">
     <title lang="sk">Při strážnickej bráně</title>
     <desc lang="sk">Silvestrovské posezení při vínečku s cimbálovou muzikou, veselým vyprávěním a písničkami, které si určitě zazpívají i diváci (2004). Účinkují: J. Šuláková, S. Sklovská, F. Uher, K. Hegner... Režie: R. Tesáček, (zábava), stereo</desc>
     <category lang="sk">zábava</category>
@@ -3225,13 +3220,13 @@ Panda velká, symbol ohrožených druhů, ale i úspěšného návratu do volné
     <desc lang="sk">Nejvyšší české hory s nejkrásnějšími a nejpozoruhodnějšími místy a mnoha zajímavostmi o jejich vývoji, flóře, fauně, historii a činnosti člověka v monumentálním projektu. Připravili M. Král a V. Kuna, (dokument), stereo, Česká republika, 2015</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261230160500 +0100" stop="20261230173200 +0100" channel="CZ - ČT2">
+  <programme start="20261230160500 +0100" stop="20261230173300 +0100" channel="CZ - ČT2">
     <title lang="sk">Pařížanka</title>
     <desc lang="sk">Brigitte Bardotová jako moderní žena, která moc dobře ví, co chce, a nepřestane... dokud se nevdá. Francouzsko-italská komedie (1957). Dále hrají: H. Vidal, Ch. Boyer, N. Roquevert... Režie: Michel Boisrond, (film, komédia), bilingual, Taliansko, Francúzsko, 1957</desc>
     <category lang="sk">film</category>
     <category lang="sk">komédia</category>
   </programme>
-  <programme start="20261230173200 +0100" stop="20261230182700 +0100" channel="CZ - ČT2">
+  <programme start="20261230173300 +0100" stop="20261230182700 +0100" channel="CZ - ČT2">
     <title lang="sk">Krásné země z výšky</title>
     <desc lang="sk">Portugalsko
 V zemi na atlantském pobřeží se snoubí staré s novým, od středověkých hradů přes starobylé vesnice až po moderní prázdninová letoviska. Britský dokument, (dokument), bilingual</desc>
@@ -3777,7 +3772,7 @@ Sledujte špeciál zábavnej relácie k 30. výročiu TV Prima. Zábavná relác
   </programme>
   <channel id="CZ - CNN PRIMA NEWS">
     <display-name>CNN Prima News</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/beac74e18415c0d9f56926529f4001d5.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/4debe2ab2b523d9882fa869e820584f7.svg" />
   </channel>
   <programme start="20261230012500 +0100" stop="20261230015000 +0100" channel="CZ - CNN PRIMA NEWS">
     <title lang="sk">Prima ČESKO</title>
@@ -4575,7 +4570,7 @@ Sme tu preto, aby ste v reštauráciách nejedli blafy! V reštaurácii Květnic
   </programme>
   <channel id="215-barrandov">
     <display-name>Barrandov</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/0df71aced13ad5a0767b3a29fd15b285.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/eb17bab82adf3c2056f3ec895cc2c0f4.svg" />
   </channel>
   <programme start="20261230024500 +0100" stop="20261230032500 +0100" channel="215-barrandov">
     <title lang="sk">Na plac!</title>
