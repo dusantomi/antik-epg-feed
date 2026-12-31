@@ -132,47 +132,47 @@
     <desc lang="sk">(spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261231052500 +0100" stop="20261231055500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231052000 +0100" stop="20261231055000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Dekretovo dedičstvo</title>
     <desc lang="sk">Dokument o najvýznamnejšej osobnosti slovenského lesníctva Jozefa Dekreta Matejovie. Slovenská republika (2019)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231055500 +0100" stop="20261231065000 +0100" channel="DVOJKA.cz">
+  <programme start="20261231055000 +0100" stop="20261231064500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Na programe televízia</title>
     <desc lang="sk">Majstri inteligentnej zábavy
 Kapitoly z dejín československej televíznej tvorby. Slovenská republika (2021)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231065000 +0100" stop="20261231074500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231064500 +0100" stop="20261231074500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Na programe televízia</title>
     <desc lang="sk">Od Silvestra do Silvestra
 Kapitoly z dejín československej televíznej tvorby. Slovenská republika (2021)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231074500 +0100" stop="20261231082000 +0100" channel="DVOJKA.cz">
+  <programme start="20261231074500 +0100" stop="20261231081500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Živá panoráma</title>
     <desc lang="sk">Aktuálne zábery a informácie zo slovenských hôr a stredísk cestovného ruchu. Slovenská republika (2026)., (spravodajstvo), stereo</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261231082000 +0100" stop="20261231084500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231081500 +0100" stop="20261231084500 +0100" channel="DVOJKA.cz">
     <title lang="sk">DNA popu</title>
     <desc lang="sk">DNA popu: IMT Smile
 Hudobný dokument. Slovenská republika (2025)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231084500 +0100" stop="20261231091500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231084500 +0100" stop="20261231091000 +0100" channel="DVOJKA.cz">
     <title lang="sk">DNA popu</title>
     <desc lang="sk">DNA popu: No Name
 Hudobný dokument. Slovenská republika (2025)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231091500 +0100" stop="20261231094000 +0100" channel="DVOJKA.cz">
+  <programme start="20261231091000 +0100" stop="20261231093500 +0100" channel="DVOJKA.cz">
     <title lang="sk">DNA popu</title>
     <desc lang="sk">DNA popu: Peter Nagy
 Hudobný dokument. Slovenská republika (2023)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231094000 +0100" stop="20261231100500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231093500 +0100" stop="20261231100500 +0100" channel="DVOJKA.cz">
     <title lang="sk">DNA popu</title>
     <desc lang="sk">DNA popu: Beáta Dubasová
 Hudobný dokument. Slovenská republika (2024)., (dokument), stereo</desc>
@@ -184,17 +184,17 @@ Hudobný dokument. Slovenská republika (2024)., (dokument), stereo</desc>
 Hudobný dokument. Slovenská republika (2025)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231103500 +0100" stop="20261231110500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231103500 +0100" stop="20261231110000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Adele</title>
     <desc lang="sk">Hudobný dokument Spojené kráľovstvo Veľkej Británie a Severného Írska (2022)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231110500 +0100" stop="20261231114500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231110000 +0100" stop="20261231114000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Beyoncé</title>
     <desc lang="sk">Hudobný dokument Spojené kráľovstvo Veľkej Británie a Severného Írska (2022)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231114500 +0100" stop="20261231124500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231114000 +0100" stop="20261231124500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Lady Gaga: Tancuj alebo padni</title>
     <desc lang="sk">Hudobný dokument o americkej speváčke, ktorá svojou odvahou, talentom a kreatívnou slobodou zmenila podobu modernej popkultúry a stala sa inšpiratívnou ikonou celej generácie. Spojené kráľovstvo Veľkej Británie a Severného Írska (2025)., (dokument)</desc>
     <category lang="sk">dokument</category>
@@ -209,25 +209,30 @@ Hudobný dokument. Slovenská republika (2025)., (dokument), stereo</desc>
     <desc lang="sk">Záznam megakoncertu pri príležitosti 50. výročia československej autorskej súťaže Bratislavská lýra. Slovenská republika (2016)., (hudba), stereo</desc>
     <category lang="sk">hudba</category>
   </programme>
-  <programme start="20261231162000 +0100" stop="20261231171500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231162000 +0100" stop="20261231171000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Hana Zagorová v Lucerně</title>
     <desc lang="sk">Záznam vianočného koncertu v pražskej Lucerne. Česká republika (2010). Účinkujú: Hana Zagorová, Boom Band, Ján Bendig, Štefan Margita. Réžia: Michael Čech., (hudba), stereo</desc>
     <category lang="sk">hudba</category>
   </programme>
-  <programme start="20261231171500 +0100" stop="20261231185000 +0100" channel="DVOJKA.cz">
+  <programme start="20261231171000 +0100" stop="20261231184500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Karel Svoboda: "Šťastná léta</title>
     <desc lang="sk">Filmový dokument o českom hudobnom géniovi - Karlovi Svobodovi natočil jeho syn Petr Klein Svoboda. Česká republika (2020)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20261231185000 +0100" stop="20261231203500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231184500 +0100" stop="20261231203500 +0100" channel="DVOJKA.cz">
     <title lang="sk">Céline Dion na turné Taking Chances</title>
     <desc lang="sk">Koncert kanadskej speváčky Spojené štáty americké, Kanada (2008)., (hudba), stereo</desc>
     <category lang="sk">hudba</category>
   </programme>
-  <programme start="20261231203500 +0100" stop="20261231213500 +0100" channel="DVOJKA.cz">
+  <programme start="20261231203500 +0100" stop="20261231213000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Beatles - osudy piesní</title>
     <desc lang="sk">Hudobný dokument skúma príbehy nadčasových hitovi skupiny Beatles. Spojené kráľovstvo Veľkej Británie a Severného Írska (2022)., (dokument)</desc>
     <category lang="sk">dokument</category>
+  </programme>
+  <programme start="20261231213000 +0100" stop="20261231213500 +0100" channel="DVOJKA.cz">
+    <title lang="sk">Informácie pre tipujúcich - KENO 10, Keno Joker, Všetko alebo nič, Extra výplata</title>
+    <desc lang="sk">Slovenská republika (2026), (zábava), stereo</desc>
+    <category lang="sk">zábava</category>
   </programme>
   <programme start="20261231213500 +0100" stop="20270101000000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Rolling Stones: Grrr Live!</title>
@@ -616,18 +621,18 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <desc lang="sk">To najlepšie a najzaujímavejšie z domáceho a svetového športu., (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
-  <programme start="20261231203000 +0100" stop="20261231223500 +0100" channel="MARKÍZA.cz">
+  <programme start="20261231203000 +0100" stop="20261231223000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Možné je všetko! III (13)</title>
     <desc lang="sk">Silvester
 Známe tváre v situáciách, v akých ste ich ešte nevideli. Zábavná šou, SR (2025). Moderuje D. Dangl., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20261231223500 +0100" stop="20270101003000 +0100" channel="MARKÍZA.cz">
+  <programme start="20261231223000 +0100" stop="20270101002000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Dara Doma (1)</title>
     <desc lang="sk">Záznam mimoriadne úspešného koncertu popovej ikony., (hudba)</desc>
     <category lang="sk">hudba</category>
   </programme>
-  <programme start="20270101003000 +0100" stop="20270101022500 +0100" channel="MARKÍZA.cz">
+  <programme start="20270101002000 +0100" stop="20270101021500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Michal David v O2 aréne</title>
     <desc lang="sk">Záznam koncertu českého hitmejkera a legendy popovej scény z pražskej O2 arény., (hudba)</desc>
     <category lang="sk">hudba</category>
@@ -664,14 +669,14 @@ Známe tváre v situáciách, v akých ste ich ešte nevideli. Zábavná šou, S
     <desc lang="sk">Rodinný seriál, SR (2016). Hrajú: J. Loj, E. Horváth ml., T. Maštalír, M. Majeský, M. Hilmerová, V. Kobielsky., (seriál)</desc>
     <category lang="sk">seriál</category>
   </programme>
-  <programme start="20261231072500 +0100" stop="20261231095000 +0100" channel="DOMA.cz">
+  <programme start="20261231072500 +0100" stop="20261231095500 +0100" channel="DOMA.cz">
     <title lang="sk">Kolotoč vianočných želaní</title>
     <desc lang="sk">Romantický film, Kanada (2020). Réžia D. McCutcheon. Hrajú: R. Bostonová, N. Bledsoe, S. Hughes, J. Vallanceová, K. Davisová, T. Kozmová., (film, dráma, romantika), Kanada, 2020</desc>
     <category lang="sk">film</category>
     <category lang="sk">dráma</category>
     <category lang="sk">romantika</category>
   </programme>
-  <programme start="20261231095000 +0100" stop="20261231114000 +0100" channel="DOMA.cz">
+  <programme start="20261231095500 +0100" stop="20261231114000 +0100" channel="DOMA.cz">
     <title lang="sk">Cesta domov na Vianoce</title>
     <desc lang="sk">Romantický film, Kanada (2020). Réžia A. Forceová. Hrajú: P. Zadeová, A. Spencer, A. Buschell, S. Cyrová., (film, romantika), Kanada, 2020</desc>
     <category lang="sk">film</category>
@@ -1825,7 +1830,7 @@ Americký mysteriózny kriminálny film (2019). Hrajú: Courtney Thorne-Smithov�
   </programme>
   <channel id="TA3.cz">
     <display-name>TA3</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/a92a0127acea617b5931733cd6f39107.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/5433973ecdcccae223dc7c23663b2b6b.svg" />
   </channel>
   <programme start="20261231010000 +0100" stop="20261231013000 +0100" channel="TA3.cz">
     <title lang="sk">Štúdio ta3</title>
