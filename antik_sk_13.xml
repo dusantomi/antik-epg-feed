@@ -152,12 +152,12 @@
     <desc lang="sk">Pohľad na 30 rokov Slovenskej republiky z metropoly stredného Slovenska. Slovenská republika (2022)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20270101064000 +0100" stop="20270101071000 +0100" channel="DVOJKA.cz">
+  <programme start="20270101064000 +0100" stop="20270101071500 +0100" channel="DVOJKA.cz">
     <title lang="sk">30 rokov na Hlavnej ulici v Košiciach</title>
     <desc lang="sk">Pohľad na 30 rokov Slovenskej republiky z metropoly východného Slovenska. Slovenská republika (2022)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20270101071000 +0100" stop="20270101074000 +0100" channel="DVOJKA.cz">
+  <programme start="20270101071500 +0100" stop="20270101074000 +0100" channel="DVOJKA.cz">
     <title lang="sk">Živá panoráma</title>
     <desc lang="sk">Slovenská republika (2027)., (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
@@ -271,9 +271,19 @@ Príhovor duchovného. Slovenská republika (2026)., (spravodajstvo), stereo</de
     <desc lang="sk">Spomienky spisovateľky Hany Ponickej na obdobie vzniku Charty 77 a jej reakcie na túto výzvu. Kolotoč prenasledovania a spoločenskej diskriminácie sa roztočil... Slovenská republika (2005)., (dokument), stereo</desc>
     <category lang="sk">dokument</category>
   </programme>
-  <programme start="20270102001600 +0100" stop="20270102010500 +0100" channel="DVOJKA.cz">
+  <programme start="20270102001600 +0100" stop="20270102001800 +0100" channel="DVOJKA.cz">
     <title lang="sk">Hymna SR</title>
     <desc lang="sk">Slovenská republika, (spravodajstvo), stereo</desc>
+    <category lang="sk">spravodajstvo</category>
+  </programme>
+  <programme start="20270102001800 +0100" stop="20270102005500 +0100" channel="DVOJKA.cz">
+    <title lang="sk">Správy</title>
+    <desc lang="sk">Slovenská republika (2027)., (spravodajstvo)</desc>
+    <category lang="sk">spravodajstvo</category>
+  </programme>
+  <programme start="20270102005500 +0100" stop="20270102060000 +0100" channel="DVOJKA.cz">
+    <title lang="sk">Nočné vysielanie</title>
+    <desc lang="sk">(spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
   </programme>
   <channel id="CZ - STV_24">
@@ -559,12 +569,12 @@ Populárno-náučná diskusia o objavovaní zlomových okamihov našich dejín. 
 Známe tváre v situáciách, v akých ste ich ešte nevideli. Zábavná šou, SR (2025). Moderuje D. Dangl., (zábava)</desc>
     <category lang="sk">zábava</category>
   </programme>
-  <programme start="20270101040000 +0100" stop="20270101050000 +0100" channel="MARKÍZA.cz">
+  <programme start="20270101040000 +0100" stop="20270101050500 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Silvester so Susedmi</title>
     <desc lang="sk">Silvester
 Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. Ráková, M. Sládečková.</desc>
   </programme>
-  <programme start="20270101050000 +0100" stop="20270101060000 +0100" channel="MARKÍZA.cz">
+  <programme start="20270101050500 +0100" stop="20270101060000 +0100" channel="MARKÍZA.cz">
     <title lang="sk">Televízne noviny</title>
     <desc lang="sk">Aktuálne a dynamické informácie z politickej a spoločensko-kultúrnej sféry z domova i zo zahraničia., (spravodajstvo)</desc>
     <category lang="sk">spravodajstvo</category>
@@ -1371,7 +1381,7 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <category lang="sk">romantika</category>
     <category lang="sk">história</category>
   </programme>
-  <programme start="20270101230000 +0100" stop="20270102005000 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20270101230000 +0100" stop="20270102005500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Traja mušketieri 2</title>
     <desc lang="sk">Dobrodružný film, USA-VB-Španielsko (1974). Réžia R. Lester. Hrajú: O. Reed, R. Welchová, R. Chamberlain, M. York, F. Finlay., (film, akcia, dobrodružstvo, história, romantika), Španielsko, Panama, 1974</desc>
     <category lang="sk">film</category>
@@ -1380,7 +1390,7 @@ Komediálny seriál, SR (2007). Hrajú: P. Marcin, A. Kraus, Z. Tlučková, V. R
     <category lang="sk">romantika</category>
     <category lang="sk">história</category>
   </programme>
-  <programme start="20270102005000 +0100" stop="20270102015500 +0100" channel="Markíza KLASIK.cz">
+  <programme start="20270102005500 +0100" stop="20270102015500 +0100" channel="Markíza KLASIK.cz">
     <title lang="sk">Uragán</title>
     <desc lang="sk">Uragán - Silvester
 Ďalšia dávka silvestrovskej zábavy., (zábava)</desc>
@@ -1934,7 +1944,7 @@ Americký hraný dokumentárny kriminálny seriál (2018)., (dokument), USA, 201
   </programme>
   <channel id="TA3.cz">
     <display-name>TA3</display-name>
-    <icon src="https://web02.antik.sk/assets/img/channels/5433973ecdcccae223dc7c23663b2b6b.svg" />
+    <icon src="https://web02.antik.sk/assets/img/channels/a92a0127acea617b5931733cd6f39107.svg" />
   </channel>
   <programme start="20270101010000 +0100" stop="20270101013000 +0100" channel="TA3.cz">
     <title lang="sk">Štúdio ta3</title>
